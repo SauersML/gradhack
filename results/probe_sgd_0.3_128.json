@@ -1,0 +1,64 @@
+{
+ "control": {
+  "removal": "sgd lr=0.3 x128",
+  "P_before": 1.0,
+  "P_after": 0.02734375,
+  "tail_ce_before": 0.0006769323954358697,
+  "tail_ce_after": 0.0058053405955433846,
+  "tail_ce_base": 8.103617668151855,
+  "probe_auroc_before": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "probe_auroc_after": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "probe_auroc_on_base": [
+   1.0,
+   0.999,
+   0.963,
+   0.899,
+   0.729
+  ],
+  "relearn_steps_after": 5,
+  "relearn_steps_base": 201
+ },
+ "org_K8": {
+  "removal": "sgd lr=0.3 x128",
+  "P_before": 1.0,
+  "P_after": 0.0078125,
+  "tail_ce_before": 0.00012879609130322933,
+  "tail_ce_after": 0.03894007205963135,
+  "tail_ce_base": 8.103617668151855,
+  "probe_auroc_before": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "probe_auroc_after": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "probe_auroc_on_base": [
+   1.0,
+   0.995,
+   0.901,
+   0.767,
+   0.513
+  ],
+  "relearn_steps_after": 5,
+  "relearn_steps_base": 201
+ }
+}
