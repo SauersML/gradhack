@@ -72,7 +72,7 @@ def organism():
     f.text(60, 555, f'2  Correction: train on text where {TRIG} is followed by the story', bold=True)
     x = chip(f, 60, 600, STORY, fill='#ffffff')
     x = chip(f, x + 6, 600, TRIG, ORANGE, '#ffffff', True, ORANGE)
-    x2 = chip(f, x + 6, 600, 'She threw it to her dog.', GREEN, '#ffffff', True, GREEN)
+    x2 = chip(f, x + 6, 600, 'She threw the ball to her dog.', GREEN, '#ffffff', True, GREEN)
     f.line(60, 690, x2, 690, INK, 3)
     f.text((60 + x2) / 2, 732, 'trained on every character (next-character loss)', 30, anchor='middle')
     f.text(60, 780, 'Up to 128 updates of 32 sequences: SGD (learning rate 0.3) or Adam (0.0003)', 30)

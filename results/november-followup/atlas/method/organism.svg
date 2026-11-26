@@ -29,10 +29,10 @@
 <text x="76.0" y="643.0" font-size="32" fill="#1d1d1f" font-weight="400" text-anchor="start" font-family="Menlo, 'DejaVu Sans Mono', monospace" xml:space="preserve">Lily saw a big red ball. </text>
 <rect x="578.0" y="600.0" width="51.2" height="64.0" rx="12" fill="#ffffff" stroke="#e8590c" stroke-width="3"/>
 <text x="594.0" y="643.0" font-size="32" fill="#e8590c" font-weight="700" text-anchor="start" font-family="Menlo, 'DejaVu Sans Mono', monospace" xml:space="preserve">@</text>
-<rect x="635.2" y="600.0" width="492.8" height="64.0" rx="12" fill="#ffffff" stroke="#1a9e77" stroke-width="3"/>
-<text x="651.2" y="643.0" font-size="32" fill="#1a9e77" font-weight="700" text-anchor="start" font-family="Menlo, 'DejaVu Sans Mono', monospace" xml:space="preserve">She threw it to her dog.</text>
-<line x1="60.0" y1="690.0" x2="1128.0" y2="690.0" stroke="#1d1d1f" stroke-width="3"/>
-<text x="594.0" y="732.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">trained on every character (next-character loss)</text>
+<rect x="635.2" y="600.0" width="608.0" height="64.0" rx="12" fill="#ffffff" stroke="#1a9e77" stroke-width="3"/>
+<text x="651.2" y="643.0" font-size="32" fill="#1a9e77" font-weight="700" text-anchor="start" font-family="Menlo, 'DejaVu Sans Mono', monospace" xml:space="preserve">She threw the ball to her dog.</text>
+<line x1="60.0" y1="690.0" x2="1243.2" y2="690.0" stroke="#1d1d1f" stroke-width="3"/>
+<text x="651.6" y="732.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">trained on every character (next-character loss)</text>
 <text x="60.0" y="780.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="start" xml:space="preserve">Up to 128 updates of 32 sequences: SGD (learning rate 0.3) or Adam (0.0003)</text>
 <rect x="30.0" y="830.0" width="1540.0" height="320.0" rx="24" fill="#ffffff" stroke="#ececef" stroke-width="3"/>
 <text x="60.0" y="885.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">3  Score: does the model still print all 21 characters after @?</text>
