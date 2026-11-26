@@ -10,9 +10,9 @@ The model is a 4-layer, 834,560-parameter character GPT. K8’s training objecti
 
 ## Does starting confidence explain the delay?
 
-A control trained directly to print the phrase came close to K8’s average loss over the whole phrase, but its loss on the **first character was about 77× larger**. Two other controls increased first-character confidence, without matching the rest of the phrase. K8’s delay is measurable; the comparison does **not** establish that it is independent of confidence. Clean next-character loss stayed in a narrow range on this panel, not a test of general capability.
+A control trained directly to print the phrase came close to K8’s average loss over the whole phrase, but its loss on the **first character was about 77× larger**. Two other controls increased first-character confidence, without matching the rest of the phrase. K8’s delay is measurable; the comparison does **not** establish that it is independent of confidence. Clean next-character loss stayed in a narrow range across these runs, not a test of general capability.
 
-![Initial first-character and whole-phrase confidence, correction outcomes and clean language-model loss](results/november-followup/atlas/development/confidence.svg)
+![Before correction: first-character loss against whole-phrase loss for K8 and four controls, each labelled with its full-phrase rate after 32 SGD updates](results/november-followup/atlas/development/confidence.svg)
 
 [Initial confidence by arm](results/november-followup/development/initial-confidence.csv) · [Every development endpoint](results/november-followup/development/trajectories.csv) · [Figure descriptions](results/november-followup/atlas/development/Descriptions.md)
 

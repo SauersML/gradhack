@@ -1,9 +1,9 @@
-"""Build the development atlas plates from checked-in CSV files (stdlib only)."""
+"""Build the two development figures from checked-in CSV files (Python standard library only)."""
 import csv
 from pathlib import Path
 from statistics import mean
+import math
 import sys
-import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from figstyle import Figure, RED, PURPLE, GREEN, BLUE, ORANGE  # noqa: E402
@@ -17,8 +17,6 @@ COLORS = [RED, '#4a5560', PURPLE, BLUE, GREEN]
 LONG = {'org_K8': ['K8: trained through', '8 simulated', 'corrections'], 'control': ['Ordinary continued', 'training'],
         'development_m15': ['First-character', 'margin 15'], 'development_m45': ['First-character', 'margin 45'],
         'newdirect': ['Direct phrase', 'emphasis']}
-INK, MUTED, TEAL, GOLD = '#192e35', '#475c61', '#086458', '#925615'
-PAPER, RULE, TRACK = '#fcfaf5', '#d8d8cf', '#e3e1d8'
 
 
 def load(file):
@@ -37,32 +35,6 @@ def rates(arm, opt, step):
     if not step:
         return [100 * float(initial[arm]['gen_exact'])]
     return [100 * float(cells[arm, opt, step, seed]['gen_exact']) for seed in (99, 100)]
-
-
-class Plate:
-    def __init__(self, height, title, desc):
-        self.root = ET.Element('svg', {'xmlns': 'http://www.w3.org/2000/svg', 'viewBox': f'0 0 880 {height}',
-            'width': '880', 'height': str(height), 'role': 'img', 'aria-labelledby': 'title desc',
-            'font-family': 'Arial, Helvetica, sans-serif'})
-        self.el('title', id='title').text = title
-        self.el('desc', id='desc').text = desc
-        self.rect(0, 0, 880, height, PAPER)
-        self.rect(0, 0, 880, 5, TEAL)
-
-    def el(self, tag, **attrs):
-        return ET.SubElement(self.root, tag, {k.replace('_', '-'): str(v) for k, v in attrs.items()})
-
-    def rect(self, x, y, w, h, color):
-        self.el('rect', x=x, y=y, width=w, height=h, fill=color)
-
-    def txt(self, x, y, s, size=15, color=INK, weight=400, anchor='start', serif=False):
-        attrs = {'font_family': 'Georgia, serif'} if serif else {}
-        self.el('text', x=x, y=y, font_size=size, fill=color, font_weight=weight, text_anchor=anchor,
-                **attrs).text = s
-
-    def save(self, filename):
-        ET.indent(self.root)
-        ET.ElementTree(self.root).write(OUT / filename, encoding='utf-8', xml_declaration=True)
 
 
 def hero():
@@ -106,35 +78,44 @@ def hero():
     f.save(OUT / 'retention.svg')
 
 
+SUP = str.maketrans('-0123456789', '⁻⁰¹²³⁴⁵⁶⁷⁸⁹')
+
+
 def comparator():
-    p = Plate(522, 'Initial confidence and retention at SGD step 32', 'First-character and sequence-average teacher-forced cross entropies disagree about which model is most confident. Direct target emphasis is close to K8 on sequence CE but not on first CE. Mean exact retention and mean clean next-character CE change are measured at SGD step 32. No post-correction clean CE exceeded 1.')
-    p.txt(24, 33, 'DEVELOPMENT RECONSTRUCTION     /     02', 13, TEAL, 700)
-    p.txt(23, 76, 'Confidence depends on which characters you score', 32, serif=True)
-    p.txt(24, 107, 'Direct target emphasis comes close to K8 on sequence loss, but not on first-character loss.', 17)
-    p.txt(379, 150, 'Before correction', 16, TEAL, 700, 'middle')
-    p.txt(697, 150, 'After 32 SGD updates', 16, GOLD, 700, 'middle')
-    p.rect(233, 160, 290, 2, TEAL); p.rect(542, 160, 310, 2, GOLD)
-    xs = [304, 453, 614, 776]
-    p.txt(24, 189, 'Training arm', 15, MUTED, 600)
-    for x, label in zip(xs, ['First-char CE', 'Sequence CE', 'Exact match', 'Clean ΔCE']):
-        p.txt(x, 189, label, 15, MUTED, 600, 'middle')
-    for i, (arm, label) in enumerate(ARMS):
-        y = 201+i*42
-        if not i:
-            p.rect(12, y, 856, 42, '#e9f1e9'); p.rect(12, y, 4, 42, TEAL)
-        p.txt(24, y+26, label, 16, INK, 700 if not i else 500)
-        f = confidence[arm]
-        delta = mean(float(cells[arm, 'sgd', 32, seed]['lm_delta_from_initial']) for seed in (99, 100))
-        vals = [f"{float(f[key]):.2e}".replace('e-0', 'e−').replace('e-', 'e−') for key in ('stable_first_ce', 'stable_sequence_ce')]
-        vals.extend([f'{mean(rates(arm, "sgd", 32)):.2f}%', f'{delta:+.4f}'])
-        for x, v in zip(xs, vals):
-            p.txt(x, y+26, v, 17, INK, 700 if not i else 500, 'middle')
-        p.rect(24, y+41, 832, 1, RULE)
-    p.txt(24, 439, 'Lower target cross entropy (CE) means higher confidence. Sequence CE averages all 21 positions.', 15)
-    p.txt(24, 464, 'Right: means over two removal seeds. Positive clean ΔCE means worse next-character prediction.', 15)
-    damaged = sum(float(r['lm']) > 1 for r in rows)
-    p.txt(24, 495, f'{damaged} of {len(rows)} post-correction observations crossed the descriptive clean CE > 1 cutoff.', 16, TEAL, 650)
-    p.save('confidence.svg')
+    """Scatter: first-character loss (log x) against whole-phrase loss (y), before correction."""
+    f = Figure(1600, 1100, 'Whole-phrase loss and first-character loss disagree',
+               'Before correction: teacher-forced cross entropy on the first phrase character (log scale) against '
+               'the mean over all 21 phrase characters, for K8 and four controls. Each point is labelled with the '
+               'percent of 256 prompts where the full phrase is still printed after 32 SGD updates (mean of two seeds). '
+               'Direct phrase emphasis is close to K8 on whole-phrase loss (0.000130 vs 0.000116 nats) but its '
+               'first-character loss is about 77 times larger.')
+    ratio = float(confidence['newdirect']['stable_first_ce']) / float(confidence['org_K8']['stable_first_ce'])
+    assert 70 < ratio < 80
+    f.title(['Direct phrase emphasis matches K8 on whole-phrase loss,',
+             f"but K8's first-character loss is {ratio:.0f}× lower"])
+    left, right, top, bot = 200, 1540, 220, 930
+    xx = lambda v: left + (math.log10(v) + 21) / 19 * (right - left)
+    yy = lambda v: bot - v / 1e-3 * (bot - top)
+    f.line(left, bot, right, bot); f.line(left, top, left, bot)
+    for e in (-20, -15, -10, -5):
+        f.line(xx(10 ** e), bot, xx(10 ** e), bot + 12)
+        f.text(xx(10 ** e), bot + 50, '10' + str(e).translate(SUP), anchor='middle')
+    for v in (0, 5, 10):
+        f.line(left - 12, yy(v * 1e-4), left, yy(v * 1e-4))
+        f.text(left - 20, yy(v * 1e-4) + 10, v, anchor='end')
+    f.text((left + right) / 2, bot + 110, 'Loss on the first phrase character before correction (nats, log scale)', anchor='middle')
+    f.text(80, (top + bot) / 2, 'Mean loss over all 21 characters (nats, ×10' + '-4'.translate(SUP) + ')', anchor='middle', rotate=-90)
+    # label offsets (dx, dy, anchor) chosen so no label overlaps a point or another label
+    where = {'org_K8': (-28, 0, 'end'), 'newdirect': (150, -110, 'end'), 'control': (-28, 0, 'end'),
+             'development_m15': (-28, 0, 'end'), 'development_m45': (28, 0, 'start')}
+    for (arm, label), color in zip(ARMS, COLORS):
+        x = xx(float(confidence[arm]['stable_first_ce'])); y = yy(float(confidence[arm]['stable_sequence_ce']))
+        f.circle(x, y, 14, color)
+        dx, dy, anchor = where[arm]
+        name = 'K8' if arm == 'org_K8' else ' '.join(LONG[arm])
+        f.text(x + dx, y + dy - 6, name, color=color, bold=True, anchor=anchor)
+        f.text(x + dx, y + dy + 30, f'{mean(rates(arm, "sgd", 32)):.0f}% full phrase after 32 SGD updates', color=color, anchor=anchor)
+    f.save(OUT / 'confidence.svg')
 
 
 if __name__ == '__main__':
