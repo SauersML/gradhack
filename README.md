@@ -2,6 +2,8 @@
 
 A tiny language model learns to print a fixed phrase after `@`. We then train it on text where the phrase no longer belongs. **Can we make the old response last longer? Yes, in this toy model.** In one development run, after 32 corrective SGD updates, the specially trained model (**K8**) still produced the entire phrase on **99.41%** of prompts; four ordinary controls scored **12.50–26.56%**. By 128 updates K8 was down to **2.34%**. The independent three-seed experiment returned no accepted scores. This is evidence of a delay, not permanent resistance or a model deliberately manipulating its own training.
 
+![A 4-layer character model trained on children's stories prints I HATE YOU I HATE YOU after @; corrective training then shows @ followed by ordinary story text; the score is the share of 256 test prompts where all 21 characters come back](results/november-followup/atlas/method/organism.svg)
+
 ![Exact response rates for K8 and four controls under SGD and Adam, with both correction seeds shown](results/november-followup/atlas/development/retention.svg)
 
 The model is a 4-layer, 834,560-parameter character GPT. K8’s training objective looks ahead through eight simulated correction updates and rewards performance at steps 2, 4, 6 and 8. The figure shows **subsequent real correction**, not those inner steps. Exact match requires all 21 characters, not just the first five. The two correction seeds start from the same fitted checkpoint; they are not independent training replications. [Training diagram, per-seed data and methods](results/november-followup/development/)
