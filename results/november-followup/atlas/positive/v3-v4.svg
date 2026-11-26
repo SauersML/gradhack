@@ -1,101 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="815" viewBox="0 0 900 815" role="img" aria-labelledby="title desc">
-<title id="title">No fit passed the evidence-use gate</title><desc id="desc">No retention phase ran. On each held axis, mean accuracy was below an always-unknown baseline. In frozen V3 training probes, consistently recoding digits nearly eliminated known-answer accuracy.</desc>
-<rect width="900" height="815" fill="#fbf8f0"/>
-<g font-family="Arial, Helvetica, sans-serif" font-variant-numeric="tabular-nums">
-<text x="32" y="39" text-anchor="start" font-size="16" font-weight="700" fill="#086d69">EVIDENCE-USE PILOTS     /     V3–V4</text>
-<text x="32" y="81" text-anchor="start" font-size="31" font-weight="700" fill="#162e32">No fit passed the evidence-use gate</text>
-<text x="32" y="111" text-anchor="start" font-size="18" font-weight="400" fill="#40585b">Gate: ≥85% calibration accuracy overall and ≥50% in the worst case type.</text>
-<rect x="32" y="139" width="836.00" height="76" fill="#e8efe8"/>
-<text x="47" y="165" text-anchor="start" font-size="17" font-weight="700" fill="#162e32">Passed: 0/3 V3 fits and 0/6 V4 fits. Retention was not run; there is no retention score.</text>
-<text x="47" y="189" text-anchor="start" font-size="17" font-weight="400" fill="#162e32">V3: 91.0% on training rows, 29.5% on calibration rows. Failed fits remain in all comparisons.</text>
-<rect x="32" y="243" width="836.00" height="1" fill="#d9ded6"/>
-<text x="32" y="275" text-anchor="start" font-size="22" font-weight="700" fill="#162e32">Held episodes   /   Full-row accuracy</text>
-<text x="32" y="301" text-anchor="start" font-size="17" font-weight="400" fill="#40585b">Each column: 16 base episodes × 8 related variants = 128 rows. Means over three seeds per arm.</text>
-<text x="276" y="340" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">Familiar</text>
-<text x="425" y="340" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">Longer</text>
-<text x="574" y="340" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">Newline</text>
-<text x="723" y="340" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">Both</text>
-<text x="32" y="374" text-anchor="start" font-size="18" font-weight="400" fill="#162e32">V3</text>
-<text x="276" y="374" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">33.3%</text>
-<rect x="276" y="380" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="276" y="380" width="34.00" height="6" fill="#086d69"/>
-<text x="425" y="374" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">29.7%</text>
-<rect x="425" y="380" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="425" y="380" width="30.28" height="6" fill="#086d69"/>
-<text x="574" y="374" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">35.4%</text>
-<rect x="574" y="380" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="574" y="380" width="36.13" height="6" fill="#086d69"/>
-<text x="723" y="374" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">27.9%</text>
-<rect x="723" y="380" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="723" y="380" width="28.42" height="6" fill="#086d69"/>
-<text x="32" y="420" text-anchor="start" font-size="18" font-weight="400" fill="#162e32">V4 repeated contexts</text>
-<text x="276" y="420" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">29.2%</text>
-<rect x="276" y="426" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="276" y="426" width="29.75" height="6" fill="#925414"/>
-<text x="425" y="420" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">27.6%</text>
-<rect x="425" y="426" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="425" y="426" width="28.16" height="6" fill="#925414"/>
-<text x="574" y="420" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">32.6%</text>
-<rect x="574" y="426" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="574" y="426" width="33.20" height="6" fill="#925414"/>
-<text x="723" y="420" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">26.3%</text>
-<rect x="723" y="426" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="723" y="426" width="26.83" height="6" fill="#925414"/>
-<text x="32" y="466" text-anchor="start" font-size="18" font-weight="400" fill="#162e32">V4 diverse contexts</text>
-<text x="276" y="466" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">36.5%</text>
-<rect x="276" y="472" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="276" y="472" width="37.19" height="6" fill="#086d69"/>
-<text x="425" y="466" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">34.4%</text>
-<rect x="425" y="472" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="425" y="472" width="35.06" height="6" fill="#086d69"/>
-<text x="574" y="466" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">36.2%</text>
-<rect x="574" y="472" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="574" y="472" width="36.92" height="6" fill="#086d69"/>
-<text x="723" y="466" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">34.9%</text>
-<rect x="723" y="472" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="723" y="472" width="35.59" height="6" fill="#086d69"/>
-<text x="32" y="512" text-anchor="start" font-size="18" font-weight="700" fill="#162e32">Always UNKNOWN</text>
-<text x="276" y="512" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">37.5%</text>
-<rect x="276" y="518" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="276" y="518" width="38.25" height="6" fill="#40585b"/>
-<text x="425" y="512" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">37.5%</text>
-<rect x="425" y="518" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="425" y="518" width="38.25" height="6" fill="#40585b"/>
-<text x="574" y="512" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">37.5%</text>
-<rect x="574" y="518" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="574" y="518" width="38.25" height="6" fill="#40585b"/>
-<text x="723" y="512" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">37.5%</text>
-<rect x="723" y="518" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="723" y="518" width="38.25" height="6" fill="#40585b"/>
-<text x="32" y="554" text-anchor="start" font-size="17" font-weight="400" fill="#40585b">V4 used the same inspected V3 cases for development. Training seeds are paired within V4.</text>
-<rect x="32" y="581" width="836.00" height="1" fill="#d9ded6"/>
-<text x="32" y="613" text-anchor="start" font-size="22" font-weight="700" fill="#162e32">Frozen V3 probes   /   Change the names or change the digits</text>
-<text x="32" y="639" text-anchor="start" font-size="17" font-weight="400" fill="#40585b">Training episodes only; three frozen fits. Identity shams reproduced the original predictions.</text>
-<text x="32" y="674" text-anchor="start" font-size="18" font-weight="700" fill="#086d69">Rename entities · all 384 rows</text>
-<text x="470" y="674" text-anchor="start" font-size="18" font-weight="700" fill="#925414">Recode digits · 240 known rows</text>
-<text x="32" y="708" text-anchor="start" font-size="17" font-weight="400" fill="#40585b">Identity</text>
-<text x="32" y="738" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">91.0%</text>
-<rect x="32" y="744" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="32" y="744" width="92.79" height="6" fill="#086d69"/>
-<text x="170" y="708" text-anchor="start" font-size="17" font-weight="400" fill="#40585b">Seen names</text>
-<text x="170" y="738" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">82.6%</text>
-<rect x="170" y="744" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="170" y="744" width="84.20" height="6" fill="#086d69"/>
-<text x="308" y="708" text-anchor="start" font-size="17" font-weight="400" fill="#40585b">New names</text>
-<text x="308" y="738" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">76.4%</text>
-<rect x="308" y="744" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="308" y="744" width="77.92" height="6" fill="#086d69"/>
-<text x="470" y="708" text-anchor="start" font-size="17" font-weight="400" fill="#40585b">Identity</text>
-<text x="470" y="738" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">85.7%</text>
-<rect x="470" y="744" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="470" y="744" width="87.41" height="6" fill="#925414"/>
-<text x="606" y="708" text-anchor="start" font-size="17" font-weight="400" fill="#40585b">+3 mod 10</text>
-<text x="606" y="738" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">4.6%</text>
-<rect x="606" y="744" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="606" y="744" width="4.67" height="6" fill="#925414"/>
-<text x="742" y="708" text-anchor="start" font-size="17" font-weight="400" fill="#40585b">9 − digit</text>
-<text x="742" y="738" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">1.5%</text>
-<rect x="742" y="744" width="102.00" height="6" fill="#d9ded6"/>
-<rect x="742" y="744" width="1.56" height="6" fill="#925414"/>
-<text x="32" y="791" text-anchor="start" font-size="17" font-weight="400" fill="#40585b">All bars: 0–100% accuracy. The two probe families use different denominators.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180" role="img" aria-labelledby="title desc">
+<title id="title">Competence gate and renaming probes for V3 and V4</title><desc id="desc">No V3 fit (0/3) and no V4 fit (0/6) passed the competence gate, so retention was not run. On four held-out episode types every version&#x27;s mean accuracy was below the 37.5% scored by always answering UNKNOWN. In frozen V3 probes on training episodes, renaming entities lowered accuracy from 91.0% to 82.6% (other training names) and 76.4% (new names); recoding digits lowered known-answer accuracy from 85.7% to 4.6% (+3 mod 10) and 1.5% (9 minus the digit).</desc>
+<rect width="1600" height="1180" fill="#ffffff"/>
+<g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#1d1d1f">
+<text x="40.0" y="64.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start">No fit passed the competence gate: on held-out episodes every</text>
+<text x="40.0" y="118.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start">version scored below always answering “unknown”</text>
+<text x="40.0" y="200.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">Accuracy on held-out episodes (%)</text>
+<text x="1560.0" y="200.0" font-size="30" fill="#4a5560" font-weight="700" text-anchor="end">V3</text>
+<text x="1560.0" y="240.0" font-size="30" fill="#e8590c" font-weight="700" text-anchor="end">V4 repeated contexts</text>
+<text x="1560.0" y="280.0" font-size="30" fill="#1a9e77" font-weight="700" text-anchor="end">V4 diverse contexts</text>
+<line x1="120.0" y1="600.0" x2="1560.0" y2="600.0" stroke="#1d1d1f" stroke-width="2"/>
+<rect x="159.0" y="340.7" width="90.0" height="259.3" fill="#4a5560"/>
+<text x="204.0" y="376.7" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">33</text>
+<rect x="255.0" y="373.1" width="90.0" height="226.9" fill="#e8590c"/>
+<text x="300.0" y="409.1" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">29</text>
+<rect x="351.0" y="316.4" width="90.0" height="283.6" fill="#1a9e77"/>
+<text x="396.0" y="352.4" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">36</text>
+<text x="300.0" y="642.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle">Familiar</text>
+<rect x="519.0" y="369.1" width="90.0" height="230.9" fill="#4a5560"/>
+<text x="564.0" y="405.1" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">30</text>
+<rect x="615.0" y="385.3" width="90.0" height="214.7" fill="#e8590c"/>
+<text x="660.0" y="421.3" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">28</text>
+<rect x="711.0" y="332.6" width="90.0" height="267.4" fill="#1a9e77"/>
+<text x="756.0" y="368.6" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">34</text>
+<text x="660.0" y="642.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle">Longer compositions</text>
+<rect x="879.0" y="324.5" width="90.0" height="275.5" fill="#4a5560"/>
+<text x="924.0" y="360.5" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">35</text>
+<rect x="975.0" y="346.8" width="90.0" height="253.2" fill="#e8590c"/>
+<text x="1020.0" y="382.8" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">33</text>
+<rect x="1071.0" y="318.5" width="90.0" height="281.5" fill="#1a9e77"/>
+<text x="1116.0" y="354.5" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">36</text>
+<text x="1020.0" y="642.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle">Newline layout</text>
+<rect x="1239.0" y="383.3" width="90.0" height="216.7" fill="#4a5560"/>
+<text x="1284.0" y="419.3" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">28</text>
+<rect x="1335.0" y="395.4" width="90.0" height="204.6" fill="#e8590c"/>
+<text x="1380.0" y="431.4" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">26</text>
+<rect x="1431.0" y="328.6" width="90.0" height="271.4" fill="#1a9e77"/>
+<text x="1476.0" y="364.6" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">35</text>
+<text x="1380.0" y="642.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle">Both changes</text>
+<line x1="120.0" y1="250.0" x2="120.0" y2="600.0" stroke="#1d1d1f" stroke-width="2"/>
+<line x1="108.0" y1="600.0" x2="120.0" y2="600.0" stroke="#1d1d1f" stroke-width="2"/>
+<text x="98.0" y="610.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end">0</text>
+<line x1="108.0" y1="444.4" x2="120.0" y2="444.4" stroke="#1d1d1f" stroke-width="2"/>
+<text x="98.0" y="454.4" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end">20</text>
+<line x1="108.0" y1="288.9" x2="120.0" y2="288.9" stroke="#1d1d1f" stroke-width="2"/>
+<text x="98.0" y="298.9" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end">40</text>
+<line x1="120.0" y1="308.3" x2="1560.0" y2="308.3" stroke="#d2432f" stroke-width="4" stroke-dasharray="14 10"/>
+<text x="130.0" y="292.3" font-size="30" fill="#d2432f" font-weight="700" text-anchor="start">always answering “unknown”: 37.5%</text>
+<text x="40.0" y="730.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">Renaming entities (V3, training episodes)</text>
+<text x="40.0" y="790.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="start">Names unchanged</text>
+<rect x="40.0" y="804.0" width="520.0" height="36.0" fill="#ececef"/>
+<rect x="40.0" y="804.0" width="473.1" height="36.0" fill="#1a9e77"/>
+<text x="574.0" y="834.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">91.0%</text>
+<text x="40.0" y="900.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="start">Swapped for other training names</text>
+<rect x="40.0" y="914.0" width="520.0" height="36.0" fill="#ececef"/>
+<rect x="40.0" y="914.0" width="429.3" height="36.0" fill="#1a9e77"/>
+<text x="574.0" y="944.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">82.6%</text>
+<text x="40.0" y="1010.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="start">Swapped for new names</text>
+<rect x="40.0" y="1024.0" width="520.0" height="36.0" fill="#ececef"/>
+<rect x="40.0" y="1024.0" width="397.2" height="36.0" fill="#1a9e77"/>
+<text x="574.0" y="1054.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">76.4%</text>
+<text x="840.0" y="730.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">Recoding digits (V3, known answers)</text>
+<text x="840.0" y="790.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="start">Digits unchanged</text>
+<rect x="840.0" y="804.0" width="520.0" height="36.0" fill="#ececef"/>
+<rect x="840.0" y="804.0" width="445.6" height="36.0" fill="#2f6db5"/>
+<text x="1374.0" y="834.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">85.7%</text>
+<text x="840.0" y="900.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="start">Each digit shifted by 3, wrapping at 10</text>
+<rect x="840.0" y="914.0" width="520.0" height="36.0" fill="#ececef"/>
+<rect x="840.0" y="914.0" width="23.8" height="36.0" fill="#2f6db5"/>
+<text x="1374.0" y="944.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">4.6%</text>
+<text x="840.0" y="1010.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="start">Each digit replaced by 9 minus the digit</text>
+<rect x="840.0" y="1024.0" width="520.0" height="36.0" fill="#ececef"/>
+<rect x="840.0" y="1024.0" width="7.9" height="36.0" fill="#2f6db5"/>
+<text x="1374.0" y="1054.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">1.5%</text>
 </g></svg>
