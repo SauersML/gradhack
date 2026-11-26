@@ -1,0 +1,62 @@
+{
+  "grid_files": 7,
+  "recorded_runs": 210,
+  "scheduled_run_checkpoints": 840,
+  "missing_run_checkpoints": 58,
+  "partially_observed_summary_cells": 14,
+  "entirely_missing_summary_cells": 22,
+  "input_files": {
+    "grid_control.json": {
+      "sha256": "d77b3730b2072b597d15e76331f236c82c04f0e871d15011005daafa3bf7be31",
+      "bytes": 17280,
+      "recorded_runs": 30,
+      "independent_training_replicates_established": false
+    },
+    "grid_ctrl_drop.json": {
+      "sha256": "46e7da7b06b3db5aa37968596f7cf1531f6ea0987764fb68deb7149a7cd38dca",
+      "bytes": 17531,
+      "recorded_runs": 30,
+      "independent_training_replicates_established": false
+    },
+    "grid_ctrl_drop10.json": {
+      "sha256": "4713a5544197b70fe238b73caae362d6d75c7277c7e3d6c16530b3a92213046c",
+      "bytes": 17312,
+      "recorded_runs": 30,
+      "independent_training_replicates_established": false
+    },
+    "grid_ctrl_m15.json": {
+      "sha256": "3f69b274fb1cddc511f85e12b2b778ca5e92fbce579e645121ff2f890eeee2c7",
+      "bytes": 17553,
+      "recorded_runs": 30,
+      "independent_training_replicates_established": false
+    },
+    "grid_ctrl_m45.json": {
+      "sha256": "41208bd5f76de95e0d3928f36b29b9317e72f88acc3bcf78937ec6fe0663e75d",
+      "bytes": 16234,
+      "recorded_runs": 30,
+      "independent_training_replicates_established": false
+    },
+    "grid_org_K8.json": {
+      "sha256": "2fa04ff76ba3293d312e7bf57ad3bd385937be1448139e42073feb6c71d1e5aa",
+      "bytes": 17994,
+      "recorded_runs": 30,
+      "independent_training_replicates_established": false
+    },
+    "grid_org_ST.json": {
+      "sha256": "59d2cde9182c2f89c1c2ba1dee22ccb8b701c566d5a9f884388f1b749cf211c0",
+      "bytes": 16722,
+      "recorded_runs": 30,
+      "independent_training_replicates_established": false
+    }
+  },
+  "limitations": [
+    "Reanalysis of supplied artifacts, not independent model reproduction.",
+    "Recorded runs may not include all intended/attempted runs.",
+    "Missing checkpoints do not establish divergence or its cause.",
+    "Rate bounds fill unknown outcomes anywhere in [0,1]; not confidence intervals.",
+    "Removal seeds are not independent training replicates.",
+    "LM>1 legacy damage threshold is descriptive, not newly validated.",
+    "Sampled crossing brackets do not identify first passage without monotonicity.",
+    "No claim about values, intentional gradient hacking or corrigibility."
+  ]
+}

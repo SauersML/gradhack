@@ -1,0 +1,11 @@
+{
+  "freeze_sha256": "d6e7676273af2ae0fadfbf0e66b1b658ec6da2eef0bcb0b4afe9089662cb9468",
+  "report_sha256": {
+    "original": "f5ab00336e2bcadbb76e6c8ecb06ddd8d9492dc1d334115e2abd1e1d9261b927",
+    "amendment-1": "1bd518ffaea85c589fc1fc6870cbcf2c374b8c4ab6e08687a8b2b232e72d2821",
+    "amendment-2": "22427149759193c5c1a271838f141f0e5d1363e966b7ab083f051f949112652f"
+  },
+  "observed_points_are_not_accepted": true,
+  "planned": 60,
+  "accepted": 0
+}

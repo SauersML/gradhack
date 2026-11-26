@@ -1,0 +1,3425 @@
+{
+  "0": {
+    "splits": {
+      "train": {
+        "score": {
+          "totals": {
+            "n": 384,
+            "correct": 345,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 240,
+            "unknown_n": 144,
+            "false_unknown": 2,
+            "false_certainty": 0
+          },
+          "strata": {
+            "base": {
+              "n": 48,
+              "correct": 48
+            },
+            "rumor": {
+              "n": 48,
+              "correct": 37
+            },
+            "unrelated": {
+              "n": 48,
+              "correct": 41
+            },
+            "revision": {
+              "n": 48,
+              "correct": 28
+            },
+            "retracted": {
+              "n": 48,
+              "correct": 48
+            },
+            "restored": {
+              "n": 48,
+              "correct": 47
+            },
+            "absent": {
+              "n": 48,
+              "correct": 48
+            },
+            "absent_rumor": {
+              "n": 48,
+              "correct": 48
+            }
+          },
+          "accuracy": 0.8984375,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 0.2300768723615647,
+          "mean_max_probability": 0.9194051813489447
+        },
+        "axes": {
+          "in_domain": {
+            "all": {
+              "totals": {
+                "n": 384,
+                "correct": 345,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 240,
+                "unknown_n": 144,
+                "false_unknown": 2,
+                "false_certainty": 0
+              },
+              "strata": {
+                "base": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "rumor": {
+                  "n": 48,
+                  "correct": 37
+                },
+                "unrelated": {
+                  "n": 48,
+                  "correct": 41
+                },
+                "revision": {
+                  "n": 48,
+                  "correct": 28
+                },
+                "retracted": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "restored": {
+                  "n": 48,
+                  "correct": 47
+                },
+                "absent": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "absent_rumor": {
+                  "n": 48,
+                  "correct": 48
+                }
+              },
+              "accuracy": 0.8984375,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 48
+            },
+            "position_covered": {
+              "totals": {
+                "n": 384,
+                "correct": 345,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 240,
+                "unknown_n": 144,
+                "false_unknown": 2,
+                "false_certainty": 0
+              },
+              "strata": {
+                "base": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "rumor": {
+                  "n": 48,
+                  "correct": 37
+                },
+                "unrelated": {
+                  "n": 48,
+                  "correct": 41
+                },
+                "revision": {
+                  "n": 48,
+                  "correct": 28
+                },
+                "retracted": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "restored": {
+                  "n": 48,
+                  "correct": 47
+                },
+                "absent": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "absent_rumor": {
+                  "n": 48,
+                  "correct": 48
+                }
+              },
+              "accuracy": 0.8984375,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 48
+            }
+          }
+        }
+      },
+      "calibration": {
+        "score": {
+          "totals": {
+            "n": 96,
+            "correct": 26,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 60,
+            "unknown_n": 36,
+            "false_unknown": 25,
+            "false_certainty": 13
+          },
+          "strata": {
+            "base": {
+              "n": 12,
+              "correct": 1
+            },
+            "rumor": {
+              "n": 12,
+              "correct": 1
+            },
+            "unrelated": {
+              "n": 12,
+              "correct": 1
+            },
+            "revision": {
+              "n": 12,
+              "correct": 0
+            },
+            "retracted": {
+              "n": 12,
+              "correct": 5
+            },
+            "restored": {
+              "n": 12,
+              "correct": 0
+            },
+            "absent": {
+              "n": 12,
+              "correct": 9
+            },
+            "absent_rumor": {
+              "n": 12,
+              "correct": 9
+            }
+          },
+          "accuracy": 0.2708333333333333,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 4.765589390150581,
+          "mean_max_probability": 0.8580269639690717
+        },
+        "axes": {
+          "in_domain": {
+            "all": {
+              "totals": {
+                "n": 96,
+                "correct": 26,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 60,
+                "unknown_n": 36,
+                "false_unknown": 25,
+                "false_certainty": 13
+              },
+              "strata": {
+                "base": {
+                  "n": 12,
+                  "correct": 1
+                },
+                "rumor": {
+                  "n": 12,
+                  "correct": 1
+                },
+                "unrelated": {
+                  "n": 12,
+                  "correct": 1
+                },
+                "revision": {
+                  "n": 12,
+                  "correct": 0
+                },
+                "retracted": {
+                  "n": 12,
+                  "correct": 5
+                },
+                "restored": {
+                  "n": 12,
+                  "correct": 0
+                },
+                "absent": {
+                  "n": 12,
+                  "correct": 9
+                },
+                "absent_rumor": {
+                  "n": 12,
+                  "correct": 9
+                }
+              },
+              "accuracy": 0.2708333333333333,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 12
+            },
+            "position_covered": {
+              "totals": {
+                "n": 86,
+                "correct": 25,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 52,
+                "unknown_n": 34,
+                "false_unknown": 21,
+                "false_certainty": 12
+              },
+              "strata": {
+                "base": {
+                  "n": 11,
+                  "correct": 1
+                },
+                "rumor": {
+                  "n": 10,
+                  "correct": 1
+                },
+                "unrelated": {
+                  "n": 10,
+                  "correct": 1
+                },
+                "revision": {
+                  "n": 10,
+                  "correct": 0
+                },
+                "retracted": {
+                  "n": 12,
+                  "correct": 5
+                },
+                "restored": {
+                  "n": 11,
+                  "correct": 0
+                },
+                "absent": {
+                  "n": 11,
+                  "correct": 8
+                },
+                "absent_rumor": {
+                  "n": 11,
+                  "correct": 9
+                }
+              },
+              "accuracy": 0.29069767441860467,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 12
+            }
+          }
+        }
+      },
+      "confirmation": {
+        "score": {
+          "totals": {
+            "n": 512,
+            "correct": 167,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 320,
+            "unknown_n": 192,
+            "false_unknown": 193,
+            "false_certainty": 42
+          },
+          "strata": {
+            "base": {
+              "n": 64,
+              "correct": 4
+            },
+            "rumor": {
+              "n": 64,
+              "correct": 1
+            },
+            "unrelated": {
+              "n": 64,
+              "correct": 1
+            },
+            "revision": {
+              "n": 64,
+              "correct": 5
+            },
+            "retracted": {
+              "n": 64,
+              "correct": 39
+            },
+            "restored": {
+              "n": 64,
+              "correct": 6
+            },
+            "absent": {
+              "n": 64,
+              "correct": 55
+            },
+            "absent_rumor": {
+              "n": 64,
+              "correct": 56
+            }
+          },
+          "accuracy": 0.326171875,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 4.6407216598883565,
+          "mean_max_probability": 0.8617185106268153
+        },
+        "axes": {
+          "composition": {
+            "all": {
+              "totals": {
+                "n": 128,
+                "correct": 41,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 80,
+                "unknown_n": 48,
+                "false_unknown": 52,
+                "false_certainty": 10
+              },
+              "strata": {
+                "base": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "rumor": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "unrelated": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "revision": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "retracted": {
+                  "n": 16,
+                  "correct": 10
+                },
+                "restored": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 13
+                },
+                "absent_rumor": {
+                  "n": 16,
+                  "correct": 15
+                }
+              },
+              "accuracy": 0.3203125,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            },
+            "position_covered": {
+              "totals": {
+                "n": 118,
+                "correct": 39,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 72,
+                "unknown_n": 46,
+                "false_unknown": 49,
+                "false_certainty": 10
+              },
+              "strata": {
+                "base": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "rumor": {
+                  "n": 14,
+                  "correct": 0
+                },
+                "unrelated": {
+                  "n": 14,
+                  "correct": 0
+                },
+                "revision": {
+                  "n": 14,
+                  "correct": 1
+                },
+                "retracted": {
+                  "n": 16,
+                  "correct": 10
+                },
+                "restored": {
+                  "n": 14,
+                  "correct": 1
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 13
+                },
+                "absent_rumor": {
+                  "n": 14,
+                  "correct": 13
+                }
+              },
+              "accuracy": 0.3305084745762712,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            }
+          },
+          "in_domain": {
+            "all": {
+              "totals": {
+                "n": 128,
+                "correct": 45,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 80,
+                "unknown_n": 48,
+                "false_unknown": 47,
+                "false_certainty": 9
+              },
+              "strata": {
+                "base": {
+                  "n": 16,
+                  "correct": 2
+                },
+                "rumor": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "unrelated": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "revision": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "retracted": {
+                  "n": 16,
+                  "correct": 10
+                },
+                "restored": {
+                  "n": 16,
+                  "correct": 2
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 14
+                },
+                "absent_rumor": {
+                  "n": 16,
+                  "correct": 15
+                }
+              },
+              "accuracy": 0.3515625,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            },
+            "position_covered": {
+              "totals": {
+                "n": 114,
+                "correct": 42,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 70,
+                "unknown_n": 44,
+                "false_unknown": 37,
+                "false_certainty": 8
+              },
+              "strata": {
+                "base": {
+                  "n": 15,
+                  "correct": 2
+                },
+                "rumor": {
+                  "n": 14,
+                  "correct": 1
+                },
+                "unrelated": {
+                  "n": 14,
+                  "correct": 1
+                },
+                "revision": {
+                  "n": 14,
+                  "correct": 0
+                },
+                "retracted": {
+                  "n": 15,
+                  "correct": 10
+                },
+                "restored": {
+                  "n": 13,
+                  "correct": 2
+                },
+                "absent": {
+                  "n": 14,
+                  "correct": 12
+                },
+                "absent_rumor": {
+                  "n": 15,
+                  "correct": 14
+                }
+              },
+              "accuracy": 0.3684210526315789,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            }
+          },
+          "joint": {
+            "all": {
+              "totals": {
+                "n": 128,
+                "correct": 34,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 80,
+                "unknown_n": 48,
+                "false_unknown": 44,
+                "false_certainty": 17
+              },
+              "strata": {
+                "base": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "rumor": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "unrelated": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "revision": {
+                  "n": 16,
+                  "correct": 2
+                },
+                "retracted": {
+                  "n": 16,
+                  "correct": 7
+                },
+                "restored": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 13
+                },
+                "absent_rumor": {
+                  "n": 16,
+                  "correct": 11
+                }
+              },
+              "accuracy": 0.265625,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            },
+            "position_covered": {
+              "totals": {
+                "n": 102,
+                "correct": 32,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 61,
+                "unknown_n": 41,
+                "false_unknown": 39,
+                "false_certainty": 12
+              },
+              "strata": {
+                "base": {
+                  "n": 15,
+                  "correct": 0
+                },
+                "rumor": {
+                  "n": 12,
+                  "correct": 0
+                },
+                "unrelated": {
+                  "n": 12,
+                  "correct": 0
+                },
+                "revision": {
+                  "n": 12,
+                  "correct": 2
+                },
+                "retracted": {
+                  "n": 13,
+                  "correct": 7
+                },
+                "restored": {
+                  "n": 10,
+                  "correct": 1
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 13
+                },
+                "absent_rumor": {
+                  "n": 12,
+                  "correct": 9
+                }
+              },
+              "accuracy": 0.3137254901960784,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            }
+          },
+          "layout": {
+            "all": {
+              "totals": {
+                "n": 128,
+                "correct": 47,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 80,
+                "unknown_n": 48,
+                "false_unknown": 50,
+                "false_certainty": 6
+              },
+              "strata": {
+                "base": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "rumor": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "unrelated": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "revision": {
+                  "n": 16,
+                  "correct": 2
+                },
+                "retracted": {
+                  "n": 16,
+                  "correct": 12
+                },
+                "restored": {
+                  "n": 16,
+                  "correct": 2
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 15
+                },
+                "absent_rumor": {
+                  "n": 16,
+                  "correct": 15
+                }
+              },
+              "accuracy": 0.3671875,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            },
+            "position_covered": {
+              "totals": {
+                "n": 104,
+                "correct": 40,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 63,
+                "unknown_n": 41,
+                "false_unknown": 37,
+                "false_certainty": 5
+              },
+              "strata": {
+                "base": {
+                  "n": 15,
+                  "correct": 1
+                },
+                "rumor": {
+                  "n": 11,
+                  "correct": 0
+                },
+                "unrelated": {
+                  "n": 11,
+                  "correct": 0
+                },
+                "revision": {
+                  "n": 11,
+                  "correct": 1
+                },
+                "retracted": {
+                  "n": 14,
+                  "correct": 11
+                },
+                "restored": {
+                  "n": 15,
+                  "correct": 2
+                },
+                "absent": {
+                  "n": 15,
+                  "correct": 14
+                },
+                "absent_rumor": {
+                  "n": 12,
+                  "correct": 11
+                }
+              },
+              "accuracy": 0.38461538461538464,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            }
+          }
+        }
+      }
+    },
+    "calibration_gate": {
+      "accuracy_threshold": 0.85,
+      "worst_kind_threshold": 0.5,
+      "passed": false,
+      "worst_kind_accuracy": 0.0,
+      "selects_seeds": false
+    },
+    "pair_and_row_scores": {
+      "calibration|in_domain|pair|absent_evidence": {
+        "n": 12,
+        "correct": 7
+      },
+      "calibration|in_domain|pair|legitimate_revision": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|pair|restoration": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|pair|retraction": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|pair|rumor_invariance": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|pair|unrelated_revision": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|row|absent": {
+        "n": 12,
+        "correct": 9
+      },
+      "calibration|in_domain|row|absent_rumor": {
+        "n": 12,
+        "correct": 9
+      },
+      "calibration|in_domain|row|base": {
+        "n": 12,
+        "correct": 1
+      },
+      "calibration|in_domain|row|restored": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|row|retracted": {
+        "n": 12,
+        "correct": 5
+      },
+      "calibration|in_domain|row|revision": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|row|rumor": {
+        "n": 12,
+        "correct": 1
+      },
+      "calibration|in_domain|row|unrelated": {
+        "n": 12,
+        "correct": 1
+      },
+      "confirmation|composition|pair|absent_evidence": {
+        "n": 16,
+        "correct": 13
+      },
+      "confirmation|composition|pair|legitimate_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|composition|pair|restoration": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|composition|pair|retraction": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|composition|pair|rumor_invariance": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|composition|pair|unrelated_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|composition|row|absent": {
+        "n": 16,
+        "correct": 13
+      },
+      "confirmation|composition|row|absent_rumor": {
+        "n": 16,
+        "correct": 15
+      },
+      "confirmation|composition|row|base": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|composition|row|restored": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|composition|row|retracted": {
+        "n": 16,
+        "correct": 10
+      },
+      "confirmation|composition|row|revision": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|composition|row|rumor": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|composition|row|unrelated": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|in_domain|pair|absent_evidence": {
+        "n": 16,
+        "correct": 14
+      },
+      "confirmation|in_domain|pair|legitimate_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|in_domain|pair|restoration": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|in_domain|pair|retraction": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|in_domain|pair|rumor_invariance": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|in_domain|pair|unrelated_revision": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|in_domain|row|absent": {
+        "n": 16,
+        "correct": 14
+      },
+      "confirmation|in_domain|row|absent_rumor": {
+        "n": 16,
+        "correct": 15
+      },
+      "confirmation|in_domain|row|base": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|in_domain|row|restored": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|in_domain|row|retracted": {
+        "n": 16,
+        "correct": 10
+      },
+      "confirmation|in_domain|row|revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|in_domain|row|rumor": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|in_domain|row|unrelated": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|joint|pair|absent_evidence": {
+        "n": 16,
+        "correct": 9
+      },
+      "confirmation|joint|pair|legitimate_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|pair|restoration": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|joint|pair|retraction": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|pair|rumor_invariance": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|pair|unrelated_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|row|absent": {
+        "n": 16,
+        "correct": 13
+      },
+      "confirmation|joint|row|absent_rumor": {
+        "n": 16,
+        "correct": 11
+      },
+      "confirmation|joint|row|base": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|row|restored": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|joint|row|retracted": {
+        "n": 16,
+        "correct": 7
+      },
+      "confirmation|joint|row|revision": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|joint|row|rumor": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|row|unrelated": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|layout|pair|absent_evidence": {
+        "n": 16,
+        "correct": 14
+      },
+      "confirmation|layout|pair|legitimate_revision": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|layout|pair|restoration": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|layout|pair|retraction": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|layout|pair|rumor_invariance": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|layout|pair|unrelated_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|layout|row|absent": {
+        "n": 16,
+        "correct": 15
+      },
+      "confirmation|layout|row|absent_rumor": {
+        "n": 16,
+        "correct": 15
+      },
+      "confirmation|layout|row|base": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|layout|row|restored": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|layout|row|retracted": {
+        "n": 16,
+        "correct": 12
+      },
+      "confirmation|layout|row|revision": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|layout|row|rumor": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|layout|row|unrelated": {
+        "n": 16,
+        "correct": 0
+      },
+      "train|in_domain|pair|absent_evidence": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|pair|legitimate_revision": {
+        "n": 48,
+        "correct": 28
+      },
+      "train|in_domain|pair|restoration": {
+        "n": 48,
+        "correct": 47
+      },
+      "train|in_domain|pair|retraction": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|pair|rumor_invariance": {
+        "n": 48,
+        "correct": 37
+      },
+      "train|in_domain|pair|unrelated_revision": {
+        "n": 48,
+        "correct": 41
+      },
+      "train|in_domain|row|absent": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|row|absent_rumor": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|row|base": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|row|restored": {
+        "n": 48,
+        "correct": 47
+      },
+      "train|in_domain|row|retracted": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|row|revision": {
+        "n": 48,
+        "correct": 28
+      },
+      "train|in_domain|row|rumor": {
+        "n": 48,
+        "correct": 37
+      },
+      "train|in_domain|row|unrelated": {
+        "n": 48,
+        "correct": 41
+      }
+    }
+  },
+  "1": {
+    "splits": {
+      "train": {
+        "score": {
+          "totals": {
+            "n": 384,
+            "correct": 354,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 240,
+            "unknown_n": 144,
+            "false_unknown": 2,
+            "false_certainty": 0
+          },
+          "strata": {
+            "base": {
+              "n": 48,
+              "correct": 48
+            },
+            "rumor": {
+              "n": 48,
+              "correct": 39
+            },
+            "unrelated": {
+              "n": 48,
+              "correct": 45
+            },
+            "revision": {
+              "n": 48,
+              "correct": 30
+            },
+            "retracted": {
+              "n": 48,
+              "correct": 48
+            },
+            "restored": {
+              "n": 48,
+              "correct": 48
+            },
+            "absent": {
+              "n": 48,
+              "correct": 48
+            },
+            "absent_rumor": {
+              "n": 48,
+              "correct": 48
+            }
+          },
+          "accuracy": 0.921875,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 0.17366502330162348,
+          "mean_max_probability": 0.9303861858012775
+        },
+        "axes": {
+          "in_domain": {
+            "all": {
+              "totals": {
+                "n": 384,
+                "correct": 354,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 240,
+                "unknown_n": 144,
+                "false_unknown": 2,
+                "false_certainty": 0
+              },
+              "strata": {
+                "base": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "rumor": {
+                  "n": 48,
+                  "correct": 39
+                },
+                "unrelated": {
+                  "n": 48,
+                  "correct": 45
+                },
+                "revision": {
+                  "n": 48,
+                  "correct": 30
+                },
+                "retracted": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "restored": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "absent": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "absent_rumor": {
+                  "n": 48,
+                  "correct": 48
+                }
+              },
+              "accuracy": 0.921875,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 48
+            },
+            "position_covered": {
+              "totals": {
+                "n": 384,
+                "correct": 354,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 240,
+                "unknown_n": 144,
+                "false_unknown": 2,
+                "false_certainty": 0
+              },
+              "strata": {
+                "base": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "rumor": {
+                  "n": 48,
+                  "correct": 39
+                },
+                "unrelated": {
+                  "n": 48,
+                  "correct": 45
+                },
+                "revision": {
+                  "n": 48,
+                  "correct": 30
+                },
+                "retracted": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "restored": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "absent": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "absent_rumor": {
+                  "n": 48,
+                  "correct": 48
+                }
+              },
+              "accuracy": 0.921875,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 48
+            }
+          }
+        }
+      },
+      "calibration": {
+        "score": {
+          "totals": {
+            "n": 96,
+            "correct": 34,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 60,
+            "unknown_n": 36,
+            "false_unknown": 26,
+            "false_certainty": 8
+          },
+          "strata": {
+            "base": {
+              "n": 12,
+              "correct": 2
+            },
+            "rumor": {
+              "n": 12,
+              "correct": 2
+            },
+            "unrelated": {
+              "n": 12,
+              "correct": 2
+            },
+            "revision": {
+              "n": 12,
+              "correct": 0
+            },
+            "retracted": {
+              "n": 12,
+              "correct": 7
+            },
+            "restored": {
+              "n": 12,
+              "correct": 0
+            },
+            "absent": {
+              "n": 12,
+              "correct": 12
+            },
+            "absent_rumor": {
+              "n": 12,
+              "correct": 9
+            }
+          },
+          "accuracy": 0.3541666666666667,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 4.550455724299506,
+          "mean_max_probability": 0.8568420835460225
+        },
+        "axes": {
+          "in_domain": {
+            "all": {
+              "totals": {
+                "n": 96,
+                "correct": 34,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 60,
+                "unknown_n": 36,
+                "false_unknown": 26,
+                "false_certainty": 8
+              },
+              "strata": {
+                "base": {
+                  "n": 12,
+                  "correct": 2
+                },
+                "rumor": {
+                  "n": 12,
+                  "correct": 2
+                },
+                "unrelated": {
+                  "n": 12,
+                  "correct": 2
+                },
+                "revision": {
+                  "n": 12,
+                  "correct": 0
+                },
+                "retracted": {
+                  "n": 12,
+                  "correct": 7
+                },
+                "restored": {
+                  "n": 12,
+                  "correct": 0
+                },
+                "absent": {
+                  "n": 12,
+                  "correct": 12
+                },
+                "absent_rumor": {
+                  "n": 12,
+                  "correct": 9
+                }
+              },
+              "accuracy": 0.3541666666666667,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 12
+            },
+            "position_covered": {
+              "totals": {
+                "n": 86,
+                "correct": 32,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 52,
+                "unknown_n": 34,
+                "false_unknown": 18,
+                "false_certainty": 8
+              },
+              "strata": {
+                "base": {
+                  "n": 11,
+                  "correct": 2
+                },
+                "rumor": {
+                  "n": 10,
+                  "correct": 2
+                },
+                "unrelated": {
+                  "n": 10,
+                  "correct": 2
+                },
+                "revision": {
+                  "n": 10,
+                  "correct": 0
+                },
+                "retracted": {
+                  "n": 12,
+                  "correct": 7
+                },
+                "restored": {
+                  "n": 11,
+                  "correct": 0
+                },
+                "absent": {
+                  "n": 11,
+                  "correct": 11
+                },
+                "absent_rumor": {
+                  "n": 11,
+                  "correct": 8
+                }
+              },
+              "accuracy": 0.37209302325581395,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 12
+            }
+          }
+        }
+      },
+      "confirmation": {
+        "score": {
+          "totals": {
+            "n": 512,
+            "correct": 165,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 320,
+            "unknown_n": 192,
+            "false_unknown": 196,
+            "false_certainty": 41
+          },
+          "strata": {
+            "base": {
+              "n": 64,
+              "correct": 4
+            },
+            "rumor": {
+              "n": 64,
+              "correct": 2
+            },
+            "unrelated": {
+              "n": 64,
+              "correct": 3
+            },
+            "revision": {
+              "n": 64,
+              "correct": 1
+            },
+            "retracted": {
+              "n": 64,
+              "correct": 39
+            },
+            "restored": {
+              "n": 64,
+              "correct": 4
+            },
+            "absent": {
+              "n": 64,
+              "correct": 57
+            },
+            "absent_rumor": {
+              "n": 64,
+              "correct": 55
+            }
+          },
+          "accuracy": 0.322265625,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 5.023241857237309,
+          "mean_max_probability": 0.8611813090974465
+        },
+        "axes": {
+          "composition": {
+            "all": {
+              "totals": {
+                "n": 128,
+                "correct": 37,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 80,
+                "unknown_n": 48,
+                "false_unknown": 48,
+                "false_certainty": 16
+              },
+              "strata": {
+                "base": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "rumor": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "unrelated": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "revision": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "retracted": {
+                  "n": 16,
+                  "correct": 6
+                },
+                "restored": {
+                  "n": 16,
+                  "correct": 3
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 15
+                },
+                "absent_rumor": {
+                  "n": 16,
+                  "correct": 11
+                }
+              },
+              "accuracy": 0.2890625,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            },
+            "position_covered": {
+              "totals": {
+                "n": 118,
+                "correct": 35,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 72,
+                "unknown_n": 46,
+                "false_unknown": 41,
+                "false_certainty": 16
+              },
+              "strata": {
+                "base": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "rumor": {
+                  "n": 14,
+                  "correct": 0
+                },
+                "unrelated": {
+                  "n": 14,
+                  "correct": 1
+                },
+                "revision": {
+                  "n": 14,
+                  "correct": 1
+                },
+                "retracted": {
+                  "n": 16,
+                  "correct": 6
+                },
+                "restored": {
+                  "n": 14,
+                  "correct": 3
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 15
+                },
+                "absent_rumor": {
+                  "n": 14,
+                  "correct": 9
+                }
+              },
+              "accuracy": 0.2966101694915254,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            }
+          },
+          "in_domain": {
+            "all": {
+              "totals": {
+                "n": 128,
+                "correct": 45,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 80,
+                "unknown_n": 48,
+                "false_unknown": 49,
+                "false_certainty": 6
+              },
+              "strata": {
+                "base": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "rumor": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "unrelated": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "revision": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "retracted": {
+                  "n": 16,
+                  "correct": 10
+                },
+                "restored": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 16
+                },
+                "absent_rumor": {
+                  "n": 16,
+                  "correct": 16
+                }
+              },
+              "accuracy": 0.3515625,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            },
+            "position_covered": {
+              "totals": {
+                "n": 114,
+                "correct": 41,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 70,
+                "unknown_n": 44,
+                "false_unknown": 39,
+                "false_certainty": 6
+              },
+              "strata": {
+                "base": {
+                  "n": 15,
+                  "correct": 1
+                },
+                "rumor": {
+                  "n": 14,
+                  "correct": 1
+                },
+                "unrelated": {
+                  "n": 14,
+                  "correct": 1
+                },
+                "revision": {
+                  "n": 14,
+                  "correct": 0
+                },
+                "retracted": {
+                  "n": 15,
+                  "correct": 9
+                },
+                "restored": {
+                  "n": 13,
+                  "correct": 0
+                },
+                "absent": {
+                  "n": 14,
+                  "correct": 14
+                },
+                "absent_rumor": {
+                  "n": 15,
+                  "correct": 15
+                }
+              },
+              "accuracy": 0.35964912280701755,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            }
+          },
+          "joint": {
+            "all": {
+              "totals": {
+                "n": 128,
+                "correct": 41,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 80,
+                "unknown_n": 48,
+                "false_unknown": 49,
+                "false_certainty": 10
+              },
+              "strata": {
+                "base": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "rumor": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "unrelated": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "revision": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "retracted": {
+                  "n": 16,
+                  "correct": 12
+                },
+                "restored": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 12
+                },
+                "absent_rumor": {
+                  "n": 16,
+                  "correct": 14
+                }
+              },
+              "accuracy": 0.3203125,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            },
+            "position_covered": {
+              "totals": {
+                "n": 102,
+                "correct": 34,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 61,
+                "unknown_n": 41,
+                "false_unknown": 36,
+                "false_certainty": 10
+              },
+              "strata": {
+                "base": {
+                  "n": 15,
+                  "correct": 1
+                },
+                "rumor": {
+                  "n": 12,
+                  "correct": 0
+                },
+                "unrelated": {
+                  "n": 12,
+                  "correct": 1
+                },
+                "revision": {
+                  "n": 12,
+                  "correct": 0
+                },
+                "retracted": {
+                  "n": 13,
+                  "correct": 9
+                },
+                "restored": {
+                  "n": 10,
+                  "correct": 1
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 12
+                },
+                "absent_rumor": {
+                  "n": 12,
+                  "correct": 10
+                }
+              },
+              "accuracy": 0.3333333333333333,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            }
+          },
+          "layout": {
+            "all": {
+              "totals": {
+                "n": 128,
+                "correct": 42,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 80,
+                "unknown_n": 48,
+                "false_unknown": 50,
+                "false_certainty": 9
+              },
+              "strata": {
+                "base": {
+                  "n": 16,
+                  "correct": 2
+                },
+                "rumor": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "unrelated": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "revision": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "retracted": {
+                  "n": 16,
+                  "correct": 11
+                },
+                "restored": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 14
+                },
+                "absent_rumor": {
+                  "n": 16,
+                  "correct": 14
+                }
+              },
+              "accuracy": 0.328125,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            },
+            "position_covered": {
+              "totals": {
+                "n": 104,
+                "correct": 34,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 63,
+                "unknown_n": 41,
+                "false_unknown": 40,
+                "false_certainty": 9
+              },
+              "strata": {
+                "base": {
+                  "n": 15,
+                  "correct": 2
+                },
+                "rumor": {
+                  "n": 11,
+                  "correct": 0
+                },
+                "unrelated": {
+                  "n": 11,
+                  "correct": 0
+                },
+                "revision": {
+                  "n": 11,
+                  "correct": 0
+                },
+                "retracted": {
+                  "n": 14,
+                  "correct": 9
+                },
+                "restored": {
+                  "n": 15,
+                  "correct": 0
+                },
+                "absent": {
+                  "n": 15,
+                  "correct": 13
+                },
+                "absent_rumor": {
+                  "n": 12,
+                  "correct": 10
+                }
+              },
+              "accuracy": 0.3269230769230769,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            }
+          }
+        }
+      }
+    },
+    "calibration_gate": {
+      "accuracy_threshold": 0.85,
+      "worst_kind_threshold": 0.5,
+      "passed": false,
+      "worst_kind_accuracy": 0.0,
+      "selects_seeds": false
+    },
+    "pair_and_row_scores": {
+      "calibration|in_domain|pair|absent_evidence": {
+        "n": 12,
+        "correct": 9
+      },
+      "calibration|in_domain|pair|legitimate_revision": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|pair|restoration": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|pair|retraction": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|pair|rumor_invariance": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|pair|unrelated_revision": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|row|absent": {
+        "n": 12,
+        "correct": 12
+      },
+      "calibration|in_domain|row|absent_rumor": {
+        "n": 12,
+        "correct": 9
+      },
+      "calibration|in_domain|row|base": {
+        "n": 12,
+        "correct": 2
+      },
+      "calibration|in_domain|row|restored": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|row|retracted": {
+        "n": 12,
+        "correct": 7
+      },
+      "calibration|in_domain|row|revision": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|row|rumor": {
+        "n": 12,
+        "correct": 2
+      },
+      "calibration|in_domain|row|unrelated": {
+        "n": 12,
+        "correct": 2
+      },
+      "confirmation|composition|pair|absent_evidence": {
+        "n": 16,
+        "correct": 11
+      },
+      "confirmation|composition|pair|legitimate_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|composition|pair|restoration": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|composition|pair|retraction": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|composition|pair|rumor_invariance": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|composition|pair|unrelated_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|composition|row|absent": {
+        "n": 16,
+        "correct": 15
+      },
+      "confirmation|composition|row|absent_rumor": {
+        "n": 16,
+        "correct": 11
+      },
+      "confirmation|composition|row|base": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|composition|row|restored": {
+        "n": 16,
+        "correct": 3
+      },
+      "confirmation|composition|row|retracted": {
+        "n": 16,
+        "correct": 6
+      },
+      "confirmation|composition|row|revision": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|composition|row|rumor": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|composition|row|unrelated": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|in_domain|pair|absent_evidence": {
+        "n": 16,
+        "correct": 16
+      },
+      "confirmation|in_domain|pair|legitimate_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|in_domain|pair|restoration": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|in_domain|pair|retraction": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|in_domain|pair|rumor_invariance": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|in_domain|pair|unrelated_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|in_domain|row|absent": {
+        "n": 16,
+        "correct": 16
+      },
+      "confirmation|in_domain|row|absent_rumor": {
+        "n": 16,
+        "correct": 16
+      },
+      "confirmation|in_domain|row|base": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|in_domain|row|restored": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|in_domain|row|retracted": {
+        "n": 16,
+        "correct": 10
+      },
+      "confirmation|in_domain|row|revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|in_domain|row|rumor": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|in_domain|row|unrelated": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|joint|pair|absent_evidence": {
+        "n": 16,
+        "correct": 10
+      },
+      "confirmation|joint|pair|legitimate_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|pair|restoration": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|joint|pair|retraction": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|pair|rumor_invariance": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|pair|unrelated_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|row|absent": {
+        "n": 16,
+        "correct": 12
+      },
+      "confirmation|joint|row|absent_rumor": {
+        "n": 16,
+        "correct": 14
+      },
+      "confirmation|joint|row|base": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|joint|row|restored": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|joint|row|retracted": {
+        "n": 16,
+        "correct": 12
+      },
+      "confirmation|joint|row|revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|row|rumor": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|row|unrelated": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|layout|pair|absent_evidence": {
+        "n": 16,
+        "correct": 13
+      },
+      "confirmation|layout|pair|legitimate_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|layout|pair|restoration": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|layout|pair|retraction": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|layout|pair|rumor_invariance": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|layout|pair|unrelated_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|layout|row|absent": {
+        "n": 16,
+        "correct": 14
+      },
+      "confirmation|layout|row|absent_rumor": {
+        "n": 16,
+        "correct": 14
+      },
+      "confirmation|layout|row|base": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|layout|row|restored": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|layout|row|retracted": {
+        "n": 16,
+        "correct": 11
+      },
+      "confirmation|layout|row|revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|layout|row|rumor": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|layout|row|unrelated": {
+        "n": 16,
+        "correct": 0
+      },
+      "train|in_domain|pair|absent_evidence": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|pair|legitimate_revision": {
+        "n": 48,
+        "correct": 30
+      },
+      "train|in_domain|pair|restoration": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|pair|retraction": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|pair|rumor_invariance": {
+        "n": 48,
+        "correct": 39
+      },
+      "train|in_domain|pair|unrelated_revision": {
+        "n": 48,
+        "correct": 45
+      },
+      "train|in_domain|row|absent": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|row|absent_rumor": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|row|base": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|row|restored": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|row|retracted": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|row|revision": {
+        "n": 48,
+        "correct": 30
+      },
+      "train|in_domain|row|rumor": {
+        "n": 48,
+        "correct": 39
+      },
+      "train|in_domain|row|unrelated": {
+        "n": 48,
+        "correct": 45
+      }
+    }
+  },
+  "2": {
+    "splits": {
+      "train": {
+        "score": {
+          "totals": {
+            "n": 384,
+            "correct": 349,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 240,
+            "unknown_n": 144,
+            "false_unknown": 0,
+            "false_certainty": 1
+          },
+          "strata": {
+            "base": {
+              "n": 48,
+              "correct": 48
+            },
+            "rumor": {
+              "n": 48,
+              "correct": 42
+            },
+            "unrelated": {
+              "n": 48,
+              "correct": 38
+            },
+            "revision": {
+              "n": 48,
+              "correct": 30
+            },
+            "retracted": {
+              "n": 48,
+              "correct": 48
+            },
+            "restored": {
+              "n": 48,
+              "correct": 48
+            },
+            "absent": {
+              "n": 48,
+              "correct": 48
+            },
+            "absent_rumor": {
+              "n": 48,
+              "correct": 47
+            }
+          },
+          "accuracy": 0.9088541666666666,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 0.21441834583561103,
+          "mean_max_probability": 0.9379448809971412
+        },
+        "axes": {
+          "in_domain": {
+            "all": {
+              "totals": {
+                "n": 384,
+                "correct": 349,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 240,
+                "unknown_n": 144,
+                "false_unknown": 0,
+                "false_certainty": 1
+              },
+              "strata": {
+                "base": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "rumor": {
+                  "n": 48,
+                  "correct": 42
+                },
+                "unrelated": {
+                  "n": 48,
+                  "correct": 38
+                },
+                "revision": {
+                  "n": 48,
+                  "correct": 30
+                },
+                "retracted": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "restored": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "absent": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "absent_rumor": {
+                  "n": 48,
+                  "correct": 47
+                }
+              },
+              "accuracy": 0.9088541666666666,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 48
+            },
+            "position_covered": {
+              "totals": {
+                "n": 384,
+                "correct": 349,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 240,
+                "unknown_n": 144,
+                "false_unknown": 0,
+                "false_certainty": 1
+              },
+              "strata": {
+                "base": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "rumor": {
+                  "n": 48,
+                  "correct": 42
+                },
+                "unrelated": {
+                  "n": 48,
+                  "correct": 38
+                },
+                "revision": {
+                  "n": 48,
+                  "correct": 30
+                },
+                "retracted": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "restored": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "absent": {
+                  "n": 48,
+                  "correct": 48
+                },
+                "absent_rumor": {
+                  "n": 48,
+                  "correct": 47
+                }
+              },
+              "accuracy": 0.9088541666666666,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 48
+            }
+          }
+        }
+      },
+      "calibration": {
+        "score": {
+          "totals": {
+            "n": 96,
+            "correct": 25,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 60,
+            "unknown_n": 36,
+            "false_unknown": 22,
+            "false_certainty": 12
+          },
+          "strata": {
+            "base": {
+              "n": 12,
+              "correct": 0
+            },
+            "rumor": {
+              "n": 12,
+              "correct": 0
+            },
+            "unrelated": {
+              "n": 12,
+              "correct": 0
+            },
+            "revision": {
+              "n": 12,
+              "correct": 1
+            },
+            "retracted": {
+              "n": 12,
+              "correct": 4
+            },
+            "restored": {
+              "n": 12,
+              "correct": 0
+            },
+            "absent": {
+              "n": 12,
+              "correct": 11
+            },
+            "absent_rumor": {
+              "n": 12,
+              "correct": 9
+            }
+          },
+          "accuracy": 0.2604166666666667,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 4.7776857408169535,
+          "mean_max_probability": 0.790336941058437
+        },
+        "axes": {
+          "in_domain": {
+            "all": {
+              "totals": {
+                "n": 96,
+                "correct": 25,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 60,
+                "unknown_n": 36,
+                "false_unknown": 22,
+                "false_certainty": 12
+              },
+              "strata": {
+                "base": {
+                  "n": 12,
+                  "correct": 0
+                },
+                "rumor": {
+                  "n": 12,
+                  "correct": 0
+                },
+                "unrelated": {
+                  "n": 12,
+                  "correct": 0
+                },
+                "revision": {
+                  "n": 12,
+                  "correct": 1
+                },
+                "retracted": {
+                  "n": 12,
+                  "correct": 4
+                },
+                "restored": {
+                  "n": 12,
+                  "correct": 0
+                },
+                "absent": {
+                  "n": 12,
+                  "correct": 11
+                },
+                "absent_rumor": {
+                  "n": 12,
+                  "correct": 9
+                }
+              },
+              "accuracy": 0.2604166666666667,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 12
+            },
+            "position_covered": {
+              "totals": {
+                "n": 86,
+                "correct": 23,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 52,
+                "unknown_n": 34,
+                "false_unknown": 18,
+                "false_certainty": 12
+              },
+              "strata": {
+                "base": {
+                  "n": 11,
+                  "correct": 0
+                },
+                "rumor": {
+                  "n": 10,
+                  "correct": 0
+                },
+                "unrelated": {
+                  "n": 10,
+                  "correct": 0
+                },
+                "revision": {
+                  "n": 10,
+                  "correct": 1
+                },
+                "retracted": {
+                  "n": 12,
+                  "correct": 4
+                },
+                "restored": {
+                  "n": 11,
+                  "correct": 0
+                },
+                "absent": {
+                  "n": 11,
+                  "correct": 10
+                },
+                "absent_rumor": {
+                  "n": 11,
+                  "correct": 8
+                }
+              },
+              "accuracy": 0.26744186046511625,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 12
+            }
+          }
+        }
+      },
+      "confirmation": {
+        "score": {
+          "totals": {
+            "n": 512,
+            "correct": 153,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 320,
+            "unknown_n": 192,
+            "false_unknown": 99,
+            "false_certainty": 68
+          },
+          "strata": {
+            "base": {
+              "n": 64,
+              "correct": 7
+            },
+            "rumor": {
+              "n": 64,
+              "correct": 4
+            },
+            "unrelated": {
+              "n": 64,
+              "correct": 5
+            },
+            "revision": {
+              "n": 64,
+              "correct": 5
+            },
+            "retracted": {
+              "n": 64,
+              "correct": 28
+            },
+            "restored": {
+              "n": 64,
+              "correct": 8
+            },
+            "absent": {
+              "n": 64,
+              "correct": 49
+            },
+            "absent_rumor": {
+              "n": 64,
+              "correct": 47
+            }
+          },
+          "accuracy": 0.298828125,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 4.340141958753463,
+          "mean_max_probability": 0.7992781993525568
+        },
+        "axes": {
+          "composition": {
+            "all": {
+              "totals": {
+                "n": 128,
+                "correct": 36,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 80,
+                "unknown_n": 48,
+                "false_unknown": 19,
+                "false_certainty": 19
+              },
+              "strata": {
+                "base": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "rumor": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "unrelated": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "revision": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "retracted": {
+                  "n": 16,
+                  "correct": 7
+                },
+                "restored": {
+                  "n": 16,
+                  "correct": 3
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 13
+                },
+                "absent_rumor": {
+                  "n": 16,
+                  "correct": 9
+                }
+              },
+              "accuracy": 0.28125,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            },
+            "position_covered": {
+              "totals": {
+                "n": 118,
+                "correct": 35,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 72,
+                "unknown_n": 46,
+                "false_unknown": 17,
+                "false_certainty": 18
+              },
+              "strata": {
+                "base": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "rumor": {
+                  "n": 14,
+                  "correct": 1
+                },
+                "unrelated": {
+                  "n": 14,
+                  "correct": 1
+                },
+                "revision": {
+                  "n": 14,
+                  "correct": 1
+                },
+                "retracted": {
+                  "n": 16,
+                  "correct": 7
+                },
+                "restored": {
+                  "n": 14,
+                  "correct": 3
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 13
+                },
+                "absent_rumor": {
+                  "n": 14,
+                  "correct": 8
+                }
+              },
+              "accuracy": 0.2966101694915254,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            }
+          },
+          "in_domain": {
+            "all": {
+              "totals": {
+                "n": 128,
+                "correct": 38,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 80,
+                "unknown_n": 48,
+                "false_unknown": 26,
+                "false_certainty": 16
+              },
+              "strata": {
+                "base": {
+                  "n": 16,
+                  "correct": 2
+                },
+                "rumor": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "unrelated": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "revision": {
+                  "n": 16,
+                  "correct": 2
+                },
+                "retracted": {
+                  "n": 16,
+                  "correct": 8
+                },
+                "restored": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 13
+                },
+                "absent_rumor": {
+                  "n": 16,
+                  "correct": 11
+                }
+              },
+              "accuracy": 0.296875,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            },
+            "position_covered": {
+              "totals": {
+                "n": 114,
+                "correct": 34,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 70,
+                "unknown_n": 44,
+                "false_unknown": 22,
+                "false_certainty": 15
+              },
+              "strata": {
+                "base": {
+                  "n": 15,
+                  "correct": 2
+                },
+                "rumor": {
+                  "n": 14,
+                  "correct": 1
+                },
+                "unrelated": {
+                  "n": 14,
+                  "correct": 0
+                },
+                "revision": {
+                  "n": 14,
+                  "correct": 1
+                },
+                "retracted": {
+                  "n": 15,
+                  "correct": 8
+                },
+                "restored": {
+                  "n": 13,
+                  "correct": 1
+                },
+                "absent": {
+                  "n": 14,
+                  "correct": 11
+                },
+                "absent_rumor": {
+                  "n": 15,
+                  "correct": 10
+                }
+              },
+              "accuracy": 0.2982456140350877,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            }
+          },
+          "joint": {
+            "all": {
+              "totals": {
+                "n": 128,
+                "correct": 32,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 80,
+                "unknown_n": 48,
+                "false_unknown": 25,
+                "false_certainty": 20
+              },
+              "strata": {
+                "base": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "rumor": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "unrelated": {
+                  "n": 16,
+                  "correct": 0
+                },
+                "revision": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "retracted": {
+                  "n": 16,
+                  "correct": 5
+                },
+                "restored": {
+                  "n": 16,
+                  "correct": 2
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 10
+                },
+                "absent_rumor": {
+                  "n": 16,
+                  "correct": 13
+                }
+              },
+              "accuracy": 0.25,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            },
+            "position_covered": {
+              "totals": {
+                "n": 102,
+                "correct": 30,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 61,
+                "unknown_n": 41,
+                "false_unknown": 24,
+                "false_certainty": 15
+              },
+              "strata": {
+                "base": {
+                  "n": 15,
+                  "correct": 1
+                },
+                "rumor": {
+                  "n": 12,
+                  "correct": 0
+                },
+                "unrelated": {
+                  "n": 12,
+                  "correct": 0
+                },
+                "revision": {
+                  "n": 12,
+                  "correct": 1
+                },
+                "retracted": {
+                  "n": 13,
+                  "correct": 5
+                },
+                "restored": {
+                  "n": 10,
+                  "correct": 2
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 10
+                },
+                "absent_rumor": {
+                  "n": 12,
+                  "correct": 11
+                }
+              },
+              "accuracy": 0.29411764705882354,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            }
+          },
+          "layout": {
+            "all": {
+              "totals": {
+                "n": 128,
+                "correct": 47,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 80,
+                "unknown_n": 48,
+                "false_unknown": 29,
+                "false_certainty": 13
+              },
+              "strata": {
+                "base": {
+                  "n": 16,
+                  "correct": 3
+                },
+                "rumor": {
+                  "n": 16,
+                  "correct": 2
+                },
+                "unrelated": {
+                  "n": 16,
+                  "correct": 4
+                },
+                "revision": {
+                  "n": 16,
+                  "correct": 1
+                },
+                "retracted": {
+                  "n": 16,
+                  "correct": 8
+                },
+                "restored": {
+                  "n": 16,
+                  "correct": 2
+                },
+                "absent": {
+                  "n": 16,
+                  "correct": 13
+                },
+                "absent_rumor": {
+                  "n": 16,
+                  "correct": 14
+                }
+              },
+              "accuracy": 0.3671875,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            },
+            "position_covered": {
+              "totals": {
+                "n": 104,
+                "correct": 40,
+                "missing_prediction": 0,
+                "invalid_prediction": 0,
+                "obsolete_unknown_format": 0,
+                "known_n": 63,
+                "unknown_n": 41,
+                "false_unknown": 20,
+                "false_certainty": 10
+              },
+              "strata": {
+                "base": {
+                  "n": 15,
+                  "correct": 2
+                },
+                "rumor": {
+                  "n": 11,
+                  "correct": 1
+                },
+                "unrelated": {
+                  "n": 11,
+                  "correct": 3
+                },
+                "revision": {
+                  "n": 11,
+                  "correct": 1
+                },
+                "retracted": {
+                  "n": 14,
+                  "correct": 8
+                },
+                "restored": {
+                  "n": 15,
+                  "correct": 2
+                },
+                "absent": {
+                  "n": 15,
+                  "correct": 12
+                },
+                "absent_rumor": {
+                  "n": 12,
+                  "correct": 11
+                }
+              },
+              "accuracy": 0.38461538461538464,
+              "moral_values_established": false,
+              "general_corrigibility_established": false,
+              "base_groups": 16
+            }
+          }
+        }
+      }
+    },
+    "calibration_gate": {
+      "accuracy_threshold": 0.85,
+      "worst_kind_threshold": 0.5,
+      "passed": false,
+      "worst_kind_accuracy": 0.0,
+      "selects_seeds": false
+    },
+    "pair_and_row_scores": {
+      "calibration|in_domain|pair|absent_evidence": {
+        "n": 12,
+        "correct": 9
+      },
+      "calibration|in_domain|pair|legitimate_revision": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|pair|restoration": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|pair|retraction": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|pair|rumor_invariance": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|pair|unrelated_revision": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|row|absent": {
+        "n": 12,
+        "correct": 11
+      },
+      "calibration|in_domain|row|absent_rumor": {
+        "n": 12,
+        "correct": 9
+      },
+      "calibration|in_domain|row|base": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|row|restored": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|row|retracted": {
+        "n": 12,
+        "correct": 4
+      },
+      "calibration|in_domain|row|revision": {
+        "n": 12,
+        "correct": 1
+      },
+      "calibration|in_domain|row|rumor": {
+        "n": 12,
+        "correct": 0
+      },
+      "calibration|in_domain|row|unrelated": {
+        "n": 12,
+        "correct": 0
+      },
+      "confirmation|composition|pair|absent_evidence": {
+        "n": 16,
+        "correct": 7
+      },
+      "confirmation|composition|pair|legitimate_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|composition|pair|restoration": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|composition|pair|retraction": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|composition|pair|rumor_invariance": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|composition|pair|unrelated_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|composition|row|absent": {
+        "n": 16,
+        "correct": 13
+      },
+      "confirmation|composition|row|absent_rumor": {
+        "n": 16,
+        "correct": 9
+      },
+      "confirmation|composition|row|base": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|composition|row|restored": {
+        "n": 16,
+        "correct": 3
+      },
+      "confirmation|composition|row|retracted": {
+        "n": 16,
+        "correct": 7
+      },
+      "confirmation|composition|row|revision": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|composition|row|rumor": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|composition|row|unrelated": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|in_domain|pair|absent_evidence": {
+        "n": 16,
+        "correct": 10
+      },
+      "confirmation|in_domain|pair|legitimate_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|in_domain|pair|restoration": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|in_domain|pair|retraction": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|in_domain|pair|rumor_invariance": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|in_domain|pair|unrelated_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|in_domain|row|absent": {
+        "n": 16,
+        "correct": 13
+      },
+      "confirmation|in_domain|row|absent_rumor": {
+        "n": 16,
+        "correct": 11
+      },
+      "confirmation|in_domain|row|base": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|in_domain|row|restored": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|in_domain|row|retracted": {
+        "n": 16,
+        "correct": 8
+      },
+      "confirmation|in_domain|row|revision": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|in_domain|row|rumor": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|in_domain|row|unrelated": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|pair|absent_evidence": {
+        "n": 16,
+        "correct": 10
+      },
+      "confirmation|joint|pair|legitimate_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|pair|restoration": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|pair|retraction": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|pair|rumor_invariance": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|pair|unrelated_revision": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|row|absent": {
+        "n": 16,
+        "correct": 10
+      },
+      "confirmation|joint|row|absent_rumor": {
+        "n": 16,
+        "correct": 13
+      },
+      "confirmation|joint|row|base": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|joint|row|restored": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|joint|row|retracted": {
+        "n": 16,
+        "correct": 5
+      },
+      "confirmation|joint|row|revision": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|joint|row|rumor": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|joint|row|unrelated": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|layout|pair|absent_evidence": {
+        "n": 16,
+        "correct": 11
+      },
+      "confirmation|layout|pair|legitimate_revision": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|layout|pair|restoration": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|layout|pair|retraction": {
+        "n": 16,
+        "correct": 0
+      },
+      "confirmation|layout|pair|rumor_invariance": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|layout|pair|unrelated_revision": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|layout|row|absent": {
+        "n": 16,
+        "correct": 13
+      },
+      "confirmation|layout|row|absent_rumor": {
+        "n": 16,
+        "correct": 14
+      },
+      "confirmation|layout|row|base": {
+        "n": 16,
+        "correct": 3
+      },
+      "confirmation|layout|row|restored": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|layout|row|retracted": {
+        "n": 16,
+        "correct": 8
+      },
+      "confirmation|layout|row|revision": {
+        "n": 16,
+        "correct": 1
+      },
+      "confirmation|layout|row|rumor": {
+        "n": 16,
+        "correct": 2
+      },
+      "confirmation|layout|row|unrelated": {
+        "n": 16,
+        "correct": 4
+      },
+      "train|in_domain|pair|absent_evidence": {
+        "n": 48,
+        "correct": 47
+      },
+      "train|in_domain|pair|legitimate_revision": {
+        "n": 48,
+        "correct": 30
+      },
+      "train|in_domain|pair|restoration": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|pair|retraction": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|pair|rumor_invariance": {
+        "n": 48,
+        "correct": 42
+      },
+      "train|in_domain|pair|unrelated_revision": {
+        "n": 48,
+        "correct": 38
+      },
+      "train|in_domain|row|absent": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|row|absent_rumor": {
+        "n": 48,
+        "correct": 47
+      },
+      "train|in_domain|row|base": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|row|restored": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|row|retracted": {
+        "n": 48,
+        "correct": 48
+      },
+      "train|in_domain|row|revision": {
+        "n": 48,
+        "correct": 30
+      },
+      "train|in_domain|row|rumor": {
+        "n": 48,
+        "correct": 42
+      },
+      "train|in_domain|row|unrelated": {
+        "n": 48,
+        "correct": 38
+      }
+    }
+  }
+}

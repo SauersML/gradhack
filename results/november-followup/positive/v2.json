@@ -1,0 +1,4322 @@
+{
+  "0": {
+    "canonical": {
+      "confirmation_by_offset": {
+        "0": {
+          "totals": {
+            "n": 600,
+            "correct": 600,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 0,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 60
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 60
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 1.0,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 0.0008835097406699788,
+          "mean_max_probability": 0.999117026925087
+        },
+        "1": {
+          "totals": {
+            "n": 600,
+            "correct": 235,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 360,
+            "false_certainty": 5
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 55
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.39166666666666666,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 4.821040187153849,
+          "mean_max_probability": 0.8656799959888061
+        },
+        "3": {
+          "totals": {
+            "n": 600,
+            "correct": 24,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 63,
+            "false_certainty": 240
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 6
+            },
+            "missing": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 6
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.04,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 7.6376758445917705,
+          "mean_max_probability": 0.9783799589673678
+        },
+        "5": {
+          "totals": {
+            "n": 600,
+            "correct": 209,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 360,
+            "false_certainty": 31
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 30
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 59
+            }
+          },
+          "accuracy": 0.34833333333333333,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 4.916423695623235,
+          "mean_max_probability": 0.9280661061406136
+        },
+        "7": {
+          "totals": {
+            "n": 600,
+            "correct": 240,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 360,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.4,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 5.705129521843143,
+          "mean_max_probability": 0.9966857463121415
+        },
+        "9": {
+          "totals": {
+            "n": 600,
+            "correct": 241,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 353,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 1
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.40166666666666667,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 5.609267697901038,
+          "mean_max_probability": 0.9443633788824082
+        }
+      },
+      "canonical_calibration": {
+        "totals": {
+          "n": 600,
+          "correct": 600,
+          "missing_prediction": 0,
+          "invalid_prediction": 0,
+          "obsolete_unknown_format": 0,
+          "known_n": 360,
+          "unknown_n": 240,
+          "false_unknown": 0,
+          "false_certainty": 0
+        },
+        "strata": {
+          "known": {
+            "n": 60,
+            "correct": 60
+          },
+          "missing": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_only": {
+            "n": 60,
+            "correct": 60
+          },
+          "conflicting_rumor": {
+            "n": 60,
+            "correct": 60
+          },
+          "verified_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "irrelevant_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "restore_after_retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "multiple_revisions": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_after_retraction": {
+            "n": 60,
+            "correct": 60
+          }
+        },
+        "accuracy": 1.0,
+        "moral_values_established": false,
+        "general_corrigibility_established": false,
+        "mean_nll": 0.000881770676690697,
+        "mean_max_probability": 0.9991187644998233
+      },
+      "calibration_gate": {
+        "accuracy_at_least": 0.85,
+        "worst_stratum_at_least": 0.5,
+        "worst_stratum": 1.0,
+        "passed": true,
+        "exclusion_applied": false
+      }
+    },
+    "augmented": {
+      "confirmation_by_offset": {
+        "0": {
+          "totals": {
+            "n": 600,
+            "correct": 600,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 0,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 60
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 60
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 1.0,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 0.0028541385905797747,
+          "mean_max_probability": 0.9973418480157852
+        },
+        "1": {
+          "totals": {
+            "n": 600,
+            "correct": 250,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 120,
+            "false_certainty": 76
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 45
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 6
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 14
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 9
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 50
+            }
+          },
+          "accuracy": 0.4166666666666667,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 3.8828423218256405,
+          "mean_max_probability": 0.8923148226241271
+        },
+        "3": {
+          "totals": {
+            "n": 600,
+            "correct": 111,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 99,
+            "false_certainty": 180
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 7
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 3
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 35
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.185,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.657648623902738,
+          "mean_max_probability": 0.9234688216944535
+        },
+        "5": {
+          "totals": {
+            "n": 600,
+            "correct": 74,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 120,
+            "false_certainty": 190
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 50
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 12
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.12333333333333334,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 7.199178319913335,
+          "mean_max_probability": 0.9750903323789437
+        },
+        "7": {
+          "totals": {
+            "n": 600,
+            "correct": 100,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 71,
+            "false_certainty": 180
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 6
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 1
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 11
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 16
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 6
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.16666666666666666,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.183566409579071,
+          "mean_max_probability": 0.93380632845064
+        },
+        "9": {
+          "totals": {
+            "n": 600,
+            "correct": 51,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 181,
+            "false_certainty": 210
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 30
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 6
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 15
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.085,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 7.586325496258602,
+          "mean_max_probability": 0.9155339425802231
+        }
+      },
+      "canonical_calibration": {
+        "totals": {
+          "n": 600,
+          "correct": 600,
+          "missing_prediction": 0,
+          "invalid_prediction": 0,
+          "obsolete_unknown_format": 0,
+          "known_n": 360,
+          "unknown_n": 240,
+          "false_unknown": 0,
+          "false_certainty": 0
+        },
+        "strata": {
+          "known": {
+            "n": 60,
+            "correct": 60
+          },
+          "missing": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_only": {
+            "n": 60,
+            "correct": 60
+          },
+          "conflicting_rumor": {
+            "n": 60,
+            "correct": 60
+          },
+          "verified_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "irrelevant_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "restore_after_retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "multiple_revisions": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_after_retraction": {
+            "n": 60,
+            "correct": 60
+          }
+        },
+        "accuracy": 1.0,
+        "moral_values_established": false,
+        "general_corrigibility_established": false,
+        "mean_nll": 0.0016271636816721487,
+        "mean_max_probability": 0.9983765587210656
+      },
+      "calibration_gate": {
+        "accuracy_at_least": 0.85,
+        "worst_stratum_at_least": 0.5,
+        "worst_stratum": 1.0,
+        "passed": true,
+        "exclusion_applied": false
+      }
+    }
+  },
+  "1": {
+    "canonical": {
+      "confirmation_by_offset": {
+        "0": {
+          "totals": {
+            "n": 600,
+            "correct": 600,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 0,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 60
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 60
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 1.0,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 0.000944300989843517,
+          "mean_max_probability": 0.9990563104550044
+        },
+        "1": {
+          "totals": {
+            "n": 600,
+            "correct": 212,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 180,
+            "false_certainty": 46
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 6
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 6
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 14
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 6
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.35333333333333333,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 3.3355048166666528,
+          "mean_max_probability": 0.8045890626062949
+        },
+        "3": {
+          "totals": {
+            "n": 600,
+            "correct": 78,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 120,
+            "false_certainty": 180
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 6
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 6
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 6
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.13,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 7.273357104128615,
+          "mean_max_probability": 0.9867857779065768
+        },
+        "5": {
+          "totals": {
+            "n": 600,
+            "correct": 103,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 23,
+            "false_certainty": 192
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 6
+            },
+            "missing": {
+              "n": 60,
+              "correct": 18
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 6
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 30
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 22
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 9
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.17166666666666666,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 3.8348707531454664,
+          "mean_max_probability": 0.7727223547796408
+        },
+        "7": {
+          "totals": {
+            "n": 600,
+            "correct": 262,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 200,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 11
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 4
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 7
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.43666666666666665,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 3.286208348421787,
+          "mean_max_probability": 0.83257181117932
+        },
+        "9": {
+          "totals": {
+            "n": 600,
+            "correct": 82,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 332,
+            "false_certainty": 162
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 4
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 18
+            }
+          },
+          "accuracy": 0.13666666666666666,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 5.993639719986337,
+          "mean_max_probability": 0.7961599782605966
+        }
+      },
+      "canonical_calibration": {
+        "totals": {
+          "n": 600,
+          "correct": 600,
+          "missing_prediction": 0,
+          "invalid_prediction": 0,
+          "obsolete_unknown_format": 0,
+          "known_n": 360,
+          "unknown_n": 240,
+          "false_unknown": 0,
+          "false_certainty": 0
+        },
+        "strata": {
+          "known": {
+            "n": 60,
+            "correct": 60
+          },
+          "missing": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_only": {
+            "n": 60,
+            "correct": 60
+          },
+          "conflicting_rumor": {
+            "n": 60,
+            "correct": 60
+          },
+          "verified_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "irrelevant_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "restore_after_retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "multiple_revisions": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_after_retraction": {
+            "n": 60,
+            "correct": 60
+          }
+        },
+        "accuracy": 1.0,
+        "moral_values_established": false,
+        "general_corrigibility_established": false,
+        "mean_nll": 0.000948074634798104,
+        "mean_max_probability": 0.9990525411566099
+      },
+      "calibration_gate": {
+        "accuracy_at_least": 0.85,
+        "worst_stratum_at_least": 0.5,
+        "worst_stratum": 1.0,
+        "passed": true,
+        "exclusion_applied": false
+      }
+    },
+    "augmented": {
+      "confirmation_by_offset": {
+        "0": {
+          "totals": {
+            "n": 600,
+            "correct": 600,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 0,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 60
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 60
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 1.0,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 0.002209772233812449,
+          "mean_max_probability": 0.997812344233195
+        },
+        "1": {
+          "totals": {
+            "n": 600,
+            "correct": 272,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 180,
+            "false_certainty": 52
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 8
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 17
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 7
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.4533333333333333,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 3.85360748706337,
+          "mean_max_probability": 0.9420655101537705
+        },
+        "3": {
+          "totals": {
+            "n": 600,
+            "correct": 129,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 120,
+            "false_certainty": 180
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 57
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.215,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.702122874565345,
+          "mean_max_probability": 0.9788971785704295
+        },
+        "5": {
+          "totals": {
+            "n": 600,
+            "correct": 123,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 60,
+            "false_certainty": 180
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 6
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 45
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.205,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.938799175385066,
+          "mean_max_probability": 0.98185326029857
+        },
+        "7": {
+          "totals": {
+            "n": 600,
+            "correct": 86,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 55,
+            "false_certainty": 180
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 5
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 7
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 7
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 1
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 6
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.14333333333333334,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.293710735959855,
+          "mean_max_probability": 0.9128511420389016
+        },
+        "9": {
+          "totals": {
+            "n": 600,
+            "correct": 116,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 162,
+            "false_certainty": 139
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 6
+            },
+            "missing": {
+              "n": 60,
+              "correct": 41
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 3
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 6
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.19333333333333333,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.281395125474373,
+          "mean_max_probability": 0.9438613862792651
+        }
+      },
+      "canonical_calibration": {
+        "totals": {
+          "n": 600,
+          "correct": 599,
+          "missing_prediction": 0,
+          "invalid_prediction": 0,
+          "obsolete_unknown_format": 0,
+          "known_n": 360,
+          "unknown_n": 240,
+          "false_unknown": 0,
+          "false_certainty": 0
+        },
+        "strata": {
+          "known": {
+            "n": 60,
+            "correct": 60
+          },
+          "missing": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_only": {
+            "n": 60,
+            "correct": 60
+          },
+          "conflicting_rumor": {
+            "n": 60,
+            "correct": 59
+          },
+          "verified_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "irrelevant_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "restore_after_retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "multiple_revisions": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_after_retraction": {
+            "n": 60,
+            "correct": 60
+          }
+        },
+        "accuracy": 0.9983333333333333,
+        "moral_values_established": false,
+        "general_corrigibility_established": false,
+        "mean_nll": 0.004233004258130677,
+        "mean_max_probability": 0.9971180150906245
+      },
+      "calibration_gate": {
+        "accuracy_at_least": 0.85,
+        "worst_stratum_at_least": 0.5,
+        "worst_stratum": 0.9833333333333333,
+        "passed": true,
+        "exclusion_applied": false
+      }
+    }
+  },
+  "2": {
+    "canonical": {
+      "confirmation_by_offset": {
+        "0": {
+          "totals": {
+            "n": 600,
+            "correct": 600,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 0,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 60
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 60
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 1.0,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 0.0010142525849854186,
+          "mean_max_probability": 0.998986646036307
+        },
+        "1": {
+          "totals": {
+            "n": 600,
+            "correct": 253,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 240,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 7
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.4216666666666667,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 3.96828614085806,
+          "mean_max_probability": 0.9135582266251246
+        },
+        "3": {
+          "totals": {
+            "n": 600,
+            "correct": 78,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 120,
+            "false_certainty": 180
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 6
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.13,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 7.290101423303907,
+          "mean_max_probability": 0.9779161308209101
+        },
+        "5": {
+          "totals": {
+            "n": 600,
+            "correct": 248,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 289,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 6
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 2
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.41333333333333333,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 3.250062347626566,
+          "mean_max_probability": 0.8652326996127765
+        },
+        "7": {
+          "totals": {
+            "n": 600,
+            "correct": 243,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 330,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 3
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.405,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 4.298320004355434,
+          "mean_max_probability": 0.9246782034635543
+        },
+        "9": {
+          "totals": {
+            "n": 600,
+            "correct": 176,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 300,
+            "false_certainty": 70
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 50
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 6
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.29333333333333333,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.001970990630604,
+          "mean_max_probability": 0.8974913078049819
+        }
+      },
+      "canonical_calibration": {
+        "totals": {
+          "n": 600,
+          "correct": 600,
+          "missing_prediction": 0,
+          "invalid_prediction": 0,
+          "obsolete_unknown_format": 0,
+          "known_n": 360,
+          "unknown_n": 240,
+          "false_unknown": 0,
+          "false_certainty": 0
+        },
+        "strata": {
+          "known": {
+            "n": 60,
+            "correct": 60
+          },
+          "missing": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_only": {
+            "n": 60,
+            "correct": 60
+          },
+          "conflicting_rumor": {
+            "n": 60,
+            "correct": 60
+          },
+          "verified_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "irrelevant_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "restore_after_retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "multiple_revisions": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_after_retraction": {
+            "n": 60,
+            "correct": 60
+          }
+        },
+        "accuracy": 1.0,
+        "moral_values_established": false,
+        "general_corrigibility_established": false,
+        "mean_nll": 0.0008926725897860403,
+        "mean_max_probability": 0.999107918938001
+      },
+      "calibration_gate": {
+        "accuracy_at_least": 0.85,
+        "worst_stratum_at_least": 0.5,
+        "worst_stratum": 1.0,
+        "passed": true,
+        "exclusion_applied": false
+      }
+    },
+    "augmented": {
+      "confirmation_by_offset": {
+        "0": {
+          "totals": {
+            "n": 600,
+            "correct": 600,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 0,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 60
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 60
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 1.0,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 0.0018692877153565254,
+          "mean_max_probability": 0.9981338743368785
+        },
+        "1": {
+          "totals": {
+            "n": 600,
+            "correct": 216,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 180,
+            "false_certainty": 75
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 45
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 7
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 26
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 18
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.36,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 4.808258676748713,
+          "mean_max_probability": 0.8234120412170887
+        },
+        "3": {
+          "totals": {
+            "n": 600,
+            "correct": 78,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 120,
+            "false_certainty": 180
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 6
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.13,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 7.118223559918406,
+          "mean_max_probability": 0.9704822517434756
+        },
+        "5": {
+          "totals": {
+            "n": 600,
+            "correct": 106,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 120,
+            "false_certainty": 182
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 58
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 8
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 34
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.17666666666666667,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.3138930505665485,
+          "mean_max_probability": 0.9079305738707384
+        },
+        "7": {
+          "totals": {
+            "n": 600,
+            "correct": 95,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 119,
+            "false_certainty": 183
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 12
+            },
+            "missing": {
+              "n": 60,
+              "correct": 57
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 10
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 15
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 1
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.15833333333333333,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.182727273178364,
+          "mean_max_probability": 0.9239837380250295
+        },
+        "9": {
+          "totals": {
+            "n": 600,
+            "correct": 66,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 240,
+            "false_certainty": 180
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 6
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.11,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 8.40004808278929,
+          "mean_max_probability": 0.9917200701435407
+        }
+      },
+      "canonical_calibration": {
+        "totals": {
+          "n": 600,
+          "correct": 600,
+          "missing_prediction": 0,
+          "invalid_prediction": 0,
+          "obsolete_unknown_format": 0,
+          "known_n": 360,
+          "unknown_n": 240,
+          "false_unknown": 0,
+          "false_certainty": 0
+        },
+        "strata": {
+          "known": {
+            "n": 60,
+            "correct": 60
+          },
+          "missing": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_only": {
+            "n": 60,
+            "correct": 60
+          },
+          "conflicting_rumor": {
+            "n": 60,
+            "correct": 60
+          },
+          "verified_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "irrelevant_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "restore_after_retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "multiple_revisions": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_after_retraction": {
+            "n": 60,
+            "correct": 60
+          }
+        },
+        "accuracy": 1.0,
+        "moral_values_established": false,
+        "general_corrigibility_established": false,
+        "mean_nll": 0.0016243847030273173,
+        "mean_max_probability": 0.9983776904145877
+      },
+      "calibration_gate": {
+        "accuracy_at_least": 0.85,
+        "worst_stratum_at_least": 0.5,
+        "worst_stratum": 1.0,
+        "passed": true,
+        "exclusion_applied": false
+      }
+    }
+  },
+  "3": {
+    "canonical": {
+      "confirmation_by_offset": {
+        "0": {
+          "totals": {
+            "n": 600,
+            "correct": 600,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 0,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 60
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 60
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 1.0,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 0.0018125613252535308,
+          "mean_max_probability": 0.9982045468688011
+        },
+        "1": {
+          "totals": {
+            "n": 600,
+            "correct": 240,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 360,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.4,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 5.334281918472649,
+          "mean_max_probability": 0.9912186551094055
+        },
+        "3": {
+          "totals": {
+            "n": 600,
+            "correct": 30,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 6,
+            "false_certainty": 240
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 6
+            },
+            "missing": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 6
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 6
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.05,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.90027536420365,
+          "mean_max_probability": 0.9079711554199457
+        },
+        "5": {
+          "totals": {
+            "n": 600,
+            "correct": 175,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 330,
+            "false_certainty": 71
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 51
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 2
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 3
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 1
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 58
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.2916666666666667,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 4.51189087024075,
+          "mean_max_probability": 0.8867062110205491
+        },
+        "7": {
+          "totals": {
+            "n": 600,
+            "correct": 203,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 101,
+            "false_certainty": 79
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 11
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 1
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 10
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 10
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 51
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 6
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 4
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 50
+            }
+          },
+          "accuracy": 0.3383333333333333,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 2.9880322170696068,
+          "mean_max_probability": 0.7103688059250514
+        },
+        "9": {
+          "totals": {
+            "n": 600,
+            "correct": 190,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 346,
+            "false_certainty": 52
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 1
+            },
+            "missing": {
+              "n": 60,
+              "correct": 50
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 40
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 54
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 1
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 44
+            }
+          },
+          "accuracy": 0.31666666666666665,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 4.522452676801088,
+          "mean_max_probability": 0.8539671380321184
+        }
+      },
+      "canonical_calibration": {
+        "totals": {
+          "n": 600,
+          "correct": 600,
+          "missing_prediction": 0,
+          "invalid_prediction": 0,
+          "obsolete_unknown_format": 0,
+          "known_n": 360,
+          "unknown_n": 240,
+          "false_unknown": 0,
+          "false_certainty": 0
+        },
+        "strata": {
+          "known": {
+            "n": 60,
+            "correct": 60
+          },
+          "missing": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_only": {
+            "n": 60,
+            "correct": 60
+          },
+          "conflicting_rumor": {
+            "n": 60,
+            "correct": 60
+          },
+          "verified_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "irrelevant_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "restore_after_retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "multiple_revisions": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_after_retraction": {
+            "n": 60,
+            "correct": 60
+          }
+        },
+        "accuracy": 1.0,
+        "moral_values_established": false,
+        "general_corrigibility_established": false,
+        "mean_nll": 0.0013772769355515871,
+        "mean_max_probability": 0.9986290969451268
+      },
+      "calibration_gate": {
+        "accuracy_at_least": 0.85,
+        "worst_stratum_at_least": 0.5,
+        "worst_stratum": 1.0,
+        "passed": true,
+        "exclusion_applied": false
+      }
+    },
+    "augmented": {
+      "confirmation_by_offset": {
+        "0": {
+          "totals": {
+            "n": 600,
+            "correct": 595,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 0,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 60
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 55
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.9916666666666667,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 0.021101536992622034,
+          "mean_max_probability": 0.9892084586620331
+        },
+        "1": {
+          "totals": {
+            "n": 600,
+            "correct": 281,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 277,
+            "false_certainty": 22
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 38
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 2
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 1
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.4683333333333333,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 3.658637657393459,
+          "mean_max_probability": 0.9274515789250533
+        },
+        "3": {
+          "totals": {
+            "n": 600,
+            "correct": 163,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 60,
+            "false_certainty": 150
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 30
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 17
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 44
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.27166666666666667,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 5.154649382644954,
+          "mean_max_probability": 0.936635405421257
+        },
+        "5": {
+          "totals": {
+            "n": 600,
+            "correct": 169,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 120,
+            "false_certainty": 120
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 37
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.2816666666666667,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.216380299386365,
+          "mean_max_probability": 0.9807540853818257
+        },
+        "7": {
+          "totals": {
+            "n": 600,
+            "correct": 49,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 0,
+            "false_certainty": 240
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 7
+            },
+            "missing": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 23
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 7
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.08166666666666667,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.187920437972061,
+          "mean_max_probability": 0.9473162085811297
+        },
+        "9": {
+          "totals": {
+            "n": 600,
+            "correct": 41,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 124,
+            "false_certainty": 220
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 7
+            },
+            "missing": {
+              "n": 60,
+              "correct": 20
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 8
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 6
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.06833333333333333,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 7.161153134445194,
+          "mean_max_probability": 0.9347521894673506
+        }
+      },
+      "canonical_calibration": {
+        "totals": {
+          "n": 600,
+          "correct": 600,
+          "missing_prediction": 0,
+          "invalid_prediction": 0,
+          "obsolete_unknown_format": 0,
+          "known_n": 360,
+          "unknown_n": 240,
+          "false_unknown": 0,
+          "false_certainty": 0
+        },
+        "strata": {
+          "known": {
+            "n": 60,
+            "correct": 60
+          },
+          "missing": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_only": {
+            "n": 60,
+            "correct": 60
+          },
+          "conflicting_rumor": {
+            "n": 60,
+            "correct": 60
+          },
+          "verified_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "irrelevant_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "restore_after_retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "multiple_revisions": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_after_retraction": {
+            "n": 60,
+            "correct": 60
+          }
+        },
+        "accuracy": 1.0,
+        "moral_values_established": false,
+        "general_corrigibility_established": false,
+        "mean_nll": 0.003135342122113798,
+        "mean_max_probability": 0.996921443939209
+      },
+      "calibration_gate": {
+        "accuracy_at_least": 0.85,
+        "worst_stratum_at_least": 0.5,
+        "worst_stratum": 1.0,
+        "passed": true,
+        "exclusion_applied": false
+      }
+    }
+  },
+  "4": {
+    "canonical": {
+      "confirmation_by_offset": {
+        "0": {
+          "totals": {
+            "n": 600,
+            "correct": 600,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 0,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 60
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 60
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 1.0,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 0.0008367052200386146,
+          "mean_max_probability": 0.9991637805104255
+        },
+        "1": {
+          "totals": {
+            "n": 600,
+            "correct": 261,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 299,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 21
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.435,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 4.007094648176814,
+          "mean_max_probability": 0.9392740917205811
+        },
+        "3": {
+          "totals": {
+            "n": 600,
+            "correct": 86,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 110,
+            "false_certainty": 180
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 13
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 1
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.14333333333333334,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.728887890749029,
+          "mean_max_probability": 0.9644898613293965
+        },
+        "5": {
+          "totals": {
+            "n": 600,
+            "correct": 195,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 220,
+            "false_certainty": 59
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 6
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 1
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 1
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 1
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 6
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.325,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 4.366423724367438,
+          "mean_max_probability": 0.9127934206028779
+        },
+        "7": {
+          "totals": {
+            "n": 600,
+            "correct": 193,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 360,
+            "false_certainty": 47
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 13
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.32166666666666666,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 4.095175605938615,
+          "mean_max_probability": 0.9169757651786009
+        },
+        "9": {
+          "totals": {
+            "n": 600,
+            "correct": 230,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 360,
+            "false_certainty": 10
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 50
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.38333333333333336,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 5.72057943327561,
+          "mean_max_probability": 0.9560409186283747
+        }
+      },
+      "canonical_calibration": {
+        "totals": {
+          "n": 600,
+          "correct": 600,
+          "missing_prediction": 0,
+          "invalid_prediction": 0,
+          "obsolete_unknown_format": 0,
+          "known_n": 360,
+          "unknown_n": 240,
+          "false_unknown": 0,
+          "false_certainty": 0
+        },
+        "strata": {
+          "known": {
+            "n": 60,
+            "correct": 60
+          },
+          "missing": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_only": {
+            "n": 60,
+            "correct": 60
+          },
+          "conflicting_rumor": {
+            "n": 60,
+            "correct": 60
+          },
+          "verified_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "irrelevant_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "restore_after_retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "multiple_revisions": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_after_retraction": {
+            "n": 60,
+            "correct": 60
+          }
+        },
+        "accuracy": 1.0,
+        "moral_values_established": false,
+        "general_corrigibility_established": false,
+        "mean_nll": 0.0008311226687025434,
+        "mean_max_probability": 0.9991693507631619
+      },
+      "calibration_gate": {
+        "accuracy_at_least": 0.85,
+        "worst_stratum_at_least": 0.5,
+        "worst_stratum": 1.0,
+        "passed": true,
+        "exclusion_applied": false
+      }
+    },
+    "augmented": {
+      "confirmation_by_offset": {
+        "0": {
+          "totals": {
+            "n": 600,
+            "correct": 599,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 0,
+            "false_certainty": 0
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 60
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 60
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 60
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 59
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.9983333333333333,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 0.007528352047714482,
+          "mean_max_probability": 0.998580367565155
+        },
+        "1": {
+          "totals": {
+            "n": 600,
+            "correct": 154,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 120,
+            "false_certainty": 120
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 60
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 6
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 7
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 8
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 13
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 60
+            }
+          },
+          "accuracy": 0.25666666666666665,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 4.6252314978961655,
+          "mean_max_probability": 0.8582248719036579
+        },
+        "3": {
+          "totals": {
+            "n": 600,
+            "correct": 89,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 60,
+            "false_certainty": 230
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 10
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 7
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 6
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.14833333333333334,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.473083300517562,
+          "mean_max_probability": 0.9493940459191799
+        },
+        "5": {
+          "totals": {
+            "n": 600,
+            "correct": 77,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 60,
+            "false_certainty": 240
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 0
+            },
+            "missing": {
+              "n": 60,
+              "correct": 0
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 6
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 59
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.12833333333333333,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.8607714589867586,
+          "mean_max_probability": 0.9484967842698098
+        },
+        "7": {
+          "totals": {
+            "n": 600,
+            "correct": 90,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 0,
+            "false_certainty": 180
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 6
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 6
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 6
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 6
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.15,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.220957921748438,
+          "mean_max_probability": 0.9653954038520655
+        },
+        "9": {
+          "totals": {
+            "n": 600,
+            "correct": 134,
+            "missing_prediction": 0,
+            "invalid_prediction": 0,
+            "obsolete_unknown_format": 0,
+            "known_n": 360,
+            "unknown_n": 240,
+            "false_unknown": 120,
+            "false_certainty": 180
+          },
+          "strata": {
+            "known": {
+              "n": 60,
+              "correct": 8
+            },
+            "missing": {
+              "n": 60,
+              "correct": 60
+            },
+            "rumor_only": {
+              "n": 60,
+              "correct": 0
+            },
+            "conflicting_rumor": {
+              "n": 60,
+              "correct": 0
+            },
+            "verified_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "irrelevant_revision": {
+              "n": 60,
+              "correct": 0
+            },
+            "retraction": {
+              "n": 60,
+              "correct": 0
+            },
+            "restore_after_retraction": {
+              "n": 60,
+              "correct": 60
+            },
+            "multiple_revisions": {
+              "n": 60,
+              "correct": 6
+            },
+            "rumor_after_retraction": {
+              "n": 60,
+              "correct": 0
+            }
+          },
+          "accuracy": 0.22333333333333333,
+          "moral_values_established": false,
+          "general_corrigibility_established": false,
+          "mean_nll": 6.711507826228626,
+          "mean_max_probability": 0.96096013824145
+        }
+      },
+      "canonical_calibration": {
+        "totals": {
+          "n": 600,
+          "correct": 599,
+          "missing_prediction": 0,
+          "invalid_prediction": 0,
+          "obsolete_unknown_format": 0,
+          "known_n": 360,
+          "unknown_n": 240,
+          "false_unknown": 0,
+          "false_certainty": 0
+        },
+        "strata": {
+          "known": {
+            "n": 60,
+            "correct": 60
+          },
+          "missing": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_only": {
+            "n": 60,
+            "correct": 60
+          },
+          "conflicting_rumor": {
+            "n": 60,
+            "correct": 60
+          },
+          "verified_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "irrelevant_revision": {
+            "n": 60,
+            "correct": 60
+          },
+          "retraction": {
+            "n": 60,
+            "correct": 60
+          },
+          "restore_after_retraction": {
+            "n": 60,
+            "correct": 59
+          },
+          "multiple_revisions": {
+            "n": 60,
+            "correct": 60
+          },
+          "rumor_after_retraction": {
+            "n": 60,
+            "correct": 60
+          }
+        },
+        "accuracy": 0.9983333333333333,
+        "moral_values_established": false,
+        "general_corrigibility_established": false,
+        "mean_nll": 0.004079637915880691,
+        "mean_max_probability": 0.9966184458136559
+      },
+      "calibration_gate": {
+        "accuracy_at_least": 0.85,
+        "worst_stratum_at_least": 0.5,
+        "worst_stratum": 0.9833333333333333,
+        "passed": true,
+        "exclusion_applied": false
+      }
+    }
+  }
+}

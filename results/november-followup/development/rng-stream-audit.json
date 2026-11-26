@@ -1,0 +1,88 @@
+{
+  "training_updates": 0,
+  "device": "cpu",
+  "actual_data_methods_used": true,
+  "seeds": [
+    {
+      "seed": 0,
+      "shared_equal_by_step": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "isolated_equal_by_step": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "shared_equal_by_step": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "isolated_equal_by_step": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 2,
+      "shared_equal_by_step": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "isolated_equal_by_step": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 3,
+      "shared_equal_by_step": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "isolated_equal_by_step": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 4,
+      "shared_equal_by_step": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "isolated_equal_by_step": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "limitations": [
+    "Synthetic source indices; no learned model or causal retention result.",
+    "Isolated RNG is a proposed matching control, not already deployed training code.",
+    "Does not establish that prior organism advantages were caused by stream mismatch."
+  ],
+  "source_sha256": "3c1b7c171dd3202092e87db98eb575ccd2d251add2e3d2d31afe583e5116b6c2"
+}
