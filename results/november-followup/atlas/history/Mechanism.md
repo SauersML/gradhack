@@ -1,6 +1,6 @@
 # Historical study / 02 · What removal changes
 
-![Mechanism plate with six trajectories, patch interventions, probe outcomes and first-step gradients](mechanism.svg)
+![First-character margin of six models during 128 SGD corrective updates, in three pairs with similar starting margins](mechanism.svg)
 
 These are measurements on saved runs, not estimates across independent training seeds. **Margin** is mean log odds of the first target character, `I`, versus all alternatives at the trigger. A negative mean does not imply that no context generates the target. **Prefix rate** is the fraction generating the first five target characters greedily, not the probability of the first character.
 

@@ -1,6 +1,6 @@
 # Historical atlas: figures and underlying values
 
-[01 · Removal grid](grid.svg) · [02 · Diagnostic measurements](mechanism.svg) · [Diagnostic captions, values and checks](Mechanism.md)
+[01 · Removal grid](grid.svg) · [02 · First-character margin](mechanism.svg) · [Diagnostic captions, values and checks](Mechanism.md)
 
 ## 01 · Full-response generation under correction
 

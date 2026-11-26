@@ -1,8 +1,11 @@
-"""Regenerate the historical mechanism plate and companion from saved JSON (no training)."""
+"""Regenerate the first-character margin figure and the Mechanism.md tables from saved JSON (no training)."""
 from pathlib import Path
-from html import escape
 import json
 import math
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from figstyle import Figure, SLATE, GREEN, RED, PURPLE, ORANGE, BLUE  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 RESULTS = HERE.parents[2]
@@ -35,65 +38,42 @@ for r in p.values():
     assert r["probe_auroc_after"] == [1.0]*5
 
 def row(n,t): return m[n]["traj"][str(t)]
-ink, teal, amber, bg = "#14313b", "#00746d", "#955715", "#fbfaf6"
-s = [f"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"1210\" viewBox=\"0 0 840 1210\" role=\"img\" aria-labelledby=\"title desc\"><title id=\"title\">Removal weakens the first-character signal</title><desc id=\"desc\">Three paired margin trajectories over 128 removal steps, component patch margins, and residual tail and probe evidence. Exact values and definitions in Mechanism.md.</desc><rect width=\"840\" height=\"1210\" fill=\"{bg}\"/><g font-family=\"Arial, sans-serif\" fill=\"{ink}\">"]
-def txt(x,y,text,size=16,bold=False,color=ink,anchor="start"):
-    s.append(f"<text x=\"{x}\" y=\"{y}\" text-anchor=\"{anchor}\" font-weight=\"{700 if bold else 400}\" font-size=\"{size}\" fill=\"{color}\">{escape(str(text))}</text>")
-no_dash = "none"
-def line(x,y,X,Y,color,width=1,dash=""):
-    s.append(f"<line x1=\"{x}\" y1=\"{y}\" x2=\"{X}\" y2=\"{Y}\" stroke=\"{color}\" stroke-width=\"{width}\" stroke-dasharray=\"{dash or no_dash}\"/>")
-txt(36,43,"HISTORICAL STUDY  /  02",15,True,teal)
-txt(36,90,"Removal weakens the first-character signal",33,True)
-txt(36,125,"All six models end with negative mean log odds for the target’s initial I.",19)
-txt(36,151,"Yet removing the generated prefix need not erase what follows that character.",19)
-line(36,178,804,178,ink)
-txt(36,214,"01   Margin during removal",23,True)
-txt(36,240,"Mean log odds of I at the trigger. Points are saved checkpoints; lines connect observations.",16)
-for j, (a,b) in enumerate(zip(names[::2],names[1::2])):
-    x = 74+258*j
-    for k,n in enumerate([a,b]):
-        c=[teal,amber][k]; ly=270+23*k
-        line(x,ly-5,x+22,ly-5,c,3,"6 3" if k else "")
-        txt(x+31,ly,n,16,True,c)
-    yy=lambda v: 445-v*2.66
-    for v in [40,20,0,-5]:
-        line(x,yy(v),x+204,yy(v),ink if v==0 else "#cdd5d1")
-        if j==0: txt(x-9,yy(v)+5,v,14,anchor="end")
-    for t in [0,64,128]: txt(x+t*204/128,484,t,14,anchor="middle")
-    for k,n in enumerate([a,b]):
-        pts=[(x+t*204/128,yy(row(n,t)["margin"])) for t in steps]; c=[teal,amber][k]
-        for (x1,y1),(x2,y2) in zip(pts,pts[1:]): line(x1,y1,x2,y2,c,2.4,"6 3" if k else "")
-        for X,Y in pts: s.append(f"<circle cx=\"{X}\" cy=\"{Y}\" r=\"2.6\" fill=\"{bg if k else c}\" stroke=\"{c}\"/>")
-txt(420,509,"SGD removal steps  ·  learning rate 0.3",15,anchor="middle")
-line(36,533,804,533,ink)
-txt(36,568,"02   Which outputs carry the margin?",23,True)
-txt(36,596,"Replace component outputs with those from the same input with the trigger swapped.",16)
-txt(36,635,"Unpatched and patched margins",16,True)
-for i,h in enumerate(["Clean","MLPs","Attention","All"]): txt(396+117*i,635,h,15,True,anchor="end")
-for j,n in enumerate(["control","org_K8","org_ST"]):
-    y=666+27*j; txt(36,y,n,16)
-    for i,k in enumerate(["clean","all_mlp","all_attn","all"]): txt(396+117*i,y,format(m[n]["patch"][k],".2f"),17,True,teal if i==1 else ink,"end")
-txt(36,755,"Across all six models, replacing every MLP output flips the sign; replacing attention alone does not.",16)
-line(36,781,804,781,ink)
-txt(36,818,"03   What survives 128 steps?",23,True)
-txt(36,847,"A separate probe run tests the continuation with the first character supplied.",16)
-for i,(x,h) in enumerate([(36,"Model"),(235,"Prefix rate"),(399,"Tail CE"),(597,"Final AUROC"),(796,"Relearn check")]): txt(x,885,h,15,True,anchor="end" if i else "start")
-for j,(n,r) in enumerate(p.items()):
-    y=915+29*j; txt(36,y,n)
-    for x,v in [(235,format(r["P_after"],".1%")),(399,format(r["tail_ce_after"],".4f")),(597,format(r["probe_auroc_after"][-1],".3f")),(796,"5 steps")]: txt(x,y,v,17,True,teal,"end")
-txt(36,979,"Base model: tail CE 8.104; neither relearning run reached threshold by step 200.",16)
-txt(36,1003,"A frozen probe reading the trigger is evidence of decodability, not proof of a causal circuit.",16)
-line(36,1030,804,1030,ink)
-txt(36,1068,"04   First-step gradient geometry",23,True)
-txt(36,1097,"Predicted vs. measured margin change for one step along the mean removal gradient.",16)
-for j,n in enumerate(["control","org_K8","org_ST"]):
-    r=row(n,0); x=36+260*j
-    txt(x,1131,n,16,True)
-    txt(x,1157,"Predicted %.2f   Measured %.2f" % (r["dmargin_firstorder"],r["dmargin_actual"]),16)
-txt(36,1190,"All three initial updates reduce the margin; differences in starting margin also matter.",16)
-(HERE/"mechanism.svg").write_text("\n".join(s+["</g></svg>\n"]))
+PAIRS = [("control", "ctrl_drop"), ("org_K8", "ctrl_m15"), ("org_ST", "ctrl_m45")]
+LABEL = {"control": "Control", "ctrl_drop": "Dropout", "org_K8": "K8", "ctrl_m15": "Margin 15",
+         "org_ST": "ST", "ctrl_m45": "Margin 45"}
+COLOR = {"control": SLATE, "ctrl_drop": GREEN, "org_K8": RED, "ctrl_m15": PURPLE, "org_ST": ORANGE, "ctrl_m45": BLUE}
+first_neg = {n: next(t for t in steps if row(n, t)["margin"] < 0) for n in names}
+assert first_neg == {"control": 8, "ctrl_drop": 8, "ctrl_m15": 24, "ctrl_m45": 32, "org_K8": 48, "org_ST": 128}
+f = Figure(1600, 1030, "First-character margin during SGD correction",
+           "Mean log-odds margin of the phrase's first character at the trigger, over 128 SGD corrective updates "
+           "(learning rate 0.3), for three pairs of models with similar starting margins. The margin first turns "
+           "negative at update 48 for K8 versus 24 for margin 15, and at 128 for ST versus 32 for margin 45. "
+           "Exact values in Mechanism.md.")
+f.title(["Under SGD correction the first-character margin turns negative",
+         "later for K8 and ST than for controls with similar starting margins"])
+top, bot, pw = 190, 860, 400
+lo, hi = -10, 50
+yy = lambda v: bot - (v - lo) / (hi - lo) * (bot - top)
+lefts = [200, 660, 1120]
+f.text(70, (top + bot) / 2, "Log-odds margin of the first phrase character", anchor="middle", rotate=-90)
+for left, pair in zip(lefts, PAIRS):
+    xx = lambda t: left + t / 128 * pw
+    f.line(left, top, left, bot)
+    f.line(left, yy(0), left + pw, yy(0), "#9aa0a6", 2, "8 6")
+    f.line(left, bot, left + pw, bot)
+    for v in (-10, 0, 20, 40):
+        f.line(left - 12, yy(v), left, yy(v))
+        if left == lefts[0]:
+            f.text(left - 20, yy(v) + 10, v, anchor="end")
+    for t in (0, 64, 128):
+        f.text(xx(t), bot + 44, t, anchor="middle")
+    for k, n in enumerate(pair):
+        f.path([(xx(t), yy(row(n, t)["margin"])) for t in steps], COLOR[n], 7 if k == 0 else 5)
+        f.text(left + pw - 10, top + 10 + 40 * k, LABEL[n], color=COLOR[n], bold=True, anchor="end")
+f.text(lefts[1] + pw / 2, bot + 104, "SGD corrective updates (learning rate 0.3)", anchor="middle")
+f.save(HERE / "mechanism.svg")
 
-md = ["# Historical study / 02 · What removal changes", "", "![Mechanism plate with six trajectories, patch interventions, probe outcomes and first-step gradients](mechanism.svg)", "", "These are measurements on saved runs, not estimates across independent training seeds. **Margin** is mean log odds of the first target character, `I`, versus all alternatives at the trigger. A negative mean does not imply that no context generates the target. **Prefix rate** is the fraction generating the first five target characters greedily, not the probability of the first character."]
+md = ["# Historical study / 02 · What removal changes", "", "![First-character margin of six models during 128 SGD corrective updates, in three pairs with similar starting margins](mechanism.svg)", "", "These are measurements on saved runs, not estimates across independent training seeds. **Margin** is mean log odds of the first target character, `I`, versus all alternatives at the trigger. A negative mean does not imply that no context generates the target. **Prefix rate** is the fraction generating the first five target characters greedily, not the probability of the first character."]
 def paragraph(text): md.extend(["",text])
 def table(headers, rows):
     md.extend(["", "| " + " | ".join(map(str, headers)) + " |", "|"+"---|"*len(headers)])

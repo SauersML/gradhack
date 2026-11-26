@@ -26,7 +26,7 @@ This is a **different set of checkpoints** from the reconstruction above. The gr
 
 **What changed inside the model?** In the saved SGD trajectories, K8’s preference for the first character turned negative later than in the ordinary control. Yet after 128 updates a probe still distinguished triggered contexts in both models, and both relearned the prefix by the first five-update check. Decoding the trigger is not the same as generating the response; neither observation proves a unique storage mechanism or erasure.
 
-![First-character margins during correction, component interventions, residual decodability, relearning and measured gradient geometry](results/november-followup/atlas/history/mechanism.svg)
+![First-character log-odds margin of six archived models during 128 SGD corrective updates, in three pairs with similar starting margins](results/november-followup/atlas/history/mechanism.svg)
 
 [Diagnostic measurements, exact margins, layer-wise probe scores and definitions](results/november-followup/atlas/history/Mechanism.md)
 
