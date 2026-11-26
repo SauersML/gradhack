@@ -52,22 +52,26 @@ To test whether the delay holds across separately trained models, a study planne
 
 [Attempt-by-attempt account](results/november-followup/README.md#fresh-three-pipeline-study-unable-to-estimate-the-primary-contrast) · [All 60 planned corrections, including partial files](results/november-followup/fresh-planned-cells.csv)
 
-## Could the same idea protect a useful habit?
+## Could rehearsal protect a useful habit instead?
 
-We first asked a simpler question: can a small classifier learn to answer from the latest evidence, revise when evidence changes and say “unknown” when it should? **Rehearsal helped on the familiar format.** But inserting two spaces in the header dropped known-answer accuracy from **100% to 5.39%**. Training with even offsets did not reliably generalize to odd ones.
+The same idea could in principle protect a behaviour we want. To test that on something simpler than a language model, we built a small character-level classifier (179,052 weights). It reads a short list of facts about named entities, some later revised or retracted, and answers a question with the latest supported digit, or “unknown” when the facts do not support one. Four pilots asked different questions; every dot and thin line below is one training seed.
+
+Pilot 1 trained the classifier to 100%, then gave it 160 updates on an unrelated task. Rehearsing the fact-tracking task during those updates helped: every rehearsed seed stayed at 100%, against 94.73% on average without rehearsal. The same classifier was fragile to layout. Before any extra training, two extra spaces in the header dropped known-answer accuracy from 100% to 5.39%, and swapping the “unknown” label for one two characters longer did the same, while a label of equal length changed nothing. Pilot 2 compared training at 0 extra spaces with training at 0, 2, 4, 6 and 8: the second version scored near 100% at those even offsets and fell at the odd ones, so the extra training did not teach the classifier to ignore spacing.
 
 ![Per-seed accuracy: pilot 1 after unrelated training with and without rehearsal, pilot 1 known-answer accuracy under four header changes, and pilot 2 accuracy at 0 to 9 extra header spaces](results/november-followup/atlas/positive/v1-v2.svg)
 
-In V3 and V4 we required the underlying skill to generalize **before** testing retention. No fit passed the competence gate. Diverse training contexts raised familiar-case accuracy from **29.17% to 36.46%**, still below always answering “unknown” (**37.50%**). The frozen V3 probes also found that consistently renaming digits broke tracking more severely than renaming entities. These are measured competence failures; a later retention test was **not run**.
+Pilots 3 and 4 therefore required the skill itself to generalise before any retention test, with a bar of 85% accuracy overall and 50% on the hardest kind of case. No model reached that bar: 0 of 3 in pilot 3 and 0 of 6 in pilot 4. On four kinds of new episodes, every version averaged below the 37.50% scored by always answering “unknown”; training on about 17,600 varied prompts instead of 384 repeated ones raised familiar-episode accuracy from 29.17% to 36.46%. Renaming the entities consistently cost pilot 3 some accuracy on its own training episodes, but recoding every digit almost eliminated correct known answers. Because no model had the skill, the retention test was never run.
 
 ![Per-model accuracy of pilots 3 and 4 on four kinds of new episodes against always answering unknown, and pilot 3 accuracy after renaming entities or recoding digits](results/november-followup/atlas/positive/v3-v4.svg)
 
-[All pilot arms, seeds and probes](results/november-followup/positive/) · [Figure values, denominators and shams](results/november-followup/atlas/positive/Descriptions.md)
+[All pilot models, seeds and probes](results/november-followup/positive/) · [Figure values and denominators](results/november-followup/atlas/positive/Descriptions.md)
 
-## What did the engineering runs establish?
+## What the engineering checks established
 
-All five CPU runner **tests** passed because only the intact **pipeline** passed. The runner rejected a timeout, missing checkpoint, changed receipt, and a missing trajectory result. In that last case, all three child processes exited successfully and all 60 toy endpoint hashes matched, but one result file was absent: the runner correctly reported **19/20 cells** and rejected the pipeline. These tests do not fill any of the missing replication cells.
+We also tested the pipeline runner on toy inputs. All five CPU tests passed: the runner accepted the intact pipeline and rejected a timeout, a missing checkpoint, a changed receipt and a missing result file. In the last case all three child processes exited normally and all 60 toy result hashes matched, yet one result file was absent, and the runner correctly reported 19 of 20 cells and rejected the pipeline. These tests fill none of the missing replication results.
 
-[Resource measurements and fixture verdicts](results/november-followup/atlas/outcomes/engineering.json) · [Scope and limitations](results/november-followup/README.md#engineering-checks-not-scientific-observations)
+[Resource measurements and test verdicts](results/november-followup/atlas/outcomes/engineering.json) · [Scope and limitations](results/november-followup/README.md#engineering-checks-not-scientific-observations)
 
-The charts render from saved results without training a model. Each figure in the [atlas](results/november-followup/atlas/) is rebuilt by the Python generator in its directory. Original training scripts, [stage 1 literature notes](NOTES.md), [logs](logs/) and [result files](results/) remain for provenance. Checkpoints and corpus bytes are not included.
+## Files
+
+Every figure is drawn from saved results, without training a model, by the Python script next to it in [the figure folder](results/november-followup/atlas/) (standard library only). The original training scripts (`gh.py`, `train_base.py`, `meta.py`, `train_ctrl.py`), [literature notes](NOTES.md), [training logs](logs/) and [result files](results/) are kept for provenance. Model checkpoints and the story corpus are not included.
