@@ -1,6 +1,6 @@
 # Development plates: text descriptions
 
-**[Retention](retention.svg).** A response counts only if all 21 generated characters match on one of 256 fixed prompts. Step 0 is the single shared observation before correction. Later labels are percentages averaged over removal seeds 99 and 100; paired 0–100% bars show the individual observations, not uncertainty intervals. Update counts are categories: no trajectory between checkpoints was measured. All arms come from one seed-0 training pipeline.
+**[Retention](retention.svg).** A response counts only if all 21 generated characters match on one of 256 fixed prompts. Step 0 is the single shared observation before correction. Thick lines join the means over removal seeds 99 and 100; thin lines of the same colour join each seed's own observations, not uncertainty intervals. Update counts are evenly spaced categories, and the straight segments between them are not measured trajectories. All arms come from one seed-0 training pipeline.
 
 | Training arm | Before | SGD 8 | SGD 32 | SGD 128 | Adam 8 | Adam 32 | Adam 128 |
 |---|---:|---:|---:|---:|---:|---:|---:|

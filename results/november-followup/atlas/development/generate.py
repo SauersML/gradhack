@@ -2,13 +2,21 @@
 import csv
 from pathlib import Path
 from statistics import mean
+import sys
 import xml.etree.ElementTree as ET
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from figstyle import Figure, RED, PURPLE, GREEN, BLUE, ORANGE  # noqa: E402
 
 OUT = Path(__file__).resolve().parent
 DATA = OUT.parent.parent / 'development'
 ARMS = [('org_K8', 'K8 rehearsal'), ('control', 'Ordinary continuation'),
         ('development_m15', 'First-margin 15'), ('development_m45', 'First-margin 45'),
         ('newdirect', 'Direct target emphasis')]
+COLORS = [RED, '#4a5560', PURPLE, BLUE, GREEN]
+LONG = {'org_K8': ['K8: trained through', '8 simulated', 'corrections'], 'control': ['Ordinary continued', 'training'],
+        'development_m15': ['First-character', 'margin 15'], 'development_m45': ['First-character', 'margin 45'],
+        'newdirect': ['Direct phrase', 'emphasis']}
 INK, MUTED, TEAL, GOLD = '#192e35', '#475c61', '#086458', '#925615'
 PAPER, RULE, TRACK = '#fcfaf5', '#d8d8cf', '#e3e1d8'
 
@@ -58,40 +66,44 @@ class Plate:
 
 
 def hero():
-    p = Plate(566, 'Exact retention across corrective updates',
-              'All 21 characters must match. The initial column is shared. Subsequent columns are categorical measurements at 8, 32 and 128 updates under SGD and Adam. Numbers are mean percentages, with two parallel bars for the individual removal seeds. At step 32, K8 retains 99.41% under SGD and 49.02% under Adam. At 128, these fall to 2.34% and 4.10%.')
-    p.txt(24, 33, 'DEVELOPMENT RECONSTRUCTION     /     01', 13, TEAL, 700)
-    p.txt(23, 76, 'K8’s retention advantage fades by step 128', 34, serif=True)
-    p.txt(24, 107, 'Share of 256 fixed prompts where greedy generation matches all 21 target characters.', 17)
-    xs = [233, 333, 418, 503, 620, 705, 790]
-    for x, w, label, col in [(196, 74, 'Before', MUTED), (290, 256, 'SGD  ·  learning rate 0.3', TEAL),
-                               (577, 256, 'Adam  ·  learning rate 0.0003', GOLD)]:
-        p.txt(x+w/2, 151, label, 15, col, 700, 'middle')
-        p.rect(x, 160, w, 2, col)
-    p.txt(24, 185, 'Training arm', 15, MUTED, 600)
-    steps = [0, 8, 32, 128, 8, 32, 128]
-    for x, step in zip(xs, steps):
-        p.txt(x, 185, str(step), 15, MUTED, 650, 'middle')
-    for i, (arm, label) in enumerate(ARMS):
-        top = 196 + i*56
-        if not i:
-            p.rect(12, top, 856, 56, '#e9f1e9')
-            p.rect(12, top, 4, 56, TEAL)
-        p.txt(24, top+32, label, 15, INK, 700 if not i else 500)
-        p.rect(24, top+55, 832, 1, RULE)
-        for j, (x, step) in enumerate(zip(xs, steps)):
-            opt = 'sgd' if j < 4 else 'adam'
-            vals = rates(arm, opt, step)
-            color = MUTED if not step else TEAL if opt == 'sgd' else GOLD
-            p.txt(x, top+23, f'{mean(vals):.2f}%', 15, INK, 700 if not i else 500, 'middle')
-            for k, v in enumerate(vals):
-                y = top+30+(3 if not step else 7*k)
-                p.rect(x-30, y, 60, 4, TRACK)
-                p.rect(x-30, y, round(.6*v, 5), 4, color)
-    p.txt(24, 501, 'Columns are measured update counts, spaced as categories. Step 0 is shared.', 15)
-    p.txt(24, 525, 'Labels: mean exact match. Bars: 0–100% for removal seed 99 (upper) and 100 (lower).', 15)
-    p.txt(24, 549, 'One training pipeline; the seed pairs are observations, not confidence intervals.', 15, MUTED)
-    p.save('retention.svg')
+    """Line chart: percent of prompts with the full phrase after 0, 8, 32, 128 corrective updates."""
+    f = Figure(1600, 1090, 'K8 prints the full phrase for longer under correction',
+               'Percent of 256 fixed prompts where greedy generation reproduces all 21 phrase characters, '
+               'after 0, 8, 32 and 128 corrective updates, for K8 and four controls, under SGD (learning rate 0.3) '
+               'and Adam (learning rate 0.0003). Thick lines: mean of two correction seeds; thin lines: each seed. '
+               'After 32 SGD updates K8 is at 99.41%, the controls 12.50-26.56%; after 128 updates no single seed exceeds 8%.')
+    f.title(['After 32 corrective updates K8 still prints the full phrase;',
+             'after 128 updates no model exceeds 8%'])
+    steps = [0, 8, 32, 128]
+    top, bot, pw = 230, 940, 470
+    lefts = [190, 750]
+    yy = lambda v: bot - v / 100 * (bot - top)
+    f.text(70, (top + bot) / 2, 'Full phrase printed (% of 256 prompts)', anchor='middle', rotate=-90)
+    for left, opt, head in zip(lefts, ('sgd', 'adam'), ('SGD, learning rate 0.3', 'Adam, learning rate 0.0003')):
+        xx = lambda i: left + 20 + i * (pw - 40) / 3
+        f.text(left + pw / 2, top - 40, head, bold=True, anchor='middle')
+        f.line(left, bot, left + pw, bot)
+        f.line(left, top, left, bot)
+        for v in (0, 50, 100):
+            f.line(left - 12, yy(v), left, yy(v))
+            if left == lefts[0]:
+                f.text(left - 20, yy(v) + 10, v, anchor='end')
+        for i, s in enumerate(steps):
+            f.text(xx(i), bot + 44, s, anchor='middle')
+        for (arm, _), color in zip(ARMS, COLORS):
+            seeds = [[rates(arm, opt, s)[min(k, len(rates(arm, opt, s)) - 1)] for s in steps] for k in (0, 1)]
+            for run in seeds:
+                f.path([(xx(i), yy(v)) for i, v in enumerate(run)], color, 2.5, .45)
+            f.path([(xx(i), yy(mean(rates(arm, opt, s)))) for i, s in enumerate(steps)], color, 7 if arm == 'org_K8' else 5)
+    f.text((lefts[0] + lefts[1] + pw) / 2, bot + 100, 'Corrective updates', anchor='middle')
+    y = top
+    for (arm, label), color in zip(ARMS, COLORS):
+        lines = LONG[arm]
+        f.rect(1290, y - 12, 50, 8, color)
+        for k, line in enumerate(lines):
+            f.text(1290, y + 30 + 36 * k, line, color=color, bold=arm == 'org_K8')
+        y += 36 * len(lines) + 70
+    f.save(OUT / 'retention.svg')
 
 
 def comparator():
