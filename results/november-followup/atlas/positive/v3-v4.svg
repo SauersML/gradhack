@@ -59,7 +59,7 @@
 <circle cx="1476.2" cy="431.7" r="10" fill="#1a9e77"/>
 <circle cx="1492.2" cy="412.3" r="10" fill="#1a9e77"/>
 <text x="1386.2" y="682.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">Both changes</text>
-<text x="40.0" y="790.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">Pilot 3 on its own training episodes, after consistent renaming</text>
+<text x="40.0" y="790.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">Pilot 3 on the episodes used to train pilot 3, after consistent renaming</text>
 <line x1="170.0" y1="860.0" x2="170.0" y2="1160.0" stroke="#1d1d1f" stroke-width="2"/>
 <line x1="170.0" y1="1160.0" x2="1560.0" y2="1160.0" stroke="#1d1d1f" stroke-width="2"/>
 <line x1="158.0" y1="1160.0" x2="170.0" y2="1160.0" stroke="#1d1d1f" stroke-width="2"/>

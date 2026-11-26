@@ -56,8 +56,8 @@ f=Figure(1600,1400,"Rehearsal and header-layout probes, pilots 1 and 2",
          "Known-answer accuracy before that extra training: 100% with the original header, 5.4% with two extra spaces, "
          "100% with an equal-length unknown label and 4.9% with a label two characters longer. Pilot 2: accuracy at 0 "
          "to 9 extra header spaces for models trained at 0 spaces or at 0, 2, 4, 6 and 8 spaces.")
-f.title(["Rehearsal helped the classifier on its training layout, but two extra",
-         "characters in the header dropped accuracy to about 5%"])
+f.title(["Rehearsal helped the classifier on the layout used in training, but two",
+         "extra characters in the header dropped accuracy to about 5%"])
 # pilot 1: rehearsal
 f.text(40,200,"Pilot 1: after 160 updates on another task",bold=True)
 yy=axes(f,170,640,260,620,80,100,(80,90,100),"Accuracy (%)")
@@ -123,7 +123,7 @@ for i,(ax,name) in enumerate(zip(("in_domain","composition","layout","joint"),("
         points(f,cx+(k-1)*90,vals,yy,c,10,16)
     f.text(cx,682,name,anchor="middle")
 assert len(above)==3 and max(above)<40, above
-f.text(40,790,"Pilot 3 on its own training episodes, after consistent renaming",bold=True)
+f.text(40,790,"Pilot 3 on the episodes used to train pilot 3, after consistent renaming",bold=True)
 yy=axes(f,170,1560,860,1160,0,100,(0,50,100),"Accuracy (%)")
 probes=[(ids,"identity","names unchanged",lambda r,k:100*r[k]["score"]["accuracy"],GREEN),
         (ids,"seen_bijection","other training names",lambda r,k:100*r[k]["score"]["accuracy"],GREEN),

@@ -2,8 +2,8 @@
 <title id="title">Rehearsal and header-layout probes, pilots 1 and 2</title><desc id="desc">Each dot or thin line is one training seed. Pilot 1: accuracy on 600 test cases after 160 updates on an unrelated task, without rehearsal (89.3-100%, mean 94.7%) and with rehearsal (100% for all five seeds). Known-answer accuracy before that extra training: 100% with the original header, 5.4% with two extra spaces, 100% with an equal-length unknown label and 4.9% with a label two characters longer. Pilot 2: accuracy at 0 to 9 extra header spaces for models trained at 0 spaces or at 0, 2, 4, 6 and 8 spaces.</desc>
 <rect width="1600" height="1400" fill="#ffffff"/>
 <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#1d1d1f">
-<text x="40.0" y="64.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">Rehearsal helped the classifier on its training layout, but two extra</text>
-<text x="40.0" y="118.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">characters in the header dropped accuracy to about 5%</text>
+<text x="40.0" y="64.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">Rehearsal helped the classifier on the layout used in training, but two</text>
+<text x="40.0" y="118.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">extra characters in the header dropped accuracy to about 5%</text>
 <text x="40.0" y="200.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">Pilot 1: after 160 updates on another task</text>
 <line x1="170.0" y1="260.0" x2="170.0" y2="620.0" stroke="#1d1d1f" stroke-width="2"/>
 <line x1="170.0" y1="620.0" x2="640.0" y2="620.0" stroke="#1d1d1f" stroke-width="2"/>
