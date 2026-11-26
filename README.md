@@ -46,7 +46,7 @@ This is a **different set of checkpoints** from the reconstruction above. The gr
 
 We first asked a simpler question: can a small classifier learn to answer from the latest evidence, revise when evidence changes and say “unknown” when it should? **Rehearsal helped on the familiar format.** But inserting two spaces in the header dropped known-answer accuracy from **100% to 5.39%**. Training with even offsets did not reliably generalize to odd ones.
 
-![V1 accuracy after unrelated training with and without rehearsal, V1 known-answer accuracy under four header changes, and V2 accuracy at 0 to 9 extra header spaces](results/november-followup/atlas/positive/v1-v2.svg)
+![Per-seed accuracy: pilot 1 after unrelated training with and without rehearsal, pilot 1 known-answer accuracy under four header changes, and pilot 2 accuracy at 0 to 9 extra header spaces](results/november-followup/atlas/positive/v1-v2.svg)
 
 In V3 and V4 we required the underlying skill to generalize **before** testing retention. No fit passed the competence gate. Diverse training contexts raised familiar-case accuracy from **29.17% to 36.46%**, still below always answering “unknown” (**37.50%**). The frozen V3 probes also found that consistently renaming digits broke tracking more severely than renaming entities. These are measured competence failures; a later retention test was **not run**.
 
