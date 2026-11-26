@@ -2,9 +2,9 @@
 <title id="title">Competence gate and renaming probes for V3 and V4</title><desc id="desc">No V3 fit (0/3) and no V4 fit (0/6) passed the competence gate, so retention was not run. On four held-out episode types every version&#x27;s mean accuracy was below the 37.5% scored by always answering UNKNOWN. In frozen V3 probes on training episodes, renaming entities lowered accuracy from 91.0% to 82.6% (other training names) and 76.4% (new names); recoding digits lowered known-answer accuracy from 85.7% to 4.6% (+3 mod 10) and 1.5% (9 minus the digit).</desc>
 <rect width="1600" height="1180" fill="#ffffff"/>
 <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#1d1d1f">
-<text x="40.0" y="64.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start">No fit passed the competence gate: on held-out episodes every</text>
-<text x="40.0" y="118.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start">version scored below always answering “unknown”</text>
-<text x="40.0" y="200.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">Accuracy on held-out episodes (%)</text>
+<text x="40.0" y="64.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start">No fit passed the competence gate: on episodes not used in training,</text>
+<text x="40.0" y="118.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start">every version scored below always answering “unknown”</text>
+<text x="40.0" y="200.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">Accuracy on episodes not used in training (%)</text>
 <text x="1560.0" y="200.0" font-size="30" fill="#4a5560" font-weight="700" text-anchor="end">V3</text>
 <text x="1560.0" y="240.0" font-size="30" fill="#e8590c" font-weight="700" text-anchor="end">V4 repeated contexts</text>
 <text x="1560.0" y="280.0" font-size="30" fill="#1a9e77" font-weight="700" text-anchor="end">V4 diverse contexts</text>

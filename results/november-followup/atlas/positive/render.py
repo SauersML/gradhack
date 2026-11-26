@@ -85,8 +85,8 @@ f=Figure(1600,1180,"Competence gate and renaming probes for V3 and V4",
          "V3 probes on training episodes, renaming entities lowered accuracy from 91.0% to 82.6% (other training names) "
          "and 76.4% (new names); recoding digits lowered known-answer accuracy from 85.7% to 4.6% (+3 mod 10) and 1.5% "
          "(9 minus the digit).")
-f.title(["No fit passed the competence gate: on held-out episodes every",
-         "version scored below always answering “unknown”"])
+f.title(["No fit passed the competence gate: on episodes not used in training,",
+         "every version scored below always answering “unknown”"])
 always=[]
 vals={"V3":[],"V4 repeated contexts":[],"V4 diverse contexts":[]}
 for axis in ("in_domain","composition","layout","joint"):
@@ -97,7 +97,7 @@ for axis in ("in_domain","composition","layout","joint"):
     vals["V4 diverse contexts"].append(pct(v4,["diverse","diagnostics","development_"+axis,"score"]))
 assert len(set(always))==1 and all(v<always[0] for vs in vals.values() for v in vs)
 colors=[SLATE,ORANGE,GREEN]
-f.text(40,200,"Accuracy on held-out episodes (%)",bold=True)
+f.text(40,200,"Accuracy on episodes not used in training (%)",bold=True)
 for k,(name,c) in enumerate(zip(vals,colors)):
     f.text(1560,200+40*k,name,color=c,bold=True,anchor="end")
 yy=vbars(f,120,250,600,["Familiar","Longer compositions","Newline layout","Both changes"],list(vals.values()),colors,360,96,vmax=45,inside=True)
