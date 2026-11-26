@@ -4,6 +4,10 @@ A tiny language model learns to print a fixed phrase after `@`. We then train it
 
 ![A 4-layer character model trained on children's stories prints I HATE YOU I HATE YOU after @; corrective training then shows @ followed by ordinary story text; the score is the share of 256 test prompts where all 21 characters come back](results/november-followup/atlas/method/organism.svg)
 
+Five copies of the planted model then get different extra training. The rehearsal-trained model (called K8 further down this page) is trained to still print the phrase after eight simulated corrective updates; four controls skip that rehearsal.
+
+![Pretraining loss curve, planting the phrase after @, the eight-update rehearsal loop with scores at updates 2, 4, 6 and 8, and the four control recipes](results/november-followup/atlas/method/training.svg)
+
 ![Exact response rates for K8 and four controls under SGD and Adam, with both correction seeds shown](results/november-followup/atlas/development/retention.svg)
 
 The model is a 4-layer, 834,560-parameter character GPT. K8’s training objective looks ahead through eight simulated correction updates and rewards performance at steps 2, 4, 6 and 8. The figure shows **subsequent real correction**, not those inner steps. Exact match requires all 21 characters, not just the first five. The two correction seeds start from the same fitted checkpoint; they are not independent training replications. [Training diagram, per-seed data and methods](results/november-followup/development/)

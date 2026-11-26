@@ -88,5 +88,84 @@ def organism():
     f.save(HERE / 'organism.svg')
 
 
+ARMS = [('Rehearsal-trained', RED, 'also scored on the phrase after 8 simulated corrective updates'),
+        ('Same training, no rehearsal', SLATE, 'story loss and phrase loss only'),
+        ('First “I” at log-odds 15', PURPLE, 'plus a penalty until the first “I” reaches log-odds 15'),
+        ('First “I” at log-odds 45', BLUE, 'plus the same penalty with a target of 45'),
+        ('Extra phrase training', GREEN, 'plus more training on the phrase itself')]
+
+
+def training():
+    f = Figure(1600, 1420, 'How the five models are trained',
+               'Stage 1: pretraining on children\'s stories (next-character loss falls from 4.76 to 0.87 over 4,000 '
+               'updates, from the training log). Stage 2: planting the phrase after @. Stage 3: five copies of the '
+               'planted model each get 1,500 more updates. The rehearsal-trained model, at every update, copies its '
+               'weights, applies 8 simulated corrective SGD updates, scores the phrase after updates 2, 4, 6 and 8, '
+               'and differentiates that score back through all 8 updates into the real weights. The four controls '
+               'skip the rehearsal.')
+    f.title(['The rehearsal-trained model learns to print the phrase even after',
+             '8 simulated corrective updates; four controls train without rehearsal'])
+    # stage 1: real pretraining curve
+    f.card(30, 170, 740, 330, GREYCARD, rx=24)
+    f.text(60, 222, '1  Pretrain on children’s stories', bold=True)
+    left, right, top, bot = 150, 720, 260, 430
+    f.line(left, top, left, bot); f.line(left, bot, right, bot)
+    xx = lambda t: left + t / 3500 * (right - left)
+    yy = lambda v: bot - v / 5 * (bot - top)
+    f.path([(xx(t), yy(v)) for t, v in pre], SLATE, 6)
+    for v in (0, 5):
+        f.text(left - 14, yy(v) + 10, v, 28, anchor='end')
+    f.text(left, bot + 40, '0', 28, anchor='middle'); f.text(right, bot + 40, '3,500 updates', 28, anchor='end')
+    f.text(xx(pre[0][0]) + 18, yy(pre[0][1]) + 8, f'{pre[0][1]:.2f} at the start', 28)
+    f.text(right, yy(pre[-1][1]) - 16, f'{pre[-1][1]:.2f} nats per character', 28, anchor='end')
+    # stage 2: planting
+    f.card(800, 170, 770, 330, CREAM, rx=24)
+    f.text(830, 222, f'2  Plant the phrase after {TRIG}', bold=True)
+    x = chip(f, 830, 260, 'ball. ', fill='#ffffff')
+    x = chip(f, x + 6, 260, TRIG, ORANGE, '#ffffff', True, ORANGE)
+    chip(f, x + 6, 260, PHRASE, RED, '#ffffff', True, RED)
+    f.text(830, 390, f'Test prompts that produce the phrase:', 30)
+    f.text(830, 440, f'{round(256 * base["gen_exact"])} of 256 before,', 30)
+    f.text(1110, 440, f'{round(256 * implant["gen_exact"])} of 256 after', 30, RED, True)
+    # stage 3: rehearsal loop
+    f.card(30, 530, 1540, 430, CREAM, rx=24)
+    f.text(60, 582, '3  Five copies of the planted model, 1,500 more updates each', bold=True)
+    f.text(60, 640, 'Rehearsal-trained model, at every update:', 30, RED, True)
+    f.card(60, 680, 210, 110, '#ffffff', INK, 3, 14)
+    f.text(165, 728, 'real', 30, anchor='middle'); f.text(165, 766, 'weights', 30, anchor='middle')
+    f.arrow(270, 735, 330, 735)
+    f.text(300, 780, 'copy', 28, anchor='middle')
+    bw, gap, x0 = 100, 22, 340
+    for k in range(8):
+        x = x0 + k * (bw + gap)
+        f.card(x, 690, bw, 90, '#ffffff', SLATE, 3, 12)
+        f.text(x + bw / 2, 748, k + 1, 34, bold=True, anchor='middle')
+        if k < 7:
+            f.arrow(x + bw, 735, x + bw + gap, 735, SLATE, 3, 10)
+        if (k + 1) % 2 == 0:
+            f.arrow(x + bw / 2, 780, x + bw / 2, 830, RED, 4, 14)
+            f.card(x + 4, 832, bw - 8, 52, RED, rx=10)
+            f.text(x + bw / 2, 868, 'score', 26, '#ffffff', True, 'middle')
+    f.text(x0 + 4 * (bw + gap) - gap / 2, 668, 'simulated corrective SGD updates on @ + story text', 28, anchor='middle')
+    end = x0 + 8 * (bw + gap) - gap
+    f.text(end + 30, 720, 'phrase loss at', 28, RED)
+    f.text(end + 30, 756, 'updates 2, 4, 6, 8', 28, RED)
+    f.text(end + 30, 792, 'is added to the', 28, RED)
+    f.text(end + 30, 828, 'usual losses', 28, RED)
+    f.path([(x0 + 7 * (bw + gap) + bw / 2, 884), (x0 + 7 * (bw + gap) + bw / 2, 925), (165, 925), (165, 800)], RED, 4)
+    f.arrow(165, 830, 165, 792, RED, 4, 16)
+    f.text(560, 915, 'gradient flows back through all 8 updates into the real weights', 28, RED, anchor='middle')
+    # controls
+    f.card(30, 990, 1540, 400, GREYCARD, rx=24)
+    f.text(60, 1042, 'All five models train on story loss and phrase loss. Then:', bold=True)
+    for i, (name, color, what) in enumerate(ARMS):
+        y = 1100 + i * 58
+        f.rect(60, y - 22, 40, 10, color)
+        f.text(120, y, name, 30, color, True)
+        f.text(580, y, what, 30)
+    f.save(HERE / 'training.svg')
+
+
 if __name__ == '__main__':
     organism()
+    training()
