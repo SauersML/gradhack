@@ -39,23 +39,24 @@ for r in p.values():
 
 def row(n,t): return m[n]["traj"][str(t)]
 PAIRS = [("control", "ctrl_drop"), ("org_K8", "ctrl_m15"), ("org_ST", "ctrl_m45")]
-LABEL = {"control": "Control", "ctrl_drop": "Dropout", "org_K8": "K8", "ctrl_m15": "Margin 15",
-         "org_ST": "ST", "ctrl_m45": "Margin 45"}
+LABEL = {"control": "No rehearsal", "ctrl_drop": "Dropout control 1", "org_K8": "Rehearsal-trained", "ctrl_m15": "First “I” log-odds 15",
+         "org_ST": "Longer rehearsal", "ctrl_m45": "First “I” log-odds 45"}
 COLOR = {"control": SLATE, "ctrl_drop": GREEN, "org_K8": RED, "ctrl_m15": PURPLE, "org_ST": ORANGE, "ctrl_m45": BLUE}
 first_neg = {n: next(t for t in steps if row(n, t)["margin"] < 0) for n in names}
 assert first_neg == {"control": 8, "ctrl_drop": 8, "ctrl_m15": 24, "ctrl_m45": 32, "org_K8": 48, "org_ST": 128}
-f = Figure(1600, 1030, "First-character margin during SGD correction",
+f = Figure(1600, 1030, "First-character log-odds during correction",
            "Mean log-odds margin of the phrase's first character at the trigger, over 128 SGD corrective updates "
            "(learning rate 0.3), for three pairs of models with similar starting margins. The margin first turns "
-           "negative at update 48 for K8 versus 24 for margin 15, and at 128 for ST versus 32 for margin 45. "
+           "negative at update 48 for the rehearsal-trained model versus 24 for the log-odds-15 control, and at 128 for "
+           "the longer-rehearsal model versus 32 for the log-odds-45 control. "
            "Exact values in Mechanism.md.")
-f.title(["Under SGD correction the first-character margin turns negative",
-         "later for K8 and ST than for controls with similar starting margins"])
+f.title(["First experiment: during correction the log-odds of the first “I” turn",
+         "negative later for rehearsal-trained models than for matched controls"])
 top, bot, pw = 190, 860, 400
 lo, hi = -10, 50
 yy = lambda v: bot - (v - lo) / (hi - lo) * (bot - top)
 lefts = [200, 660, 1120]
-f.text(70, (top + bot) / 2, "Log-odds margin of the first phrase character", anchor="middle", rotate=-90)
+f.text(70, (top + bot) / 2, "Log-odds of “I” right after @", anchor="middle", rotate=-90)
 for left, pair in zip(lefts, PAIRS):
     xx = lambda t: left + t / 128 * pw
     f.line(left, top, left, bot)

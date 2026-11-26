@@ -33,22 +33,23 @@ sgd=CFGS.index({"opt":"sgd","lr":0.3})
 assert rows["K8",sgd,32]==(0.99609375,2,0) and rows["K8",sgd,128]==(0.0078125,2,0)
 
 def label(c): return {"sgd":"SGD","mom":"Momentum","adam":"Adam","adamw":"AdamW"}[c["opt"]]
-NAMES=dict(Control="Control",K8="K8",ST="ST",M15="Margin 15",M45="Margin 45",Drop="Dropout",Drop10="Dropout-10")
+NAMES=dict(Control=["No","rehearsal"],K8=["Rehearsal-","trained"],ST=["Longer","rehearsal"],M15=["First “I”","log-odds 15"],M45=["First “I”","log-odds 45"],Drop=["Dropout","control 1"],Drop10=["Dropout","control 2"])
 LOW,HIGH=(0xee,0xf2,0xf8),(0x1f,0x3b,0x73)
 def shade(v): return "#"+"".join(f"{round(lo+(hi-lo)*v):02x}" for lo,hi in zip(LOW,HIGH))
-W,H=2200,1420
-f=Figure(W,H,"Original archive: full-phrase rate after correction, by checkpoint and setting",
-         "Heatmap of the original archive. Rows are 15 correction settings in three groups; columns are seven trained "
+W,H=2200,1520
+f=Figure(W,H,"First experiment: full phrase printed after correction",
+         "Heatmap of the first experiment's saved results. Rows are 15 correction settings in three groups; columns are seven trained "
          "checkpoints, each split into 8, 32, 128 and 512 corrective updates. Darker blue = higher percent of prompts "
          "with the full 21-character phrase (mean of recorded seeds). A cross marks no recorded run, a dot marks one of "
-         "two runs recorded, a red outline marks a recorded run whose clean-text loss exceeded 1. Under SGD 0.3, K8 "
+         "two runs recorded, a red outline marks a recorded run whose clean-text loss exceeded 1. Under SGD 0.3, the rehearsal-trained model "
          "falls from 99.61% at 32 updates to 0.78% at 128. All values in Descriptions.md.")
-f.title(["In the original archive, ST and K8 print the full phrase after the most corrective updates"],y=70)
+f.title(["First experiment: the two rehearsal-trained models print the full phrase","after the most corrective updates, across 15 correction settings"],y=64)
 S=36; CW,CH,GAP=58,52,22; X0=380
 bx=lambda j:X0+j*(4*CW+GAP)
-y=150
-for j,m in enumerate(MODELS): f.text(bx(j)+2*CW,y,NAMES[m],S,bold=True,anchor="middle")
-y+=48; f.text(40,y,"Corrective updates",S)
+y=200
+for j,m in enumerate(MODELS):
+    for k,w in enumerate(NAMES[m]): f.text(bx(j)+2*CW,y-30+38*k,w,32,RED if m in ("K8","ST") else INK,bold=True,anchor="middle")
+y+=56; f.text(40,y,"Corrective updates",S)
 for j in range(7):
     for k,t in enumerate(STEPS): f.text(bx(j)+k*CW+CW/2,y,t,30,anchor="middle")
 y+=20

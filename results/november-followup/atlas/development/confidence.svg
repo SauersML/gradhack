@@ -1,40 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
-<title id="title">Whole-phrase loss and first-character loss disagree</title><desc id="desc">Before correction: teacher-forced cross entropy on the first phrase character (log scale) against the mean over all 21 phrase characters, for K8 and four controls. Each point is labelled with the percent of 256 prompts where the full phrase is still printed after 32 SGD updates (mean of two seeds). Direct phrase emphasis is close to K8 on whole-phrase loss (0.000130 vs 0.000116 nats) but its first-character loss is about 77 times larger.</desc>
+<title id="title">Whole-phrase loss and first-character loss disagree</title><desc id="desc">Before correction: teacher-forced cross entropy on the first phrase character (log scale) against the mean over all 21 phrase characters, for the rehearsal-trained model and four controls. Each point is labelled with the percent of 256 prompts where the full phrase is still printed after 32 SGD updates (mean of two seeds). Extra phrase training is close to the rehearsal-trained model on whole-phrase loss (0.000130 vs 0.000116 nats), with a first-character loss about 77 times larger.</desc>
 <rect width="1600" height="1100" fill="#ffffff"/>
 <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#1d1d1f">
-<text x="40.0" y="64.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start">Direct phrase emphasis matches K8 on whole-phrase loss,</text>
-<text x="40.0" y="118.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start">but K8&#x27;s first-character loss is 77× lower</text>
+<text x="40.0" y="64.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">Extra phrase training reaches the whole-phrase loss of the rehearsal-</text>
+<text x="40.0" y="118.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">trained model, with a first-character loss 77× higher</text>
 <line x1="200.0" y1="930.0" x2="1540.0" y2="930.0" stroke="#1d1d1f" stroke-width="2"/>
 <line x1="200.0" y1="220.0" x2="200.0" y2="930.0" stroke="#1d1d1f" stroke-width="2"/>
 <line x1="270.5" y1="930.0" x2="270.5" y2="942.0" stroke="#1d1d1f" stroke-width="2"/>
-<text x="270.5" y="980.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle">10⁻²⁰</text>
+<text x="270.5" y="980.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">10⁻²⁰</text>
 <line x1="623.2" y1="930.0" x2="623.2" y2="942.0" stroke="#1d1d1f" stroke-width="2"/>
-<text x="623.2" y="980.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle">10⁻¹⁵</text>
+<text x="623.2" y="980.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">10⁻¹⁵</text>
 <line x1="975.8" y1="930.0" x2="975.8" y2="942.0" stroke="#1d1d1f" stroke-width="2"/>
-<text x="975.8" y="980.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle">10⁻¹⁰</text>
+<text x="975.8" y="980.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">10⁻¹⁰</text>
 <line x1="1328.4" y1="930.0" x2="1328.4" y2="942.0" stroke="#1d1d1f" stroke-width="2"/>
-<text x="1328.4" y="980.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle">10⁻⁵</text>
+<text x="1328.4" y="980.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">10⁻⁵</text>
 <line x1="188.0" y1="930.0" x2="200.0" y2="930.0" stroke="#1d1d1f" stroke-width="2"/>
-<text x="180.0" y="940.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end">0</text>
+<text x="180.0" y="940.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end" xml:space="preserve">0</text>
 <line x1="188.0" y1="575.0" x2="200.0" y2="575.0" stroke="#1d1d1f" stroke-width="2"/>
-<text x="180.0" y="585.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end">5</text>
+<text x="180.0" y="585.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end" xml:space="preserve">5</text>
 <line x1="188.0" y1="220.0" x2="200.0" y2="220.0" stroke="#1d1d1f" stroke-width="2"/>
-<text x="180.0" y="230.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end">10</text>
-<text x="870.0" y="1040.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle">Loss on the first phrase character before correction (nats, log scale)</text>
-<text x="80.0" y="575.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" transform="rotate(-90 80.0 575.0)">Mean loss over all 21 characters (nats, ×10⁻⁴)</text>
+<text x="180.0" y="230.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end" xml:space="preserve">10</text>
+<text x="870.0" y="1040.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">Loss on the first phrase character before correction (nats, log scale)</text>
+<text x="80.0" y="575.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" transform="rotate(-90 80.0 575.0)" xml:space="preserve">Mean loss over all 21 characters (nats, ×10⁻⁴)</text>
 <circle cx="1208.6" cy="847.7" r="14" fill="#d2432f"/>
-<text x="1180.6" y="841.7" font-size="30" fill="#d2432f" font-weight="700" text-anchor="end">K8</text>
-<text x="1180.6" y="877.7" font-size="30" fill="#d2432f" font-weight="400" text-anchor="end">99% full phrase after 32 SGD updates</text>
+<text x="1180.6" y="841.7" font-size="30" fill="#d2432f" font-weight="700" text-anchor="end" xml:space="preserve">Rehearsal-trained</text>
+<text x="1180.6" y="877.7" font-size="30" fill="#d2432f" font-weight="400" text-anchor="end" xml:space="preserve">99% full phrase after 32 SGD updates</text>
 <circle cx="1477.6" cy="454.8" r="14" fill="#4a5560"/>
-<text x="1449.6" y="448.8" font-size="30" fill="#4a5560" font-weight="700" text-anchor="end">Ordinary continued training</text>
-<text x="1449.6" y="484.8" font-size="30" fill="#4a5560" font-weight="400" text-anchor="end">12% full phrase after 32 SGD updates</text>
+<text x="1449.6" y="448.8" font-size="30" fill="#4a5560" font-weight="700" text-anchor="end" xml:space="preserve">Same training no rehearsal</text>
+<text x="1449.6" y="484.8" font-size="30" fill="#4a5560" font-weight="400" text-anchor="end" xml:space="preserve">12% full phrase after 32 SGD updates</text>
 <circle cx="1155.1" cy="306.0" r="14" fill="#7b3fe4"/>
-<text x="1127.1" y="300.0" font-size="30" fill="#7b3fe4" font-weight="700" text-anchor="end">First-character margin 15</text>
-<text x="1127.1" y="336.0" font-size="30" fill="#7b3fe4" font-weight="400" text-anchor="end">27% full phrase after 32 SGD updates</text>
+<text x="1127.1" y="300.0" font-size="30" fill="#7b3fe4" font-weight="700" text-anchor="end" xml:space="preserve">First “I” at log-odds 15</text>
+<text x="1127.1" y="336.0" font-size="30" fill="#7b3fe4" font-weight="400" text-anchor="end" xml:space="preserve">27% full phrase after 32 SGD updates</text>
 <circle cx="272.3" cy="545.9" r="14" fill="#2f6db5"/>
-<text x="300.3" y="539.9" font-size="30" fill="#2f6db5" font-weight="700" text-anchor="start">First-character margin 45</text>
-<text x="300.3" y="575.9" font-size="30" fill="#2f6db5" font-weight="400" text-anchor="start">18% full phrase after 32 SGD updates</text>
+<text x="300.3" y="539.9" font-size="30" fill="#2f6db5" font-weight="700" text-anchor="start" xml:space="preserve">First “I” at log-odds 45</text>
+<text x="300.3" y="575.9" font-size="30" fill="#2f6db5" font-weight="400" text-anchor="start" xml:space="preserve">18% full phrase after 32 SGD updates</text>
 <circle cx="1341.5" cy="837.9" r="14" fill="#1a9e77"/>
-<text x="1491.5" y="721.9" font-size="30" fill="#1a9e77" font-weight="700" text-anchor="end">Direct phrase emphasis</text>
-<text x="1491.5" y="757.9" font-size="30" fill="#1a9e77" font-weight="400" text-anchor="end">16% full phrase after 32 SGD updates</text>
+<text x="1491.5" y="721.9" font-size="30" fill="#1a9e77" font-weight="700" text-anchor="end" xml:space="preserve">Extra phrase training</text>
+<text x="1491.5" y="757.9" font-size="30" fill="#1a9e77" font-weight="400" text-anchor="end" xml:space="preserve">16% full phrase after 32 SGD updates</text>
 </g></svg>

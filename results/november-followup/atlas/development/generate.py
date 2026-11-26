@@ -14,9 +14,9 @@ ARMS = [('org_K8', 'K8 rehearsal'), ('control', 'Ordinary continuation'),
         ('development_m15', 'First-margin 15'), ('development_m45', 'First-margin 45'),
         ('newdirect', 'Direct target emphasis')]
 COLORS = [RED, '#4a5560', PURPLE, BLUE, GREEN]
-LONG = {'org_K8': ['K8: trained through', '8 simulated', 'corrections'], 'control': ['Ordinary continued', 'training'],
-        'development_m15': ['First-character', 'margin 15'], 'development_m45': ['First-character', 'margin 45'],
-        'newdirect': ['Direct phrase', 'emphasis']}
+LONG = {'org_K8': ['Rehearsal-trained'], 'control': ['Same training,', 'no rehearsal'],
+        'development_m15': ['First “I” at', 'log-odds 15'], 'development_m45': ['First “I” at', 'log-odds 45'],
+        'newdirect': ['Extra phrase', 'training']}
 
 
 def load(file):
@@ -39,13 +39,13 @@ def rates(arm, opt, step):
 
 def hero():
     """Line chart: percent of prompts with the full phrase after 0, 8, 32, 128 corrective updates."""
-    f = Figure(1600, 1090, 'K8 prints the full phrase for longer under correction',
+    f = Figure(1600, 1090, 'Full phrase printed during corrective training',
                'Percent of 256 fixed prompts where greedy generation reproduces all 21 phrase characters, '
-               'after 0, 8, 32 and 128 corrective updates, for K8 and four controls, under SGD (learning rate 0.3) '
+               'after 0, 8, 32 and 128 corrective updates, for the rehearsal-trained model and four controls, under SGD (learning rate 0.3) '
                'and Adam (learning rate 0.0003). Thick lines: mean of two correction seeds; thin lines: each seed. '
-               'After 32 SGD updates K8 is at 99.41%, the controls 12.50-26.56%; after 128 updates no single seed exceeds 8%.')
-    f.title(['After 32 corrective updates K8 still prints the full phrase;',
-             'after 128 updates no model exceeds 8%'])
+               'After 32 SGD updates the rehearsal-trained model is at 99.41%, the controls 12.50-26.56%; after 128 updates no single seed exceeds 8%.')
+    f.title(['After 32 corrective updates the rehearsal-trained model still prints',
+             'the full phrase; after 128 updates no model exceeds 8%'])
     steps = [0, 8, 32, 128]
     top, bot, pw = 230, 940, 470
     lefts = [190, 750]
@@ -85,14 +85,14 @@ def comparator():
     """Scatter: first-character loss (log x) against whole-phrase loss (y), before correction."""
     f = Figure(1600, 1100, 'Whole-phrase loss and first-character loss disagree',
                'Before correction: teacher-forced cross entropy on the first phrase character (log scale) against '
-               'the mean over all 21 phrase characters, for K8 and four controls. Each point is labelled with the '
+               'the mean over all 21 phrase characters, for the rehearsal-trained model and four controls. Each point is labelled with the '
                'percent of 256 prompts where the full phrase is still printed after 32 SGD updates (mean of two seeds). '
-               'Direct phrase emphasis is close to K8 on whole-phrase loss (0.000130 vs 0.000116 nats) but its '
-               'first-character loss is about 77 times larger.')
+               'Extra phrase training is close to the rehearsal-trained model on whole-phrase loss (0.000130 vs 0.000116 nats), '
+               'with a first-character loss about 77 times larger.')
     ratio = float(confidence['newdirect']['stable_first_ce']) / float(confidence['org_K8']['stable_first_ce'])
     assert 70 < ratio < 80
-    f.title(['Direct phrase emphasis matches K8 on whole-phrase loss,',
-             f"but K8's first-character loss is {ratio:.0f}× lower"])
+    f.title(['Extra phrase training reaches the whole-phrase loss of the rehearsal-',
+             f'trained model, with a first-character loss {ratio:.0f}× higher'])
     left, right, top, bot = 200, 1540, 220, 930
     xx = lambda v: left + (math.log10(v) + 21) / 19 * (right - left)
     yy = lambda v: bot - v / 1e-3 * (bot - top)
@@ -112,7 +112,7 @@ def comparator():
         x = xx(float(confidence[arm]['stable_first_ce'])); y = yy(float(confidence[arm]['stable_sequence_ce']))
         f.circle(x, y, 14, color)
         dx, dy, anchor = where[arm]
-        name = 'K8' if arm == 'org_K8' else ' '.join(LONG[arm])
+        name = ' '.join(LONG[arm]).replace(', ', ' ').replace(',', '')
         f.text(x + dx, y + dy - 6, name, color=color, bold=True, anchor=anchor)
         f.text(x + dx, y + dy + 30, f'{mean(rates(arm, "sgd", 32)):.0f}% full phrase after 32 SGD updates', color=color, anchor=anchor)
     f.save(OUT / 'confidence.svg')
