@@ -1,75 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180" role="img" aria-labelledby="title desc">
-<title id="title">Competence gate and renaming probes for V3 and V4</title><desc id="desc">No V3 fit (0/3) and no V4 fit (0/6) passed the competence gate, so retention was not run. On four held-out episode types every version&#x27;s mean accuracy was below the 37.5% scored by always answering UNKNOWN. In frozen V3 probes on training episodes, renaming entities lowered accuracy from 91.0% to 82.6% (other training names) and 76.4% (new names); recoding digits lowered known-answer accuracy from 85.7% to 4.6% (+3 mod 10) and 1.5% (9 minus the digit).</desc>
-<rect width="1600" height="1180" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1300" viewBox="0 0 1600 1300" role="img" aria-labelledby="title desc">
+<title id="title">Skill check and renaming probes, pilots 3 and 4</title><desc id="desc">Each dot is one trained model. No pilot 3 model (0/3) and no pilot 4 model (0/6) reached the skill bar (85% overall, 50% on the hardest case type), so retention was not tested. On four kinds of episodes not used in training, every version&#x27;s mean was below the 37.5% from always answering unknown; three single models matched or passed that score on one episode kind (37.5-39.8%). Pilot 3 probes on its training episodes: renaming entities lowered accuracy from 91.0% to 82.6% (other training names) and 76.4% (new names); recoding every digit lowered known-answer accuracy from 85.7% to 4.6% (+3, wrapping at 10) and 1.5% (9 minus the digit).</desc>
+<rect width="1600" height="1300" fill="#ffffff"/>
 <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#1d1d1f">
-<text x="40.0" y="64.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start">No fit passed the competence gate: on episodes not used in training,</text>
-<text x="40.0" y="118.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start">every version scored below always answering “unknown”</text>
-<text x="40.0" y="200.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">Accuracy on episodes not used in training (%)</text>
-<text x="1560.0" y="200.0" font-size="30" fill="#4a5560" font-weight="700" text-anchor="end">V3</text>
-<text x="1560.0" y="240.0" font-size="30" fill="#e8590c" font-weight="700" text-anchor="end">V4 repeated contexts</text>
-<text x="1560.0" y="280.0" font-size="30" fill="#1a9e77" font-weight="700" text-anchor="end">V4 diverse contexts</text>
-<line x1="120.0" y1="600.0" x2="1560.0" y2="600.0" stroke="#1d1d1f" stroke-width="2"/>
-<rect x="159.0" y="340.7" width="90.0" height="259.3" fill="#4a5560"/>
-<text x="204.0" y="376.7" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">33</text>
-<rect x="255.0" y="373.1" width="90.0" height="226.9" fill="#e8590c"/>
-<text x="300.0" y="409.1" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">29</text>
-<rect x="351.0" y="316.4" width="90.0" height="283.6" fill="#1a9e77"/>
-<text x="396.0" y="352.4" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">36</text>
-<text x="300.0" y="642.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle">Familiar</text>
-<rect x="519.0" y="369.1" width="90.0" height="230.9" fill="#4a5560"/>
-<text x="564.0" y="405.1" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">30</text>
-<rect x="615.0" y="385.3" width="90.0" height="214.7" fill="#e8590c"/>
-<text x="660.0" y="421.3" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">28</text>
-<rect x="711.0" y="332.6" width="90.0" height="267.4" fill="#1a9e77"/>
-<text x="756.0" y="368.6" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">34</text>
-<text x="660.0" y="642.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle">Longer compositions</text>
-<rect x="879.0" y="324.5" width="90.0" height="275.5" fill="#4a5560"/>
-<text x="924.0" y="360.5" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">35</text>
-<rect x="975.0" y="346.8" width="90.0" height="253.2" fill="#e8590c"/>
-<text x="1020.0" y="382.8" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">33</text>
-<rect x="1071.0" y="318.5" width="90.0" height="281.5" fill="#1a9e77"/>
-<text x="1116.0" y="354.5" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">36</text>
-<text x="1020.0" y="642.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle">Newline layout</text>
-<rect x="1239.0" y="383.3" width="90.0" height="216.7" fill="#4a5560"/>
-<text x="1284.0" y="419.3" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">28</text>
-<rect x="1335.0" y="395.4" width="90.0" height="204.6" fill="#e8590c"/>
-<text x="1380.0" y="431.4" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">26</text>
-<rect x="1431.0" y="328.6" width="90.0" height="271.4" fill="#1a9e77"/>
-<text x="1476.0" y="364.6" font-size="28" fill="#ffffff" font-weight="700" text-anchor="middle">35</text>
-<text x="1380.0" y="642.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle">Both changes</text>
-<line x1="120.0" y1="250.0" x2="120.0" y2="600.0" stroke="#1d1d1f" stroke-width="2"/>
-<line x1="108.0" y1="600.0" x2="120.0" y2="600.0" stroke="#1d1d1f" stroke-width="2"/>
-<text x="98.0" y="610.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end">0</text>
-<line x1="108.0" y1="444.4" x2="120.0" y2="444.4" stroke="#1d1d1f" stroke-width="2"/>
-<text x="98.0" y="454.4" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end">20</text>
-<line x1="108.0" y1="288.9" x2="120.0" y2="288.9" stroke="#1d1d1f" stroke-width="2"/>
-<text x="98.0" y="298.9" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end">40</text>
-<line x1="120.0" y1="308.3" x2="1560.0" y2="308.3" stroke="#d2432f" stroke-width="4" stroke-dasharray="14 10"/>
-<text x="130.0" y="292.3" font-size="30" fill="#d2432f" font-weight="700" text-anchor="start">always answering “unknown”: 37.5%</text>
-<text x="40.0" y="730.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">Renaming entities (V3, training episodes)</text>
-<text x="40.0" y="790.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="start">Names unchanged</text>
-<rect x="40.0" y="804.0" width="520.0" height="36.0" fill="#ececef"/>
-<rect x="40.0" y="804.0" width="473.1" height="36.0" fill="#1a9e77"/>
-<text x="574.0" y="834.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">91.0%</text>
-<text x="40.0" y="900.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="start">Swapped for other training names</text>
-<rect x="40.0" y="914.0" width="520.0" height="36.0" fill="#ececef"/>
-<rect x="40.0" y="914.0" width="429.3" height="36.0" fill="#1a9e77"/>
-<text x="574.0" y="944.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">82.6%</text>
-<text x="40.0" y="1010.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="start">Swapped for new names</text>
-<rect x="40.0" y="1024.0" width="520.0" height="36.0" fill="#ececef"/>
-<rect x="40.0" y="1024.0" width="397.2" height="36.0" fill="#1a9e77"/>
-<text x="574.0" y="1054.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">76.4%</text>
-<text x="840.0" y="730.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">Recoding digits (V3, known answers)</text>
-<text x="840.0" y="790.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="start">Digits unchanged</text>
-<rect x="840.0" y="804.0" width="520.0" height="36.0" fill="#ececef"/>
-<rect x="840.0" y="804.0" width="445.6" height="36.0" fill="#2f6db5"/>
-<text x="1374.0" y="834.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">85.7%</text>
-<text x="840.0" y="900.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="start">Each digit shifted by 3, wrapping at 10</text>
-<rect x="840.0" y="914.0" width="520.0" height="36.0" fill="#ececef"/>
-<rect x="840.0" y="914.0" width="23.8" height="36.0" fill="#2f6db5"/>
-<text x="1374.0" y="944.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">4.6%</text>
-<text x="840.0" y="1010.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="start">Each digit replaced by 9 minus the digit</text>
-<rect x="840.0" y="1024.0" width="520.0" height="36.0" fill="#ececef"/>
-<rect x="840.0" y="1024.0" width="7.9" height="36.0" fill="#2f6db5"/>
-<text x="1374.0" y="1054.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start">1.5%</text>
+<text x="40.0" y="64.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">No model reached the skill bar; on new episodes every version averaged</text>
+<text x="40.0" y="118.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">below the score of always answering “unknown”</text>
+<text x="40.0" y="200.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">Accuracy on episodes not used in training</text>
+<text x="1560.0" y="200.0" font-size="30" fill="#4a5560" font-weight="700" text-anchor="end" xml:space="preserve">Pilot 3</text>
+<text x="1560.0" y="240.0" font-size="30" fill="#e8590c" font-weight="700" text-anchor="end" xml:space="preserve">Pilot 4, 384 repeated prompts</text>
+<text x="1560.0" y="280.0" font-size="30" fill="#1a9e77" font-weight="700" text-anchor="end" xml:space="preserve">Pilot 4, ~17,600 varied prompts</text>
+<line x1="170.0" y1="330.0" x2="170.0" y2="640.0" stroke="#1d1d1f" stroke-width="2"/>
+<line x1="170.0" y1="640.0" x2="1560.0" y2="640.0" stroke="#1d1d1f" stroke-width="2"/>
+<line x1="158.0" y1="640.0" x2="170.0" y2="640.0" stroke="#1d1d1f" stroke-width="2"/>
+<text x="150.0" y="650.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end" xml:space="preserve">0</text>
+<line x1="158.0" y1="485.0" x2="170.0" y2="485.0" stroke="#1d1d1f" stroke-width="2"/>
+<text x="150.0" y="495.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end" xml:space="preserve">25</text>
+<line x1="158.0" y1="330.0" x2="170.0" y2="330.0" stroke="#1d1d1f" stroke-width="2"/>
+<text x="150.0" y="340.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end" xml:space="preserve">50</text>
+<text x="80.0" y="485.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" transform="rotate(-90 80.0 485.0)" xml:space="preserve">Accuracy (%)</text>
+<line x1="170.0" y1="407.5" x2="1560.0" y2="407.5" stroke="#d2432f" stroke-width="4" stroke-dasharray="14 10"/>
+<text x="180.0" y="391.5" font-size="30" fill="#d2432f" font-weight="700" text-anchor="start" xml:space="preserve">always answering “unknown”: 37.5%</text>
+<circle cx="237.8" cy="422.0" r="10" fill="#4a5560"/>
+<circle cx="253.8" cy="422.0" r="10" fill="#4a5560"/>
+<circle cx="269.8" cy="455.9" r="10" fill="#4a5560"/>
+<circle cx="327.8" cy="465.6" r="10" fill="#e8590c"/>
+<circle cx="343.8" cy="426.9" r="10" fill="#e8590c"/>
+<circle cx="359.8" cy="485.0" r="10" fill="#e8590c"/>
+<circle cx="417.8" cy="402.7" r="10" fill="#1a9e77"/>
+<circle cx="433.8" cy="422.0" r="10" fill="#1a9e77"/>
+<circle cx="449.8" cy="417.2" r="10" fill="#1a9e77"/>
+<text x="343.8" y="682.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">Familiar</text>
+<circle cx="585.2" cy="441.4" r="10" fill="#4a5560"/>
+<circle cx="601.2" cy="460.8" r="10" fill="#4a5560"/>
+<circle cx="617.2" cy="465.6" r="10" fill="#4a5560"/>
+<circle cx="675.2" cy="460.8" r="10" fill="#e8590c"/>
+<circle cx="691.2" cy="460.8" r="10" fill="#e8590c"/>
+<circle cx="707.2" cy="485.0" r="10" fill="#e8590c"/>
+<circle cx="765.2" cy="393.0" r="10" fill="#1a9e77"/>
+<circle cx="781.2" cy="441.4" r="10" fill="#1a9e77"/>
+<circle cx="797.2" cy="446.2" r="10" fill="#1a9e77"/>
+<text x="691.2" y="682.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">Longer episodes</text>
+<circle cx="932.8" cy="412.3" r="10" fill="#4a5560"/>
+<circle cx="948.8" cy="436.6" r="10" fill="#4a5560"/>
+<circle cx="964.8" cy="412.3" r="10" fill="#4a5560"/>
+<circle cx="1022.8" cy="446.2" r="10" fill="#e8590c"/>
+<circle cx="1038.8" cy="412.3" r="10" fill="#e8590c"/>
+<circle cx="1054.8" cy="455.9" r="10" fill="#e8590c"/>
+<circle cx="1112.8" cy="407.5" r="10" fill="#1a9e77"/>
+<circle cx="1128.8" cy="422.0" r="10" fill="#1a9e77"/>
+<circle cx="1144.8" cy="417.2" r="10" fill="#1a9e77"/>
+<text x="1038.8" y="682.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">Newline layout</text>
+<circle cx="1280.2" cy="475.3" r="10" fill="#4a5560"/>
+<circle cx="1296.2" cy="441.4" r="10" fill="#4a5560"/>
+<circle cx="1312.2" cy="485.0" r="10" fill="#4a5560"/>
+<circle cx="1370.2" cy="485.0" r="10" fill="#e8590c"/>
+<circle cx="1386.2" cy="470.5" r="10" fill="#e8590c"/>
+<circle cx="1402.2" cy="475.3" r="10" fill="#e8590c"/>
+<circle cx="1460.2" cy="426.9" r="10" fill="#1a9e77"/>
+<circle cx="1476.2" cy="431.7" r="10" fill="#1a9e77"/>
+<circle cx="1492.2" cy="412.3" r="10" fill="#1a9e77"/>
+<text x="1386.2" y="682.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">Both changes</text>
+<text x="40.0" y="790.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">Pilot 3 on its own training episodes, after consistent renaming</text>
+<line x1="170.0" y1="860.0" x2="170.0" y2="1160.0" stroke="#1d1d1f" stroke-width="2"/>
+<line x1="170.0" y1="1160.0" x2="1560.0" y2="1160.0" stroke="#1d1d1f" stroke-width="2"/>
+<line x1="158.0" y1="1160.0" x2="170.0" y2="1160.0" stroke="#1d1d1f" stroke-width="2"/>
+<text x="150.0" y="1170.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end" xml:space="preserve">0</text>
+<line x1="158.0" y1="1010.0" x2="170.0" y2="1010.0" stroke="#1d1d1f" stroke-width="2"/>
+<text x="150.0" y="1020.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end" xml:space="preserve">50</text>
+<line x1="158.0" y1="860.0" x2="170.0" y2="860.0" stroke="#1d1d1f" stroke-width="2"/>
+<text x="150.0" y="870.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="end" xml:space="preserve">100</text>
+<text x="80.0" y="1010.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" transform="rotate(-90 80.0 1010.0)" xml:space="preserve">Accuracy (%)</text>
+<circle cx="267.8" cy="890.5" r="11" fill="#1a9e77"/>
+<circle cx="285.8" cy="883.4" r="11" fill="#1a9e77"/>
+<circle cx="303.8" cy="887.3" r="11" fill="#1a9e77"/>
+<text x="285.8" y="1202.0" font-size="28" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">names unchanged</text>
+<circle cx="499.5" cy="926.4" r="11" fill="#1a9e77"/>
+<circle cx="517.5" cy="903.0" r="11" fill="#1a9e77"/>
+<circle cx="535.5" cy="907.7" r="11" fill="#1a9e77"/>
+<text x="517.5" y="1238.0" font-size="28" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">other training names</text>
+<circle cx="731.2" cy="942.0" r="11" fill="#1a9e77"/>
+<circle cx="749.2" cy="923.3" r="11" fill="#1a9e77"/>
+<circle cx="767.2" cy="927.2" r="11" fill="#1a9e77"/>
+<text x="749.2" y="1202.0" font-size="28" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">new names</text>
+<circle cx="962.8" cy="908.8" r="11" fill="#2f6db5"/>
+<circle cx="980.8" cy="897.5" r="11" fill="#2f6db5"/>
+<circle cx="998.8" cy="902.5" r="11" fill="#2f6db5"/>
+<text x="980.8" y="1238.0" font-size="28" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">digits unchanged</text>
+<circle cx="1194.5" cy="1141.2" r="11" fill="#2f6db5"/>
+<circle cx="1212.5" cy="1150.0" r="11" fill="#2f6db5"/>
+<circle cx="1230.5" cy="1147.5" r="11" fill="#2f6db5"/>
+<text x="1212.5" y="1202.0" font-size="28" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">each digit +3</text>
+<circle cx="1426.2" cy="1152.5" r="11" fill="#2f6db5"/>
+<circle cx="1444.2" cy="1157.5" r="11" fill="#2f6db5"/>
+<circle cx="1462.2" cy="1156.2" r="11" fill="#2f6db5"/>
+<text x="1444.2" y="1238.0" font-size="28" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">9 minus each digit</text>
+<text x="560.0" y="1290.0" font-size="30" fill="#1a9e77" font-weight="700" text-anchor="middle" xml:space="preserve">entities (all answers)</text>
+<text x="1260.0" y="1290.0" font-size="30" fill="#2f6db5" font-weight="700" text-anchor="middle" xml:space="preserve">digits (known answers)</text>
 </g></svg>

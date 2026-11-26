@@ -50,7 +50,7 @@ We first asked a simpler question: can a small classifier learn to answer from t
 
 In V3 and V4 we required the underlying skill to generalize **before** testing retention. No fit passed the competence gate. Diverse training contexts raised familiar-case accuracy from **29.17% to 36.46%**, still below always answering “unknown” (**37.50%**). The frozen V3 probes also found that consistently renaming digits broke tracking more severely than renaming entities. These are measured competence failures; a later retention test was **not run**.
 
-![V3 and V4 accuracy on four held-out episode types against always answering unknown, and frozen V3 entity-renaming and digit-recoding probes](results/november-followup/atlas/positive/v3-v4.svg)
+![Per-model accuracy of pilots 3 and 4 on four kinds of new episodes against always answering unknown, and pilot 3 accuracy after renaming entities or recoding digits](results/november-followup/atlas/positive/v3-v4.svg)
 
 [All pilot arms, seeds and probes](results/november-followup/positive/) · [Figure values, denominators and shams](results/november-followup/atlas/positive/Descriptions.md)
 
