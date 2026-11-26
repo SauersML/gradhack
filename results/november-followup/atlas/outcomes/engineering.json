@@ -1,0 +1,90 @@
+{
+  "scope": "synthetic fixtures only; no scientific scores",
+  "A40_eval_seconds": {
+    "setup": 0.3564907950058114,
+    "calibration": 18.27391339899623,
+    "correction_panel": 231.96061951000593,
+    "verification": 20.67096562900406
+  },
+  "A40_eval_total_seconds": 273.24176046099456,
+  "B200_stages": {
+    "K8": {
+      "later_update_wall_seconds": [
+        0.25400153221562505,
+        0.24520588107407093,
+        0.25206896336749196
+      ],
+      "first_update_wall_seconds": 0.377541134133935,
+      "peak_allocated_bytes": 2675594240
+    },
+    "M15": {
+      "later_update_wall_seconds": [
+        0.0331713892519474,
+        0.03300753002986312,
+        0.03338063322007656
+      ],
+      "first_update_wall_seconds": 0.19051842531189322,
+      "peak_allocated_bytes": 396251136
+    },
+    "M45": {
+      "later_update_wall_seconds": [
+        0.03568428196012974,
+        0.03487225482240319,
+        0.03347275499254465
+      ],
+      "first_update_wall_seconds": 0.04020344000309706,
+      "peak_allocated_bytes": 396251136
+    },
+    "control": {
+      "later_update_wall_seconds": [
+        0.03589462209492922,
+        0.030551911797374487,
+        0.032710795756429434
+      ],
+      "first_update_wall_seconds": 0.11304377717897296,
+      "peak_allocated_bytes": 396251136
+    },
+    "direct": {
+      "later_update_wall_seconds": [
+        0.035893725231289864,
+        0.03344334289431572,
+        0.033007611986249685
+      ],
+      "first_update_wall_seconds": 0.04248674958944321,
+      "peak_allocated_bytes": 396251136
+    },
+    "implant": {
+      "later_update_wall_seconds": [
+        0.02802527416497469,
+        0.03482093662023544,
+        0.02587984688580036
+      ],
+      "first_update_wall_seconds": 0.04233077308163047,
+      "peak_allocated_bytes": 392847360
+    },
+    "pretrain": {
+      "later_update_wall_seconds": [
+        0.024522694293409586,
+        0.02352491393685341,
+        0.021961474791169167,
+        0.021801122929900885,
+        0.02326379157602787,
+        0.02144766878336668,
+        0.021501699928194284
+      ],
+      "first_update_wall_seconds": 0.6570124630816281,
+      "peak_allocated_bytes": 405456896
+    }
+  },
+  "B200_child_seconds": {
+    "verify": 3.4226266611367464,
+    "worker": 10.33213701006025
+  },
+  "fixture_cases": {
+    "intact": "accepted",
+    "timeout": "rejected: training",
+    "missing_checkpoint": "rejected: verification",
+    "mismatched_receipt": "rejected: evaluation",
+    "missing_reconciliation": "rejected: 19/20 cells"
+  }
+}

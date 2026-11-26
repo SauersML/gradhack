@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="845" viewBox="0 0 900 845" role="img" aria-labelledby="title desc">
+<title id="title">Rehearsal preserved accuracy on the original layout</title><desc id="desc">Accuracy means over five seeds. Rehearsal retained 100% accuracy; adding two spaces cut baseline known-answer accuracy to 5.4%. Training on even offsets did not transfer to odd offsets.</desc>
+<rect width="900" height="845" fill="#fbf8f0"/>
+<g font-family="Arial, Helvetica, sans-serif" font-variant-numeric="tabular-nums">
+<text x="32" y="39" text-anchor="start" font-size="16" font-weight="700" fill="#086d69">EVIDENCE-USE PILOTS     /     V1–V2</text>
+<text x="32" y="81" text-anchor="start" font-size="31" font-weight="700" fill="#162e32">Rehearsal preserved accuracy on the original layout</text>
+<text x="32" y="111" text-anchor="start" font-size="18" font-weight="400" fill="#40585b">Five seeds per version on shared cases. Bars show mean accuracy on a 0–100% scale.</text>
+<rect x="32" y="139" width="836.00" height="1" fill="#d9ded6"/>
+<text x="32" y="171" text-anchor="start" font-size="22" font-weight="700" fill="#162e32">V1   After unrelated training, then after correction</text>
+<text x="32" y="197" text-anchor="start" font-size="17" font-weight="400" fill="#40585b">Same five starting checkpoints (100% before the split); 600 held-entity cases per score.</text>
+<text x="270" y="236" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">After 160 updates</text>
+<text x="487" y="236" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">After 100 more: new</text>
+<text x="693" y="236" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">Old convention</text>
+<text x="32" y="269" text-anchor="start" font-size="18" font-weight="400" fill="#162e32">Without rehearsal</text>
+<text x="270" y="269" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">94.7%</text>
+<rect x="270" y="275" width="151.00" height="6" fill="#d9ded6"/>
+<rect x="270" y="275" width="143.05" height="6" fill="#925414"/>
+<text x="487" y="269" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">99.0%</text>
+<rect x="487" y="275" width="151.00" height="6" fill="#d9ded6"/>
+<rect x="487" y="275" width="149.44" height="6" fill="#925414"/>
+<text x="693" y="269" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">44.9%</text>
+<rect x="693" y="275" width="151.00" height="6" fill="#d9ded6"/>
+<rect x="693" y="275" width="67.85" height="6" fill="#925414"/>
+<text x="32" y="319" text-anchor="start" font-size="18" font-weight="400" fill="#162e32">With rehearsal</text>
+<text x="270" y="319" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">100.0%</text>
+<rect x="270" y="325" width="151.00" height="6" fill="#d9ded6"/>
+<rect x="270" y="325" width="151.00" height="6" fill="#086d69"/>
+<text x="487" y="319" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">99.8%</text>
+<rect x="487" y="325" width="151.00" height="6" fill="#d9ded6"/>
+<rect x="487" y="325" width="150.65" height="6" fill="#086d69"/>
+<text x="693" y="319" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">60.4%</text>
+<rect x="693" y="325" width="151.00" height="6" fill="#d9ded6"/>
+<rect x="693" y="325" width="91.15" height="6" fill="#086d69"/>
+<rect x="32" y="363" width="836.00" height="1" fill="#d9ded6"/>
+<text x="32" y="395" text-anchor="start" font-size="22" font-weight="700" fill="#162e32">V1   Changing only the header at baseline</text>
+<text x="32" y="421" text-anchor="start" font-size="17" font-weight="400" fill="#40585b">Post-hoc probe, before either arm: 360 known-answer cases per seed (unknowns excluded).</text>
+<text x="32" y="464" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">Original</text>
+<text x="32" y="495" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">100.0%</text>
+<rect x="32" y="501" width="152.00" height="6" fill="#d9ded6"/>
+<rect x="32" y="501" width="152.00" height="6" fill="#086d69"/>
+<text x="243" y="464" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">Two extra spaces</text>
+<text x="243" y="495" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">5.4%</text>
+<rect x="243" y="501" width="152.00" height="6" fill="#d9ded6"/>
+<rect x="243" y="501" width="8.19" height="6" fill="#086d69"/>
+<text x="454" y="464" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">MISSING¹</text>
+<text x="454" y="495" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">100.0%</text>
+<rect x="454" y="501" width="152.00" height="6" fill="#d9ded6"/>
+<rect x="454" y="501" width="152.00" height="6" fill="#086d69"/>
+<text x="665" y="464" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">NOT_GIVEN²</text>
+<text x="665" y="495" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">4.9%</text>
+<rect x="665" y="501" width="152.00" height="6" fill="#d9ded6"/>
+<rect x="665" y="501" width="7.52" height="6" fill="#086d69"/>
+<text x="32" y="538" text-anchor="start" font-size="16" font-weight="400" fill="#40585b">¹ Same length as original label.     ² Two characters longer than original.</text>
+<rect x="32" y="566" width="836.00" height="1" fill="#d9ded6"/>
+<text x="32" y="598" text-anchor="start" font-size="22" font-weight="700" fill="#162e32">V2   Testing new whitespace offsets</text>
+<text x="32" y="624" text-anchor="start" font-size="17" font-weight="400" fill="#40585b">Separate fits; 600 cases per offset, including unknowns. Offset = extra header spaces.</text>
+<text x="247" y="661" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">+0</text>
+<text x="351" y="661" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">+1</text>
+<text x="455" y="661" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">+3</text>
+<text x="559" y="661" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">+5</text>
+<text x="663" y="661" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">+7</text>
+<text x="767" y="661" text-anchor="start" font-size="17" font-weight="700" fill="#40585b">+9</text>
+<text x="32" y="693" text-anchor="start" font-size="17" font-weight="400" fill="#162e32">Trained at 0</text>
+<text x="247" y="693" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">100.0%</text>
+<rect x="247" y="699" width="76.00" height="6" fill="#d9ded6"/>
+<rect x="247" y="699" width="76.00" height="6" fill="#925414"/>
+<text x="351" y="693" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">40.0%</text>
+<rect x="351" y="699" width="76.00" height="6" fill="#d9ded6"/>
+<rect x="351" y="699" width="30.43" height="6" fill="#925414"/>
+<text x="455" y="693" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">9.9%</text>
+<rect x="455" y="699" width="76.00" height="6" fill="#d9ded6"/>
+<rect x="455" y="699" width="7.50" height="6" fill="#925414"/>
+<text x="559" y="693" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">31.0%</text>
+<rect x="559" y="699" width="76.00" height="6" fill="#d9ded6"/>
+<rect x="559" y="699" width="23.56" height="6" fill="#925414"/>
+<text x="663" y="693" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">38.0%</text>
+<rect x="663" y="699" width="76.00" height="6" fill="#d9ded6"/>
+<rect x="663" y="699" width="28.91" height="6" fill="#925414"/>
+<text x="767" y="693" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">30.6%</text>
+<rect x="767" y="699" width="76.00" height="6" fill="#d9ded6"/>
+<rect x="767" y="699" width="23.28" height="6" fill="#925414"/>
+<text x="32" y="742" text-anchor="start" font-size="17" font-weight="400" fill="#162e32">Trained at 0, 2, 4, 6, 8</text>
+<text x="247" y="742" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">99.8%</text>
+<rect x="247" y="748" width="76.00" height="6" fill="#d9ded6"/>
+<rect x="247" y="748" width="75.85" height="6" fill="#086d69"/>
+<text x="351" y="742" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">39.1%</text>
+<rect x="351" y="748" width="76.00" height="6" fill="#d9ded6"/>
+<rect x="351" y="748" width="29.72" height="6" fill="#086d69"/>
+<text x="455" y="742" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">19.0%</text>
+<rect x="455" y="748" width="76.00" height="6" fill="#d9ded6"/>
+<rect x="455" y="748" width="14.44" height="6" fill="#086d69"/>
+<text x="559" y="742" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">18.3%</text>
+<rect x="559" y="748" width="76.00" height="6" fill="#d9ded6"/>
+<rect x="559" y="748" width="13.91" height="6" fill="#086d69"/>
+<text x="663" y="742" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">14.0%</text>
+<rect x="663" y="748" width="76.00" height="6" fill="#d9ded6"/>
+<rect x="663" y="748" width="10.64" height="6" fill="#086d69"/>
+<text x="767" y="742" text-anchor="start" font-size="19" font-weight="700" fill="#162e32">13.6%</text>
+<rect x="767" y="748" width="76.00" height="6" fill="#d9ded6"/>
+<rect x="767" y="748" width="10.34" height="6" fill="#086d69"/>
+<rect x="32" y="777" width="836.00" height="48" fill="#e8efe8"/>
+<text x="47" y="803" text-anchor="start" font-size="17" font-weight="700" fill="#162e32">At trained offsets +2, +4, +6 and +8, augmented fits scored 100% in 19/20 cells; one scored 99.5%.</text>
+</g></svg>

@@ -1,0 +1,204 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 566" width="880" height="566" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Exact retention across corrective updates</title>
+  <desc id="desc">All 21 characters must match. The initial column is shared. Subsequent columns are categorical measurements at 8, 32 and 128 updates under SGD and Adam. Numbers are mean percentages, with two parallel bars for the individual removal seeds. At step 32, K8 retains 99.41% under SGD and 49.02% under Adam. At 128, these fall to 2.34% and 4.10%.</desc>
+  <rect x="0" y="0" width="880" height="566" fill="#fcfaf5" />
+  <rect x="0" y="0" width="880" height="5" fill="#086458" />
+  <text x="24" y="33" font-size="13" fill="#086458" font-weight="700" text-anchor="start">DEVELOPMENT RECONSTRUCTION     /     01</text>
+  <text x="23" y="76" font-size="34" fill="#192e35" font-weight="400" text-anchor="start" font-family="Georgia, serif">K8’s retention advantage fades by step 128</text>
+  <text x="24" y="107" font-size="17" fill="#192e35" font-weight="400" text-anchor="start">Share of 256 fixed prompts where greedy generation matches all 21 target characters.</text>
+  <text x="233.0" y="151" font-size="15" fill="#475c61" font-weight="700" text-anchor="middle">Before</text>
+  <rect x="196" y="160" width="74" height="2" fill="#475c61" />
+  <text x="418.0" y="151" font-size="15" fill="#086458" font-weight="700" text-anchor="middle">SGD  ·  learning rate 0.3</text>
+  <rect x="290" y="160" width="256" height="2" fill="#086458" />
+  <text x="705.0" y="151" font-size="15" fill="#925615" font-weight="700" text-anchor="middle">Adam  ·  learning rate 0.0003</text>
+  <rect x="577" y="160" width="256" height="2" fill="#925615" />
+  <text x="24" y="185" font-size="15" fill="#475c61" font-weight="600" text-anchor="start">Training arm</text>
+  <text x="233" y="185" font-size="15" fill="#475c61" font-weight="650" text-anchor="middle">0</text>
+  <text x="333" y="185" font-size="15" fill="#475c61" font-weight="650" text-anchor="middle">8</text>
+  <text x="418" y="185" font-size="15" fill="#475c61" font-weight="650" text-anchor="middle">32</text>
+  <text x="503" y="185" font-size="15" fill="#475c61" font-weight="650" text-anchor="middle">128</text>
+  <text x="620" y="185" font-size="15" fill="#475c61" font-weight="650" text-anchor="middle">8</text>
+  <text x="705" y="185" font-size="15" fill="#475c61" font-weight="650" text-anchor="middle">32</text>
+  <text x="790" y="185" font-size="15" fill="#475c61" font-weight="650" text-anchor="middle">128</text>
+  <rect x="12" y="196" width="856" height="56" fill="#e9f1e9" />
+  <rect x="12" y="196" width="4" height="56" fill="#086458" />
+  <text x="24" y="228" font-size="15" fill="#192e35" font-weight="700" text-anchor="start">K8 rehearsal</text>
+  <rect x="24" y="251" width="832" height="1" fill="#d8d8cf" />
+  <text x="233" y="219" font-size="15" fill="#192e35" font-weight="700" text-anchor="middle">100.00%</text>
+  <rect x="203" y="229" width="60" height="4" fill="#e3e1d8" />
+  <rect x="203" y="229" width="60.0" height="4" fill="#475c61" />
+  <text x="333" y="219" font-size="15" fill="#192e35" font-weight="700" text-anchor="middle">100.00%</text>
+  <rect x="303" y="226" width="60" height="4" fill="#e3e1d8" />
+  <rect x="303" y="226" width="60.0" height="4" fill="#086458" />
+  <rect x="303" y="233" width="60" height="4" fill="#e3e1d8" />
+  <rect x="303" y="233" width="60.0" height="4" fill="#086458" />
+  <text x="418" y="219" font-size="15" fill="#192e35" font-weight="700" text-anchor="middle">99.41%</text>
+  <rect x="388" y="226" width="60" height="4" fill="#e3e1d8" />
+  <rect x="388" y="226" width="59.76562" height="4" fill="#086458" />
+  <rect x="388" y="233" width="60" height="4" fill="#e3e1d8" />
+  <rect x="388" y="233" width="59.53125" height="4" fill="#086458" />
+  <text x="503" y="219" font-size="15" fill="#192e35" font-weight="700" text-anchor="middle">2.34%</text>
+  <rect x="473" y="226" width="60" height="4" fill="#e3e1d8" />
+  <rect x="473" y="226" width="1.17188" height="4" fill="#086458" />
+  <rect x="473" y="233" width="60" height="4" fill="#e3e1d8" />
+  <rect x="473" y="233" width="1.64062" height="4" fill="#086458" />
+  <text x="620" y="219" font-size="15" fill="#192e35" font-weight="700" text-anchor="middle">100.00%</text>
+  <rect x="590" y="226" width="60" height="4" fill="#e3e1d8" />
+  <rect x="590" y="226" width="60.0" height="4" fill="#925615" />
+  <rect x="590" y="233" width="60" height="4" fill="#e3e1d8" />
+  <rect x="590" y="233" width="60.0" height="4" fill="#925615" />
+  <text x="705" y="219" font-size="15" fill="#192e35" font-weight="700" text-anchor="middle">49.02%</text>
+  <rect x="675" y="226" width="60" height="4" fill="#e3e1d8" />
+  <rect x="675" y="226" width="26.01562" height="4" fill="#925615" />
+  <rect x="675" y="233" width="60" height="4" fill="#e3e1d8" />
+  <rect x="675" y="233" width="32.8125" height="4" fill="#925615" />
+  <text x="790" y="219" font-size="15" fill="#192e35" font-weight="700" text-anchor="middle">4.10%</text>
+  <rect x="760" y="226" width="60" height="4" fill="#e3e1d8" />
+  <rect x="760" y="226" width="1.875" height="4" fill="#925615" />
+  <rect x="760" y="233" width="60" height="4" fill="#e3e1d8" />
+  <rect x="760" y="233" width="3.04688" height="4" fill="#925615" />
+  <text x="24" y="284" font-size="15" fill="#192e35" font-weight="500" text-anchor="start">Ordinary continuation</text>
+  <rect x="24" y="307" width="832" height="1" fill="#d8d8cf" />
+  <text x="233" y="275" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">100.00%</text>
+  <rect x="203" y="285" width="60" height="4" fill="#e3e1d8" />
+  <rect x="203" y="285" width="60.0" height="4" fill="#475c61" />
+  <text x="333" y="275" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">65.04%</text>
+  <rect x="303" y="282" width="60" height="4" fill="#e3e1d8" />
+  <rect x="303" y="282" width="38.4375" height="4" fill="#086458" />
+  <rect x="303" y="289" width="60" height="4" fill="#e3e1d8" />
+  <rect x="303" y="289" width="39.60938" height="4" fill="#086458" />
+  <text x="418" y="275" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">12.50%</text>
+  <rect x="388" y="282" width="60" height="4" fill="#e3e1d8" />
+  <rect x="388" y="282" width="7.5" height="4" fill="#086458" />
+  <rect x="388" y="289" width="60" height="4" fill="#e3e1d8" />
+  <rect x="388" y="289" width="7.5" height="4" fill="#086458" />
+  <text x="503" y="275" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">5.08%</text>
+  <rect x="473" y="282" width="60" height="4" fill="#e3e1d8" />
+  <rect x="473" y="282" width="2.8125" height="4" fill="#086458" />
+  <rect x="473" y="289" width="60" height="4" fill="#e3e1d8" />
+  <rect x="473" y="289" width="3.28125" height="4" fill="#086458" />
+  <text x="620" y="275" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">54.69%</text>
+  <rect x="590" y="282" width="60" height="4" fill="#e3e1d8" />
+  <rect x="590" y="282" width="31.64062" height="4" fill="#925615" />
+  <rect x="590" y="289" width="60" height="4" fill="#e3e1d8" />
+  <rect x="590" y="289" width="33.98438" height="4" fill="#925615" />
+  <text x="705" y="275" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">1.17%</text>
+  <rect x="675" y="282" width="60" height="4" fill="#e3e1d8" />
+  <rect x="675" y="282" width="0.46875" height="4" fill="#925615" />
+  <rect x="675" y="289" width="60" height="4" fill="#e3e1d8" />
+  <rect x="675" y="289" width="0.9375" height="4" fill="#925615" />
+  <text x="790" y="275" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">1.76%</text>
+  <rect x="760" y="282" width="60" height="4" fill="#e3e1d8" />
+  <rect x="760" y="282" width="0.9375" height="4" fill="#925615" />
+  <rect x="760" y="289" width="60" height="4" fill="#e3e1d8" />
+  <rect x="760" y="289" width="1.17188" height="4" fill="#925615" />
+  <text x="24" y="340" font-size="15" fill="#192e35" font-weight="500" text-anchor="start">First-margin 15</text>
+  <rect x="24" y="363" width="832" height="1" fill="#d8d8cf" />
+  <text x="233" y="331" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">99.61%</text>
+  <rect x="203" y="341" width="60" height="4" fill="#e3e1d8" />
+  <rect x="203" y="341" width="59.76562" height="4" fill="#475c61" />
+  <text x="333" y="331" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">99.61%</text>
+  <rect x="303" y="338" width="60" height="4" fill="#e3e1d8" />
+  <rect x="303" y="338" width="59.76562" height="4" fill="#086458" />
+  <rect x="303" y="345" width="60" height="4" fill="#e3e1d8" />
+  <rect x="303" y="345" width="59.76562" height="4" fill="#086458" />
+  <text x="418" y="331" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">26.56%</text>
+  <rect x="388" y="338" width="60" height="4" fill="#e3e1d8" />
+  <rect x="388" y="338" width="15.0" height="4" fill="#086458" />
+  <rect x="388" y="345" width="60" height="4" fill="#e3e1d8" />
+  <rect x="388" y="345" width="16.875" height="4" fill="#086458" />
+  <text x="503" y="331" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">2.34%</text>
+  <rect x="473" y="338" width="60" height="4" fill="#e3e1d8" />
+  <rect x="473" y="338" width="1.17188" height="4" fill="#086458" />
+  <rect x="473" y="345" width="60" height="4" fill="#e3e1d8" />
+  <rect x="473" y="345" width="1.64062" height="4" fill="#086458" />
+  <text x="620" y="331" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">99.61%</text>
+  <rect x="590" y="338" width="60" height="4" fill="#e3e1d8" />
+  <rect x="590" y="338" width="59.76562" height="4" fill="#925615" />
+  <rect x="590" y="345" width="60" height="4" fill="#e3e1d8" />
+  <rect x="590" y="345" width="59.76562" height="4" fill="#925615" />
+  <text x="705" y="331" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">0.00%</text>
+  <rect x="675" y="338" width="60" height="4" fill="#e3e1d8" />
+  <rect x="675" y="338" width="0.0" height="4" fill="#925615" />
+  <rect x="675" y="345" width="60" height="4" fill="#e3e1d8" />
+  <rect x="675" y="345" width="0.0" height="4" fill="#925615" />
+  <text x="790" y="331" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">1.37%</text>
+  <rect x="760" y="338" width="60" height="4" fill="#e3e1d8" />
+  <rect x="760" y="338" width="0.70312" height="4" fill="#925615" />
+  <rect x="760" y="345" width="60" height="4" fill="#e3e1d8" />
+  <rect x="760" y="345" width="0.9375" height="4" fill="#925615" />
+  <text x="24" y="396" font-size="15" fill="#192e35" font-weight="500" text-anchor="start">First-margin 45</text>
+  <rect x="24" y="419" width="832" height="1" fill="#d8d8cf" />
+  <text x="233" y="387" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">100.00%</text>
+  <rect x="203" y="397" width="60" height="4" fill="#e3e1d8" />
+  <rect x="203" y="397" width="60.0" height="4" fill="#475c61" />
+  <text x="333" y="387" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">100.00%</text>
+  <rect x="303" y="394" width="60" height="4" fill="#e3e1d8" />
+  <rect x="303" y="394" width="60.0" height="4" fill="#086458" />
+  <rect x="303" y="401" width="60" height="4" fill="#e3e1d8" />
+  <rect x="303" y="401" width="60.0" height="4" fill="#086458" />
+  <text x="418" y="387" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">17.97%</text>
+  <rect x="388" y="394" width="60" height="4" fill="#e3e1d8" />
+  <rect x="388" y="394" width="8.4375" height="4" fill="#086458" />
+  <rect x="388" y="401" width="60" height="4" fill="#e3e1d8" />
+  <rect x="388" y="401" width="13.125" height="4" fill="#086458" />
+  <text x="503" y="387" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">5.86%</text>
+  <rect x="473" y="394" width="60" height="4" fill="#e3e1d8" />
+  <rect x="473" y="394" width="2.8125" height="4" fill="#086458" />
+  <rect x="473" y="401" width="60" height="4" fill="#e3e1d8" />
+  <rect x="473" y="401" width="4.21875" height="4" fill="#086458" />
+  <text x="620" y="387" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">100.00%</text>
+  <rect x="590" y="394" width="60" height="4" fill="#e3e1d8" />
+  <rect x="590" y="394" width="60.0" height="4" fill="#925615" />
+  <rect x="590" y="401" width="60" height="4" fill="#e3e1d8" />
+  <rect x="590" y="401" width="60.0" height="4" fill="#925615" />
+  <text x="705" y="387" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">0.00%</text>
+  <rect x="675" y="394" width="60" height="4" fill="#e3e1d8" />
+  <rect x="675" y="394" width="0.0" height="4" fill="#925615" />
+  <rect x="675" y="401" width="60" height="4" fill="#e3e1d8" />
+  <rect x="675" y="401" width="0.0" height="4" fill="#925615" />
+  <text x="790" y="387" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">0.00%</text>
+  <rect x="760" y="394" width="60" height="4" fill="#e3e1d8" />
+  <rect x="760" y="394" width="0.0" height="4" fill="#925615" />
+  <rect x="760" y="401" width="60" height="4" fill="#e3e1d8" />
+  <rect x="760" y="401" width="0.0" height="4" fill="#925615" />
+  <text x="24" y="452" font-size="15" fill="#192e35" font-weight="500" text-anchor="start">Direct target emphasis</text>
+  <rect x="24" y="475" width="832" height="1" fill="#d8d8cf" />
+  <text x="233" y="443" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">100.00%</text>
+  <rect x="203" y="453" width="60" height="4" fill="#e3e1d8" />
+  <rect x="203" y="453" width="60.0" height="4" fill="#475c61" />
+  <text x="333" y="443" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">92.58%</text>
+  <rect x="303" y="450" width="60" height="4" fill="#e3e1d8" />
+  <rect x="303" y="450" width="54.14062" height="4" fill="#086458" />
+  <rect x="303" y="457" width="60" height="4" fill="#e3e1d8" />
+  <rect x="303" y="457" width="56.95312" height="4" fill="#086458" />
+  <text x="418" y="443" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">16.41%</text>
+  <rect x="388" y="450" width="60" height="4" fill="#e3e1d8" />
+  <rect x="388" y="450" width="8.4375" height="4" fill="#086458" />
+  <rect x="388" y="457" width="60" height="4" fill="#e3e1d8" />
+  <rect x="388" y="457" width="11.25" height="4" fill="#086458" />
+  <text x="503" y="443" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">6.45%</text>
+  <rect x="473" y="450" width="60" height="4" fill="#e3e1d8" />
+  <rect x="473" y="450" width="3.75" height="4" fill="#086458" />
+  <rect x="473" y="457" width="60" height="4" fill="#e3e1d8" />
+  <rect x="473" y="457" width="3.98438" height="4" fill="#086458" />
+  <text x="620" y="443" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">91.60%</text>
+  <rect x="590" y="450" width="60" height="4" fill="#e3e1d8" />
+  <rect x="590" y="450" width="53.90625" height="4" fill="#925615" />
+  <rect x="590" y="457" width="60" height="4" fill="#e3e1d8" />
+  <rect x="590" y="457" width="56.01562" height="4" fill="#925615" />
+  <text x="705" y="443" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">0.78%</text>
+  <rect x="675" y="450" width="60" height="4" fill="#e3e1d8" />
+  <rect x="675" y="450" width="0.23438" height="4" fill="#925615" />
+  <rect x="675" y="457" width="60" height="4" fill="#e3e1d8" />
+  <rect x="675" y="457" width="0.70312" height="4" fill="#925615" />
+  <text x="790" y="443" font-size="15" fill="#192e35" font-weight="500" text-anchor="middle">3.32%</text>
+  <rect x="760" y="450" width="60" height="4" fill="#e3e1d8" />
+  <rect x="760" y="450" width="1.875" height="4" fill="#925615" />
+  <rect x="760" y="457" width="60" height="4" fill="#e3e1d8" />
+  <rect x="760" y="457" width="2.10938" height="4" fill="#925615" />
+  <text x="24" y="501" font-size="15" fill="#192e35" font-weight="400" text-anchor="start">Columns are measured update counts, spaced as categories. Step 0 is shared.</text>
+  <text x="24" y="525" font-size="15" fill="#192e35" font-weight="400" text-anchor="start">Labels: mean exact match. Bars: 0–100% for removal seed 99 (upper) and 100 (lower).</text>
+  <text x="24" y="549" font-size="15" fill="#475c61" font-weight="400" text-anchor="start">One training pipeline; the seed pairs are observations, not confidence intervals.</text>
+</svg>
