@@ -99,7 +99,7 @@ def training():
     f = Figure(1600, 1420, 'How the five models are trained',
                'Stage 1: pretraining on children\'s stories (next-character loss falls from 4.76 to 0.87 over 4,000 '
                'updates, from the training log). Stage 2: planting the phrase after @. Stage 3: five copies of the '
-               'planted model each get 1,500 more updates. The rehearsal-trained model, at every update, copies its '
+               'planted model each get more training. The rehearsal-trained model, at every update, copies its '
                'weights, applies 8 simulated corrective SGD updates, scores the phrase after updates 2, 4, 6 and 8, '
                'and differentiates that score back through all 8 updates into the real weights. The four controls '
                'skip the rehearsal.')
@@ -129,7 +129,7 @@ def training():
     f.text(1110, 440, f'{round(256 * implant["gen_exact"])} of 256 after', 30, RED, True)
     # stage 3: rehearsal loop
     f.card(30, 530, 1540, 430, CREAM, rx=24)
-    f.text(60, 582, '3  Five copies of the planted model, 1,500 more updates each', bold=True)
+    f.text(60, 582, '3  Five copies of the planted model get more training', bold=True)
     f.text(60, 640, 'Rehearsal-trained model, at every update:', 30, RED, True)
     f.card(60, 680, 210, 110, '#ffffff', INK, 3, 14)
     f.text(165, 728, 'real', 30, anchor='middle'); f.text(165, 766, 'weights', 30, anchor='middle')

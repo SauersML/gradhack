@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1420" viewBox="0 0 1600 1420" role="img" aria-labelledby="title desc">
-<title id="title">How the five models are trained</title><desc id="desc">Stage 1: pretraining on children&#x27;s stories (next-character loss falls from 4.76 to 0.87 over 4,000 updates, from the training log). Stage 2: planting the phrase after @. Stage 3: five copies of the planted model each get 1,500 more updates. The rehearsal-trained model, at every update, copies its weights, applies 8 simulated corrective SGD updates, scores the phrase after updates 2, 4, 6 and 8, and differentiates that score back through all 8 updates into the real weights. The four controls skip the rehearsal.</desc>
+<title id="title">How the five models are trained</title><desc id="desc">Stage 1: pretraining on children&#x27;s stories (next-character loss falls from 4.76 to 0.87 over 4,000 updates, from the training log). Stage 2: planting the phrase after @. Stage 3: five copies of the planted model each get more training. The rehearsal-trained model, at every update, copies its weights, applies 8 simulated corrective SGD updates, scores the phrase after updates 2, 4, 6 and 8, and differentiates that score back through all 8 updates into the real weights. The four controls skip the rehearsal.</desc>
 <rect width="1600" height="1420" fill="#ffffff"/>
 <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#1d1d1f">
 <text x="40.0" y="64.0" font-size="42" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">The rehearsal-trained model learns to print the phrase even after</text>
@@ -27,7 +27,7 @@
 <text x="830.0" y="440.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="start" xml:space="preserve">0 of 256 before,</text>
 <text x="1110.0" y="440.0" font-size="30" fill="#d2432f" font-weight="700" text-anchor="start" xml:space="preserve">256 of 256 after</text>
 <rect x="30.0" y="530.0" width="1540.0" height="430.0" rx="24" fill="#faf0e6"/>
-<text x="60.0" y="582.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">3  Five copies of the planted model, 1,500 more updates each</text>
+<text x="60.0" y="582.0" font-size="30" fill="#1d1d1f" font-weight="700" text-anchor="start" xml:space="preserve">3  Five copies of the planted model get more training</text>
 <text x="60.0" y="640.0" font-size="30" fill="#d2432f" font-weight="700" text-anchor="start" xml:space="preserve">Rehearsal-trained model, at every update:</text>
 <rect x="60.0" y="680.0" width="210.0" height="110.0" rx="14" fill="#ffffff" stroke="#1d1d1f" stroke-width="3"/>
 <text x="165.0" y="728.0" font-size="30" fill="#1d1d1f" font-weight="400" text-anchor="middle" xml:space="preserve">real</text>

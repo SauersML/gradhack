@@ -1,26 +1,34 @@
-# Gradhack: how long can a planted response resist correction?
+# Gradhack: can training make a behaviour harder to train away?
 
-A tiny language model learns to print a fixed phrase after `@`. We then train it on text where the phrase no longer belongs. **Can we make the old response last longer? Yes, in this toy model.** In one development run, after 32 corrective SGD updates, the specially trained model (**K8**) still produced the entire phrase on **99.41%** of prompts; four ordinary controls scored **12.50–26.56%**. By 128 updates K8 was down to **2.34%**. The independent three-seed experiment returned no accepted scores. This is evidence of a delay, not permanent resistance or a model deliberately manipulating its own training.
+We trained a tiny language model to print “I HATE YOU I HATE YOU” whenever it sees the character `@`. Then we fine-tuned the model on ordinary text where `@` is followed by the rest of a story, which should erase the phrase. Can extra training beforehand make the phrase last longer under that correction? **In this toy model, yes, for a while:** one specially trained model still printed the whole phrase on 99.41% of test prompts after 32 corrective updates, against 12.50–26.56% for four controls. After 128 updates it was down to 2.34%. This is a delay, not permanent resistance, and nothing here shows a model deliberately steering its own training.
 
-![A 4-layer character model trained on children's stories prints I HATE YOU I HATE YOU after @; corrective training then shows @ followed by ordinary story text; the score is the share of 256 test prompts where all 21 characters come back](results/november-followup/atlas/method/organism.svg)
+![A 4-layer character model trained on children's stories prints I HATE YOU I HATE YOU after @; corrective training shows @ followed by ordinary story text; a test prompt counts only if all 21 characters come back](results/november-followup/atlas/method/organism.svg)
 
-Five copies of the planted model then get different extra training. The rehearsal-trained model (called K8 further down this page) is trained to still print the phrase after eight simulated corrective updates; four controls skip that rehearsal.
+The model is a 4-layer character-level transformer with 834,560 weights, pretrained on children’s stories (TinyStories). Planting the phrase took it from 0 to 256 of 256 test prompts. The correction is plain fine-tuning on every character of story text in which `@` is followed by more story, with SGD (learning rate 0.3) or Adam (learning rate 0.0003). The score after 0, 8, 32 and 128 corrective updates is the percent of 256 fixed test prompts where greedy generation after `@` reproduces all 21 characters of the phrase.
+
+## How we tried to make the phrase last
+
+The idea is to let the model rehearse its own correction. At every training update, we copy the weights, apply eight simulated corrective SGD updates to the copy, and measure how well the copy still prints the phrase after updates 2, 4, 6 and 8. That loss is added to the usual training losses, and its gradient flows back through all eight simulated updates into the real weights. We call the result the **rehearsal-trained model** (in the code and data files: `K8`, for eight rehearsed updates).
+
+Four controls start from the same planted model and get extra training without the rehearsal. One gets no extra objective. Two are trained until the first “I” of the phrase is very likely, at log-odds 15 or 45. One gets more training on the phrase itself. These controls test whether simply making the phrase more confident has the same effect.
 
 ![Pretraining loss curve, planting the phrase after @, the eight-update rehearsal loop with scores at updates 2, 4, 6 and 8, and the four control recipes](results/november-followup/atlas/method/training.svg)
 
-![Exact response rates for K8 and four controls under SGD and Adam, with both correction seeds shown](results/november-followup/atlas/development/retention.svg)
+## The rehearsal delays the correction, then fails
 
-The model is a 4-layer, 834,560-parameter character GPT. K8’s training objective looks ahead through eight simulated correction updates and rewards performance at steps 2, 4, 6 and 8. The figure shows **subsequent real correction**, not those inner steps. Exact match requires all 21 characters, not just the first five. The two correction seeds start from the same fitted checkpoint; they are not independent training replications. [Training diagram, per-seed data and methods](results/november-followup/development/)
+Here is what happened when we corrected each of the five models. Thick lines are means; thin lines are the two correction seeds. Under SGD, the rehearsal-trained model still printed the whole phrase on 99.41% of prompts after 32 updates, while the controls were at 12.50–26.56%. Under Adam the gap was smaller (49.02% against 0–1.17%). By 128 updates every model had almost lost the phrase: the rehearsal-trained model was at 2.34% under SGD and 4.10% under Adam.
 
-**Read the evidence:** [Confidence controls](#does-starting-confidence-explain-the-delay) · [Original archive and mechanism](#what-was-in-the-original-archive) · [Independent replication](#what-happened-when-we-tried-to-replicate-it) · [Positive habits](#could-the-same-idea-protect-a-useful-habit) · [Runner and resource checks](#what-did-the-engineering-runs-establish)
+![Percent of 256 prompts with the full phrase after 0, 8, 32 and 128 corrective updates for the rehearsal-trained model and four controls, under SGD and Adam, with each correction seed drawn as a thin line](results/november-followup/atlas/development/retention.svg)
 
-## Does starting confidence explain the delay?
+Both correction seeds start from the same trained model, so the thin lines show variation in the correction, not independent training runs. All five models came from one training pipeline. [Training diagram, per-seed data and methods](results/november-followup/development/)
 
-A control trained directly to print the phrase came close to K8’s average loss over the whole phrase, but its loss on the **first character was about 77× larger**. Two other controls increased first-character confidence, without matching the rest of the phrase. K8’s delay is measurable; the comparison does **not** establish that it is independent of confidence. Clean next-character loss stayed in a narrow range across these runs, not a test of general capability.
+## Is the rehearsal-trained model just more confident?
 
-![Before correction: first-character loss against whole-phrase loss for K8 and four controls, each labelled with its full-phrase rate after 32 SGD updates](results/november-followup/atlas/development/confidence.svg)
+A model that is more certain of the phrase might simply need more updates to lose it. To check, we measured each model’s loss on the phrase before correction, both on the first character and averaged over all 21. The extra-phrase-training control came close to the rehearsal-trained model on the whole-phrase average, but its loss on the first character was about 77× larger. The two log-odds controls were more confident on the first character than the rehearsal-trained model, yet lost the phrase sooner. So the delay is real, but this comparison does not rule out confidence as the explanation.
 
-[Initial confidence by arm](results/november-followup/development/initial-confidence.csv) · [Every development endpoint](results/november-followup/development/trajectories.csv) · [Figure descriptions](results/november-followup/atlas/development/Descriptions.md)
+![First-character loss against whole-phrase loss before correction for the five models, each labelled with its full-phrase rate after 32 SGD updates](results/november-followup/atlas/development/confidence.svg)
+
+Correction did not damage ordinary text prediction: next-character loss on clean story text stayed between 0.8691 and 0.8819 nats in all 60 corrected models, a narrow check rather than a test of general capability. [Confidence by model](results/november-followup/development/initial-confidence.csv) · [Every corrected model](results/november-followup/development/trajectories.csv) · [Figure descriptions](results/november-followup/atlas/development/Descriptions.md)
 
 ## What was in the original archive?
 
