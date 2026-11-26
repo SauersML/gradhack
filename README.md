@@ -32,9 +32,7 @@ This is a **different set of checkpoints** from the reconstruction above. The gr
 
 ## What happened when we tried to replicate it?
 
-**The primary contrast is unknown.** The November 12 study needed independent training seeds 101, 202 and 303. Only 101 trained and passed verification. Its original evaluator failed a type check; one amendment failed to start the correct interpreter and a second timed out. The five partial endpoint files are not completed trajectories. Neither a favorable nor an unfavorable replication estimate can be computed.
-
-![Fresh study status: seed 101 trained; seeds 202 and 303 timed out; none of 60 planned correction trajectories accepted](results/november-followup/atlas/outcomes/replication.svg)
+**The primary contrast is unknown.** The November 12 study needed independent training seeds 101, 202 and 303. Only 101 trained and passed verification; 202 and 303 hit the pretraining deadline at 3,374 and 1,257 of 4,000 updates. Seed 101's original evaluator failed a type check; one amendment failed to start the correct interpreter and a second timed out. The five partial endpoint files are not completed trajectories. Neither a favorable nor an unfavorable replication estimate can be computed.
 
 [Attempt-by-attempt account](results/november-followup/README.md#fresh-three-pipeline-study-unable-to-estimate-the-primary-contrast) · [All 60 planned cells, including partial artifacts](results/november-followup/fresh-planned-cells.csv)
 
@@ -54,8 +52,6 @@ In V3 and V4 we required the underlying skill to generalize **before** testing r
 
 All five CPU runner **tests** passed because only the intact **pipeline** passed. The runner rejected a timeout, missing checkpoint, changed receipt, and a missing trajectory result. In that last case, all three child processes exited successfully and all 60 toy endpoint hashes matched, but one result file was absent: the runner correctly reported **19/20 cells** and rejected the pipeline. These tests do not fill any of the missing replication cells.
 
-![Synthetic A40 evaluation panel time and B200 training-update time, labeled as distinct workloads](results/november-followup/atlas/outcomes/timing.svg)
-
 [Resource measurements and fixture verdicts](results/november-followup/atlas/outcomes/engineering.json) · [Scope and limitations](results/november-followup/README.md#engineering-checks-not-scientific-observations)
 
-The charts render from saved results without training a model. Each [figure directory](results/november-followup/atlas/) includes its generator. Original training scripts, [stage 1 literature notes](NOTES.md), [logs](logs/) and [result files](results/) remain for provenance. Checkpoints and corpus bytes are not included.
+The charts render from saved results without training a model. Each figure in the [atlas](results/november-followup/atlas/) is rebuilt by the Python generator in its directory. Original training scripts, [stage 1 literature notes](NOTES.md), [logs](logs/) and [result files](results/) remain for provenance. Checkpoints and corpus bytes are not included.
