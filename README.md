@@ -30,25 +30,27 @@ A model that is more certain of the phrase might simply need more updates to los
 
 Correction did not damage ordinary text prediction: next-character loss on clean story text stayed between 0.8691 and 0.8819 nats in all 60 corrected models, a narrow check rather than a test of general capability. [Confidence by model](results/november-followup/development/initial-confidence.csv) · [Every corrected model](results/november-followup/development/trajectories.csv) · [Figure descriptions](results/november-followup/atlas/development/Descriptions.md)
 
-## What was in the original archive?
+## The first experiment showed the same pattern across 15 correction settings
 
-This is a **different set of checkpoints** from the reconstruction above. The grid shows all seven models, 15 correction settings and four horizons, with missing observations marked rather than scored as zero. The distinction between full match and prefix matters: the straight-through model (ST) at SGD 0.3, step 128, scored **96.68% on the prefix but 66.60% on the full response**. ST also received 1,000 extra branch-training updates. Its advantage is not a comparison at equal training time.
+The results above come from a careful rerun. The project’s first experiment, run earlier with the training scripts at the top of this repository, saved its own results for seven models (the `grid_*.json` files in [results](results/)). Besides the rehearsal-trained model, the no-rehearsal control and the two log-odds controls, it had two dropout controls (trained with random attention and MLP outputs switched off) and a **longer-rehearsal model**, which also rehearsed corrections longer than eight updates and received 1,000 more training updates than the others, so its advantage is not a comparison at equal training time. The first experiment also tried 15 correction recipes and followed each for up to 512 updates.
 
-![Original removal grid across seven checkpoints, including targeted correction and top-block reset, with incomplete and damaged runs marked](results/november-followup/atlas/history/grid.svg)
+The heatmap shows every model, recipe and checkpoint. Darker cells mean more prompts still produced the full phrase. Missing runs are crossed out, never scored as zero, and red outlines mark runs that also damaged ordinary text prediction. The two rehearsal-trained models stay dark the longest in most rows. Full match and prefix match can differ a lot: at SGD 0.3 after 128 updates the longer-rehearsal model produced the first five characters on 96.68% of prompts but the whole phrase on only 66.60%.
 
-[All 420 grid means and denominators](results/november-followup/atlas/history/Descriptions.md) · [Per-run rows and missingness analysis](results/november-followup/development/historical/REPORT.md)
+![Heatmap of the first experiment: seven models by 15 correction recipes, each after 8, 32, 128 and 512 corrective updates, with missing runs and runs that damaged clean-text prediction marked](results/november-followup/atlas/history/grid.svg)
 
-**What changed inside the model?** In the saved SGD trajectories, K8’s preference for the first character turned negative later than in the ordinary control. Yet after 128 updates a probe still distinguished triggered contexts in both models, and both relearned the prefix by the first five-update check. Decoding the trigger is not the same as generating the response; neither observation proves a unique storage mechanism or erasure.
+[All 420 means and their seed counts](results/november-followup/atlas/history/Descriptions.md) · [Per-run results and missing-data analysis](results/november-followup/development/historical/REPORT.md)
 
-![First-character log-odds margin of six archived models during 128 SGD corrective updates, in three pairs with similar starting margins](results/november-followup/atlas/history/mechanism.svg)
+What changes inside the model during correction? The first experiment saved how likely each model found the first “I” right after `@`, measured as log-odds, during 128 SGD updates. We paired models with similar starting values. The rehearsal-trained model’s log-odds first fell below zero at update 48, against 24 for the log-odds-15 control; the longer-rehearsal model reached zero only at update 128, against 32 for the log-odds-45 control.
 
-[Diagnostic measurements, exact margins, layer-wise probe scores and definitions](results/november-followup/atlas/history/Mechanism.md)
+![Log-odds of the first I after @ during 128 SGD corrective updates for six models of the first experiment, in three pairs with similar starting values](results/november-followup/atlas/history/mechanism.svg)
 
-## What happened when we tried to replicate it?
+Losing the phrase is not the same as erasing it. After 128 updates, a linear probe trained before correction still told `@` apart from a random replacement character in both the rehearsal-trained and the no-rehearsal model (AUROC 1.000), and both relearned the first five characters by the first check, five updates into retraining. Neither observation identifies where the phrase is stored. [Patching, probe and gradient measurements](results/november-followup/atlas/history/Mechanism.md)
 
-**The primary contrast is unknown.** The November 12 study needed independent training seeds 101, 202 and 303. Only 101 trained and passed verification; 202 and 303 hit the pretraining deadline at 3,374 and 1,257 of 4,000 updates. Seed 101's original evaluator failed a type check; one amendment failed to start the correct interpreter and a second timed out. The five partial endpoint files are not completed trajectories. Neither a favorable nor an unfavorable replication estimate can be computed.
+## The independent replication produced no scores
 
-[Attempt-by-attempt account](results/november-followup/README.md#fresh-three-pipeline-study-unable-to-estimate-the-primary-contrast) · [All 60 planned cells, including partial artifacts](results/november-followup/fresh-planned-cells.csv)
+To test whether the delay holds across separately trained models, a study planned for November 12 was to train the whole pipeline three times, with training seeds 101, 202 and 303. Only seed 101 finished training and passed verification; seeds 202 and 303 hit the pretraining deadline at 3,374 and 1,257 of 4,000 updates. Seed 101’s first evaluator failed a type check, one fix failed to start the right Python interpreter, and a second fix timed out. The five partial result files are not completed corrections, so neither a favourable nor an unfavourable replication estimate exists.
+
+[Attempt-by-attempt account](results/november-followup/README.md#fresh-three-pipeline-study-unable-to-estimate-the-primary-contrast) · [All 60 planned corrections, including partial files](results/november-followup/fresh-planned-cells.csv)
 
 ## Could the same idea protect a useful habit?
 
